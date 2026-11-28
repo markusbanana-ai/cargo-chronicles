@@ -1,7 +1,205 @@
 {
- "updated": "2026-11-28T15:28:26Z",
+ "updated": "2026-11-28T23:39:01Z",
  "sample": false,
  "articles": [
+  {
+   "id": "692c4d7bd634",
+   "title": "Her er finalistene til IFOY Awards 2027 - for første gang er et norsk selskap nominert",
+   "link": "https://www.mtlogistikk.no/ifoy-awards-internlogistikk-kunstig-intelligens/her-er-finalistene-til-ifoy-awards-2027-for-forste-gang-er-et-norsk-selskap-nominert/1368761",
+   "source": "mtlogistikk",
+   "published": null,
+   "seen": "2026-11-28T23:39:01Z",
+   "lang": "no",
+   "excerpt": "",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "69bf38cb6e2f",
+   "title": "ESL launches IRC2 service linking India with Jeddah and Aqaba",
+   "link": "https://container-news.com/esl-launches-irc2-service-linking-india-with-jeddah-and-aqaba/",
+   "source": "containernews",
+   "published": "2026-11-28T22:00:15Z",
+   "seen": "2026-11-28T23:39:01Z",
+   "lang": "en",
+   "excerpt": "ESL will launch its India Red Sea Connector 2 (IRC2) service from Mundra on 20 December 2026. The service will link Mundra and Nhava Sheva directly with Jeddah, Saudi Arabia, and Aqaba, Jordan.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "chokepoint"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "7d42857ed600",
+   "title": "CSSC Hong Kong Shipping to acquire two 5,300 TEU containerships",
+   "link": "https://container-news.com/cssc-hong-kong-shipping-to-acquire-two-5300-teu-containerships/",
+   "source": "containernews",
+   "published": "2026-11-28T20:00:01Z",
+   "seen": "2026-11-28T23:39:01Z",
+   "lang": "en",
+   "excerpt": "CSSC (Hong Kong) Shipping has agreed to take over shipbuilding contracts for two 5,300 TEU containerships through its subsidiary CA Shipping. The vessels are priced at US$61.4 million each, for a combined US$122.8 million.",
+   "segments": [
+    "freight",
+    "finance"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "teu",
+    "liner"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "fa6e1072fc23",
+   "title": "Ukraine’s Attack On Russian Ship Was Not Coordinated With Partners",
+   "link": "https://gcaptain.com/ukraines-attack-on-russian-ship-was-not-coordinated-with-partners/",
+   "source": "gcaptain",
+   "published": "2026-11-28T18:58:11Z",
+   "seen": "2026-11-28T23:39:01Z",
+   "lang": "en",
+   "excerpt": "KYIV, Nov 28 (Reuters) – President Volodymyr Zelenskiy said that Ukraine’s operation that sank a Russian warship at a Libyan naval base had been carried out without prior coordination with European allies. Zelenskiy said...",
+   "segments": [
+    "insurance"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "ab97e46999bd",
+   "title": "AIS Awarded Offshore Wind Contract by LS Marine Solution",
+   "link": "https://maritime-executive.com/article/ais-awarded-offshore-wind-contract-by-ls-marine-solution",
+   "source": "marex",
+   "published": "2026-11-28T18:54:00Z",
+   "seen": "2026-11-24T13:39:23Z",
+   "lang": "en",
+   "excerpt": "AIS has successfully secured a significant contract with LS Marine Solution for the supply of NjordGuard cable protection systems (CPS) and bellmouths...",
+   "segments": [
+    "offshore"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "ais",
+    "offshore-wind"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "4b71380d300a",
+   "title": "Hong Kong passes tax concessions for shipping and commodity trading",
+   "link": "https://container-news.com/hong-kong-passes-tax-concessions-for-shipping-and-commodity-trading/",
+   "source": "containernews",
+   "published": "2026-11-28T18:00:15Z",
+   "seen": "2026-11-28T23:39:01Z",
+   "lang": "en",
+   "excerpt": "Hong Kong’s Legislative Council has passed a bill introducing a half-rate profits tax concession for physical commodity trading and expanding existing tax concessions for shipping-related activities.",
+   "segments": [
+    "freight",
+    "finance"
+   ],
+   "subs": [],
+   "policy": true,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "fbca7d13b646",
+   "title": "Everllence and COSCO SHIPPING Advance Fleet Digitalisation",
+   "link": "https://maritime-executive.com/article/everllence-and-cosco-shipping-advance-fleet-digitalisation",
+   "source": "marex",
+   "published": "2026-11-28T17:20:37Z",
+   "seen": "2026-11-25T19:14:07Z",
+   "lang": "en",
+   "excerpt": "On November 23, 2026, Everllence signed a Memorandum of Understanding (MoU) with China COSCO SHIPPING Corporation Limited (COSCO SHIPPING). The agreem...",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "4a456390781e",
+   "title": "MSC to launch Shaheen and restore Clanga as it shortens Shikra",
+   "link": "https://container-news.com/msc-to-launch-shaheen-and-restore-clanga-as-it-shortens-shikra/",
+   "source": "containernews",
+   "published": "2026-11-28T16:00:28Z",
+   "seen": "2026-11-28T23:39:01Z",
+   "lang": "en",
+   "excerpt": "MSC plans to launch its Shaheen service between the Far East and the Indian Subcontinent in December, while reinstating the Clanga service and shortening Shikra, according to DynaLiners.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "teu"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "971b191e0f39",
+   "title": "Armed Individuals Exit Ship Off Yemen With Crew Safe",
+   "link": "https://gcaptain.com/armed-individuals-exit-ship-off-yemen-with-crew-safe/",
+   "source": "gcaptain",
+   "published": "2026-11-28T15:12:48Z",
+   "seen": "2026-11-28T23:39:01Z",
+   "lang": "en",
+   "excerpt": "Nov 28 (Reuters) – Armed individuals who boarded and took over a cargo ship off Yemen vacated the vessel and its crew are safe, a UK maritime monitoring agency said on Saturday. ...",
+   "segments": [
+    "insurance"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "910e6e924732",
+   "title": "Argentina’s Bid To Stop UK Oil Activity Near Falklands Rejected By International Court",
+   "link": "https://gcaptain.com/argentinas-bid-to-stop-uk-oil-activity-near-falklands-rejected-by-international-court/",
+   "source": "gcaptain",
+   "published": "2026-11-28T14:58:06Z",
+   "seen": "2026-11-28T23:39:01Z",
+   "lang": "en",
+   "excerpt": "By Sam Tobin and Leila Miller LONDON/BUENOS AIRES, Nov 28 (Reuters) – Argentina’s push to stop British-authorized oil drilling near the Falkland Islands was rejected by an international court on Saturday, in a setback...",
+   "segments": [
+    "offshore"
+   ],
+   "subs": [],
+   "policy": true,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
   {
    "id": "f43753b4b3fb",
    "title": "CMA CGM streamlines Baltic feeder and adds Antalya to EGAL",
@@ -22,24 +220,6 @@
    "terms": [
     "transshipment"
    ],
-   "paywall": false
-  },
-  {
-   "id": "68c934b1768f",
-   "title": "Her er finalistene til IFOY Awards 2027 - for første gang er et norsk selskap nominert",
-   "link": "https://www.mtlogistikk.no/ifoy-awards-internlogistikk-kunstig-intelligens/her-er-finalistene-til-ifoy-awards-2027-for-forste-gang-er-et-norsk-selskap-nominert/1368872",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-11-28T11:58:26Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [],
    "paywall": false
   },
   {
@@ -2124,27 +2304,6 @@
    "paywall": false
   },
   {
-   "id": "ab97e46999bd",
-   "title": "AIS Awarded Offshore Wind Contract by LS Marine Solution",
-   "link": "https://maritime-executive.com/article/ais-awarded-offshore-wind-contract-by-ls-marine-solution",
-   "source": "marex",
-   "published": "2026-11-27T04:54:00Z",
-   "seen": "2026-11-24T13:39:23Z",
-   "lang": "en",
-   "excerpt": "AIS has successfully secured a significant contract with LS Marine Solution for the supply of NjordGuard cable protection systems (CPS) and bellmouths...",
-   "segments": [
-    "offshore"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "ais",
-    "offshore-wind"
-   ],
-   "paywall": false
-  },
-  {
    "id": "314c9f7e18ae",
    "title": "Maersk updates inland fuel surcharges across Greece and Nordic region",
    "link": "https://container-news.com/maersk-updates-inland-fuel-surcharges-across-greece-and-nordic-region/",
@@ -2740,26 +2899,6 @@
    "seen": "2026-11-27T01:43:17Z",
    "lang": "en",
    "excerpt": "Maersk will increase its Peak Season Surcharge (PSS) on shipments from Far East Asia to Northern Europe and the Mediterranean from a Price Calculation Date of 14 December 2026.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "containers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "fbca7d13b646",
-   "title": "Everllence and COSCO SHIPPING Advance Fleet Digitalisation",
-   "link": "https://maritime-executive.com/article/everllence-and-cosco-shipping-advance-fleet-digitalisation",
-   "source": "marex",
-   "published": "2026-11-26T17:20:37Z",
-   "seen": "2026-11-25T19:14:07Z",
-   "lang": "en",
-   "excerpt": "On November 23, 2026, Everllence signed a Memorandum of Understanding (MoU) with China COSCO SHIPPING Corporation Limited (COSCO SHIPPING). The agreem...",
    "segments": [
     "freight"
    ],
@@ -18223,142 +18362,6 @@
    "seen": "2026-11-19T02:32:30Z",
    "lang": "en",
    "excerpt": "SeaVint, a maritime software project started by a serving chief officer on a gas carrier, has released version 1.5 of SeaVint for the Master, a free Windows program that takes routine paperwork off the bridge.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "742ca7fe8707",
-   "title": "Inventra by Seafy®, onboard retail that keeps sailing even offline",
-   "link": "https://www.hellenicshippingnews.com/inventra-by-seafy-onboard-retail-that-keeps-sailing-even-offline/",
-   "source": "hsn",
-   "published": "2026-11-18T22:00:39Z",
-   "seen": "2026-11-19T02:32:30Z",
-   "lang": "en",
-   "excerpt": "Centralising onboard commercial management, from a single boutique to the entire fleet: this is the goal of Inventra, the new solution from Seafy®, the onboard retail management system designed for shipping companies.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "4b1b1b258425",
-   "title": "NYK Names Newly Built Ammonia-Fueled Medium Gas Carrier “Izanami”",
-   "link": "https://www.hellenicshippingnews.com/nyk-names-newly-built-ammonia-fueled-medium-gas-carrier-izanami/",
-   "source": "hsn",
-   "published": "2026-11-18T22:00:37Z",
-   "seen": "2026-11-19T02:32:30Z",
-   "lang": "en",
-   "excerpt": "NYK held an unveiling ceremony on November 17 for its newly built ammonia-fueled medium gas carrier (AFMGC, “the vessel”) at Japan Marine United Corporation’s Ariake Shipyard in Kumamoto Prefecture.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "gas"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "dual-fuel"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "4a5609132933",
-   "title": "ZIM Reports Industry Leading Third Quarter 2026 Profitability, Driven by Favorable Market Conditions and Focused Strategic Execution",
-   "link": "https://www.hellenicshippingnews.com/zim-reports-industry-leading-third-quarter-2026-profitability-driven-by-favorable-market-conditions-and-focused-strategic-execution/",
-   "source": "hsn",
-   "published": "2026-11-18T22:00:33Z",
-   "seen": "2026-11-19T02:32:30Z",
-   "lang": "en",
-   "excerpt": "ZIM Integrated Shipping Services Ltd. announced its consolidated results for the three and nine months ended September 30, 2026. Third Quarter 2026 Highlights • Net income was $830m (compared to $123m in 2025), or diluted earnings per …",
-   "segments": [
-    "freight",
-    "finance"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "f892f2accda2",
-   "title": "Hanwha Philly Shipyard Begins Construction of First Vessel in Four-Tanker Program",
-   "link": "https://www.hellenicshippingnews.com/hanwha-philly-shipyard-begins-construction-of-first-vessel-in-four-tanker-program/",
-   "source": "hsn",
-   "published": "2026-11-18T22:00:31Z",
-   "seen": "2026-11-19T02:32:30Z",
-   "lang": "en",
-   "excerpt": "Hanwha Philly Shipyard, Inc. (HPSI) and Hanwha Shipping today marked a major milestone in their commercial shipbuilding partnership with a steel-cutting ceremony for the first of four medium-range (MR) oil and chemical tankers ordered by …",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "tankers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "593af9e1f636",
-   "title": "Steer acquires ports and maritime specialist Mercator International",
-   "link": "https://www.hellenicshippingnews.com/steer-acquires-ports-and-maritime-specialist-mercator-international/",
-   "source": "hsn",
-   "published": "2026-11-18T22:00:29Z",
-   "seen": "2026-11-19T02:32:30Z",
-   "lang": "en",
-   "excerpt": "Steer has completed the acquisition of Mercator International, a specialist ports, maritime and freight consultancy, as it continues to expand its international advisory business.",
-   "segments": [
-    "freight",
-    "finance"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "9801cbef8f61",
-   "title": "US Army Corps Confirms Review of NJ Offshore Wind Farm Approval",
-   "link": "https://maritime-executive.com/article/us-army-corps-confirms-review-of-nj-offshore-wind-farm-approval",
-   "source": "marex",
-   "published": "2026-11-18T21:48:50Z",
-   "seen": "2026-11-19T02:32:30Z",
-   "lang": "en",
-   "excerpt": "The Trump administration’s opposition to the offshore wind energy sector continues with a series of efforts to review previously approved projects. In...",
-   "segments": [
-    "offshore"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "offshore-wind"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "e26bd2554395",
-   "title": "Singapore Shipyard Disagrees with UN Report of Arms Embargo Violation",
-   "link": "https://maritime-executive.com/article/singapore-shipyard-disagrees-with-un-report-of-arms-embargo-violation",
-   "source": "marex",
-   "published": "2026-11-18T21:36:48Z",
-   "seen": "2026-11-19T02:32:30Z",
-   "lang": "en",
-   "excerpt": "Singapore-based Penguin International issued a statement disagreeing with an UN panel’s assessment of a violation of the Libyan arms embargo. In a sta...",
    "segments": [
     "freight"
    ],
