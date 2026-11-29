@@ -1,69 +1,70 @@
 {
- "updated": "2026-11-29T07:22:05Z",
+ "updated": "2026-11-29T17:47:26Z",
  "sources": {
   "lastebil": {
    "state": "ok",
    "items": 20,
    "kept": 20,
-   "checked": "2026-11-29T07:22:05Z"
+   "checked": "2026-11-29T17:47:26Z"
   },
   "mtlogistikk": {
    "state": "ok",
    "items": 40,
    "kept": 40,
-   "checked": "2026-11-29T07:22:05Z"
+   "checked": "2026-11-29T17:47:26Z"
   },
   "regjeringen": {
    "state": "ok",
    "items": 98,
    "kept": 1,
-   "checked": "2026-11-29T07:22:05Z"
+   "checked": "2026-11-29T17:47:26Z"
   },
   "freightwaves": {
    "state": "ok",
    "items": 56,
    "kept": 56,
-   "checked": "2026-11-29T07:22:05Z"
+   "checked": "2026-11-29T17:47:26Z"
   },
   "splash": {
    "state": "ok",
    "items": 10,
    "kept": 10,
-   "checked": "2026-11-29T07:22:05Z"
+   "checked": "2026-11-29T17:47:26Z"
   },
   "hsn": {
    "state": "ok",
    "items": 20,
    "kept": 17,
-   "checked": "2026-11-29T07:22:05Z"
+   "checked": "2026-11-29T17:47:26Z"
   },
   "gcaptain": {
-   "state": "error",
-   "error": "HTTP Error 503: Service Unavailable",
-   "checked": "2026-11-29T07:22:05Z"
+   "state": "ok",
+   "items": 12,
+   "kept": 10,
+   "checked": "2026-11-29T17:47:26Z"
   },
   "marex": {
    "state": "ok",
    "items": 56,
    "kept": 37,
-   "checked": "2026-11-29T07:22:05Z"
+   "checked": "2026-11-29T17:47:26Z"
   },
   "containernews": {
    "state": "ok",
    "items": 10,
    "kept": 8,
-   "checked": "2026-11-29T07:22:05Z"
+   "checked": "2026-11-29T17:47:26Z"
   },
   "offshoreenergy": {
    "state": "error",
    "error": "HTTP Error 429: Too Many Requests",
-   "checked": "2026-11-29T07:22:05Z"
+   "checked": "2026-11-29T17:47:26Z"
   },
   "imn": {
    "state": "ok",
    "items": 10,
    "kept": 10,
-   "checked": "2026-11-29T07:22:05Z"
+   "checked": "2026-11-29T17:47:26Z"
   },
   "transinfo": {
    "state": "paused"

@@ -1,7 +1,185 @@
 {
- "updated": "2026-11-29T07:22:05Z",
+ "updated": "2026-11-29T17:47:26Z",
  "sample": false,
  "articles": [
+  {
+   "id": "692c4d7bd634",
+   "title": "Her er finalistene til IFOY Awards 2027 - for første gang er et norsk selskap nominert",
+   "link": "https://www.mtlogistikk.no/ifoy-awards-internlogistikk-kunstig-intelligens/her-er-finalistene-til-ifoy-awards-2027-for-forste-gang-er-et-norsk-selskap-nominert/1368761",
+   "source": "mtlogistikk",
+   "published": null,
+   "seen": "2026-11-29T17:47:26Z",
+   "lang": "no",
+   "excerpt": "",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "6e17ee654385",
+   "title": "Nirint Shipping launches direct Sagunto–Mariel service",
+   "link": "https://container-news.com/nirint-shipping-launches-direct-sagunto-mariel-service/",
+   "source": "containernews",
+   "published": "2026-11-29T17:00:50Z",
+   "seen": "2026-11-29T17:47:26Z",
+   "lang": "en",
+   "excerpt": "Nirint Shipping will launch a monthly container service linking Sagunto, near Valencia in Spain, directly with the Cuban port of Mariel. The first departure from Sagunto is scheduled for the last week of November 2026.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "9a75687ec631",
+   "title": "Maersk keeps Mexico inland fuel surcharge unchanged",
+   "link": "https://container-news.com/maersk-keeps-mexico-inland-fuel-surcharge-unchanged/",
+   "source": "containernews",
+   "published": "2026-11-29T15:30:36Z",
+   "seen": "2026-11-29T17:47:26Z",
+   "lang": "en",
+   "excerpt": "Maersk will continue to apply a temporary fuel surcharge of 2% of inland haulage charges in Mexico. The rate applies from 1 December 2026 for non-FMC shipments and from 1 January 2027 for FMC-regulated shipments.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "fuel-surcharge"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "c2cfbe5f229c",
+   "title": "Houthis Threaten Saudi Red Sea Ports As Coalition Mounts ‘Military Response’",
+   "link": "https://gcaptain.com/houthis-threaten-saudi-red-sea-ports-as-coalition-mounts-military-response/",
+   "source": "gcaptain",
+   "published": "2026-11-29T15:08:11Z",
+   "seen": "2026-11-29T17:47:26Z",
+   "lang": "en",
+   "excerpt": "By Eman Abouhassira and Ahmed Tolba Nov 29 (Reuters) – Yemen’s Iran-aligned Houthis threatened on Sunday to strike Saudi Arabia’s Red Sea ports, including Jeddah, in retaliation for what they said was a...",
+   "segments": [
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "chokepoint"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "4c1f0aea0755",
+   "title": "UNCTAD sees maritime trade stalling as container volumes grow",
+   "link": "https://container-news.com/unctad-sees-maritime-trade-stalling-as-container-volumes-grow/",
+   "source": "containernews",
+   "published": "2026-11-29T14:00:39Z",
+   "seen": "2026-11-29T17:47:26Z",
+   "lang": "en",
+   "excerpt": "Global seaborne trade is expected to stall in 2026, even as containerised trade grows by 3.3%, according to UN Trade and Development (UNCTAD). Container growth is forecast to slow from last year but still outpace maritime trade overall.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "21989dfdec9b",
+   "title": "CMA CGM restores Karachi call on EPIC service",
+   "link": "https://container-news.com/cma-cgm-restores-karachi-call-on-epic-service/",
+   "source": "containernews",
+   "published": "2026-11-29T12:00:53Z",
+   "seen": "2026-11-29T17:47:26Z",
+   "lang": "en",
+   "excerpt": "CMA CGM will reinstate Karachi on its EPIC service in December, restoring a call that was replaced by Colombo in May 2025. According to DynaLiners, Colombo will drop out of the revised rotation.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "506f8ec50e29",
+   "title": "Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground",
+   "link": "https://www.freightwaves.com/news/borderlands-mexico-tariffs-squeeze-north-american-automakers-as-chinese-rivals-gain-ground",
+   "source": "freightwaves",
+   "published": "2026-11-29T12:00:00Z",
+   "seen": "2026-11-29T17:47:26Z",
+   "lang": "en",
+   "excerpt": "Former Toyota Mexico CEO Luis Lozano says the U.S., Mexico and Canada need a unified industrial and trade strategy to compete with competition from China.",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": true,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "d2a2fd8cf3a6",
+   "title": "CMA CGM sets new FAK rates from South Asia to Europe and North Africa",
+   "link": "https://container-news.com/cma-cgm-sets-new-fak-rates-from-south-asia-to-europe-and-north-africa/",
+   "source": "containernews",
+   "published": "2026-11-29T10:30:50Z",
+   "seen": "2026-11-29T17:47:26Z",
+   "lang": "en",
+   "excerpt": "CMA CGM will apply new Freight All Kinds (FAK) rates on dry cargo from northwestern and southeastern India, Sri Lanka and Pakistan to Northern Europe, the Mediterranean and North Africa from 15 December 2026.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "79b9ff5d001c",
+   "title": "DP World win logistics service provider award for rail freight service",
+   "link": "https://container-news.com/dp-world-win-logistics-service-provider-award-for-rail-freight-service/",
+   "source": "containernews",
+   "published": "2026-11-29T09:00:17Z",
+   "seen": "2026-11-29T17:47:26Z",
+   "lang": "en",
+   "excerpt": "DP World’s Marine Services business, Multimodal Solutions, and Belgian logistics provider H.Essers have jointly received the 2026 Trailblazing Logistics Service Provider Award from the Flanders Institute for Logistics.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "intermodal"
+   ],
+   "paywall": false
+  },
   {
    "id": "1c7c6c21204f",
    "title": "HHLA ends stock exchange listing after minority shareholder squeeze-out",
@@ -20,24 +198,6 @@
    ],
    "policy": false,
    "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "68c934b1768f",
-   "title": "Her er finalistene til IFOY Awards 2027 - for første gang er et norsk selskap nominert",
-   "link": "https://www.mtlogistikk.no/ifoy-awards-internlogistikk-kunstig-intelligens/her-er-finalistene-til-ifoy-awards-2027-for-forste-gang-er-et-norsk-selskap-nominert/1368872",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-11-29T03:52:05Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
    "terms": [],
    "paywall": false
   },
@@ -61,6 +221,42 @@
    "terms": [
     "chokepoint"
    ],
+   "paywall": false
+  },
+  {
+   "id": "6f2fa2a73e2d",
+   "title": "US Disables Ship Trying To Leave Iran, As Tehran Vows To Confront Blockade",
+   "link": "https://gcaptain.com/us-disables-ship-trying-to-leave-iran-as-tehran-vows-to-confront-blockade/",
+   "source": "gcaptain",
+   "published": "2026-11-29T01:16:14Z",
+   "seen": "2026-11-29T17:47:26Z",
+   "lang": "en",
+   "excerpt": "DUBAI, Nov 28 (Reuters) – The US military said on Friday it disabled a commercial ship that attempted to run the US blockade of Iran, while an adviser to Iran’s supreme leader said Tehran would keep...",
+   "segments": [
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "e4b290439da8",
+   "title": "Viettel, Singtel Building Subsea Cable for Data-Hungry Vietnam",
+   "link": "https://gcaptain.com/viettel-singtel-building-subsea-cable-for-data-hungry-vietnam/",
+   "source": "gcaptain",
+   "published": "2026-11-29T00:58:27Z",
+   "seen": "2026-11-29T17:47:26Z",
+   "lang": "en",
+   "excerpt": "By Nguyen Xuan Quynh Nov 28, 2026 (Bloomberg) –A consortium led by Viettel Group and Singapore Telecommunications is beginning construction on a submarine cable system in Ho Chi Minh City as...",
+   "segments": [
+    "offshore"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
    "paywall": false
   },
   {
@@ -18163,218 +18359,6 @@
    "policy": false,
    "level": "international",
    "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "07d76ed366c3",
-   "title": "Explainer: West Africa’s fragmentation of maritime emissions pricing",
-   "link": "https://container-news.com/explainer-west-africas-fragmentation-of-maritime-emissions-pricing/",
-   "source": "containernews",
-   "published": "2026-11-18T22:31:21Z",
-   "seen": "2026-11-19T02:32:30Z",
-   "lang": "en",
-   "excerpt": "At the COP31 summit in Antalya, Guinea, Ivory Coast and Mauritania signed an agreement to coordinate carbon charges on ships calling at their ports.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "39e029f77e6e",
-   "title": "Clean tankers freight slumps as Persian Gulf transits slow amid attacks",
-   "link": "https://www.hellenicshippingnews.com/clean-tankers-freight-slumps-as-persian-gulf-transits-slow-amid-attacks/",
-   "source": "hsn",
-   "published": "2026-11-18T22:00:59Z",
-   "seen": "2026-11-19T02:32:30Z",
-   "lang": "en",
-   "excerpt": "Medium Range, or MR, tanker freight across Asia-Pacific slumped Nov. 18, falling w125 on a benchmark route from the Middle East due to slower oil flows through the risky waters of the Strait of Hormuz, market participants said.",
-   "segments": [
-    "freight",
-    "insurance"
-   ],
-   "subs": [
-    "tankers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "product-tanker",
-    "chokepoint"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "f4fd79998c2a",
-   "title": "Ship Recycling Markets Looking Stronger",
-   "link": "https://www.hellenicshippingnews.com/ship-recycling-markets-looking-stronger/",
-   "source": "hsn",
-   "published": "2026-11-18T22:00:59Z",
-   "seen": "2026-11-19T02:32:30Z",
-   "lang": "en",
-   "excerpt": "The ship recycling markets have regained momentum over the past week. In its latest weekly report, Best Oasis (www.best-oasis.com), a leading cash buyer of ships said that “the Indian ship recycling market has started to regain momentum …",
-   "segments": [
-    "freight"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "recycling"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "3c7e3996a2ec",
-   "title": "Shipping industry urges governments to agree on global GHG regulations to provide regulatory certainty and incentivize maritime decarbonization",
-   "link": "https://www.hellenicshippingnews.com/shipping-industry-urges-governments-to-agree-on-global-ghg-regulations-to-provide-regulatory-certainty-and-incentivize-maritime-decarbonization/",
-   "source": "hsn",
-   "published": "2026-11-18T22:00:58Z",
-   "seen": "2026-11-19T02:32:30Z",
-   "lang": "en",
-   "excerpt": "In advance of the UN International Maritime Organization (IMO) Marine Environment Protection Committee (MEPC 85), which meets in London from 30 November to 4 December 2026, this statement is made jointly by BIMCO, CLIA, IBIA, ICS …",
-   "segments": [
-    "freight"
-   ],
-   "subs": [],
-   "policy": true,
-   "level": "international",
-   "terms": [
-    "imo",
-    "imo-nzf",
-    "bimco"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "88376c23c99e",
-   "title": "Baltic Dry Index Recovers",
-   "link": "https://www.hellenicshippingnews.com/baltic-dry-index-recovers/",
-   "source": "hsn",
-   "published": "2026-11-18T22:00:57Z",
-   "seen": "2026-11-19T02:32:30Z",
-   "lang": "en",
-   "excerpt": "The Baltic Exchange’s dry bulk freight index, which tracks rates for ships carrying dry bulk commodities, rose by 0.7% to 2,914 points on Wednesday, after a 1% decrease in the prior session.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "drybulk"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "bdi",
-    "baltic-exchange",
-    "dry-bulk",
-    "capesize"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "0d90a967d402",
-   "title": "Guinea climbs to third-largest iron ore exporter as shipments surpass 5m tonnes",
-   "link": "https://www.hellenicshippingnews.com/guinea-climbs-to-third-largest-iron-ore-exporter-as-shipments-surpass-5m-tonnes/",
-   "source": "hsn",
-   "published": "2026-11-18T22:00:57Z",
-   "seen": "2026-11-19T02:32:30Z",
-   "lang": "en",
-   "excerpt": "“In October 2026, Guinea became the world’s third-largest iron ore exporter, with exports surpassing 5m tonnes for the first time and accounting for 3% of global iron ore volumes.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "drybulk"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "0c35ebccbbaa",
-   "title": "Iran’s Hormuz blacklist reshapes flows, but exports hold",
-   "link": "https://www.hellenicshippingnews.com/irans-hormuz-blacklist-reshapes-flows-but-exports-hold/",
-   "source": "hsn",
-   "published": "2026-11-18T22:00:55Z",
-   "seen": "2026-11-19T02:32:30Z",
-   "lang": "en",
-   "excerpt": "Iran has designated more than half the tankers involved in Gulf shuttle operations, but so far the restrictions have not reduced the volume of oil moving through the shuttle relay.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "chokepoint"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "d6bfa80c7034",
-   "title": "Shipping may not return to previous operating environment: CMES",
-   "link": "https://www.hellenicshippingnews.com/shipping-may-not-return-to-previous-operating-environment-cmes/",
-   "source": "hsn",
-   "published": "2026-11-18T22:00:53Z",
-   "seen": "2026-11-19T02:32:30Z",
-   "lang": "en",
-   "excerpt": "Shipping companies must prepare for lasting changes in trade and security patterns rather than wait for previous operating conditions to return, Wang Yongxin, president of state-controlled China Merchants Energy Shipping, said.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "fd6102c37bdc",
-   "title": "Hafnia Limited Announces Third Quarter Net Profit Of USD 170.8 million",
-   "link": "https://www.hellenicshippingnews.com/hafnia-limited-announces-third-quarter-net-profit-of-usd-170-8-million/",
-   "source": "hsn",
-   "published": "2026-11-18T22:00:51Z",
-   "seen": "2026-11-19T02:32:30Z",
-   "lang": "en",
-   "excerpt": "Hafnia Limited, a leading product tanker company with a diversified and modern fleet of over 100 vessels, announced results for the three and nine months ended 30 September 2026.",
-   "segments": [
-    "freight",
-    "finance"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [
-    "product-tanker"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "0993357d9c2f",
-   "title": "Golar LNG Limited Interim results for the period ended September 30, 2026",
-   "link": "https://www.hellenicshippingnews.com/golar-lng-limited-interim-results-for-the-period-ended-september-30-2026/",
-   "source": "hsn",
-   "published": "2026-11-18T22:00:47Z",
-   "seen": "2026-11-19T02:32:30Z",
-   "lang": "en",
-   "excerpt": "Recent highlights • Golar LNG Limited reports Q3 2026 net income attributable to Golar of $23 million inclusive of $12 million of non-cash items1, Adjusted EBITDA1 of $56 million and Total Golar Cash1 of $711 million, before proceeds of a …",
-   "segments": [
-    "freight",
-    "finance"
-   ],
-   "subs": [
-    "gas"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "lng",
-    "loan-types"
-   ],
    "paywall": false
   }
  ]
