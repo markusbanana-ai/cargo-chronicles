@@ -1,14 +1,35 @@
 {
- "updated": "2026-11-28T23:39:01Z",
+ "updated": "2026-11-29T07:22:05Z",
  "sample": false,
  "articles": [
   {
-   "id": "692c4d7bd634",
+   "id": "1c7c6c21204f",
+   "title": "HHLA ends stock exchange listing after minority shareholder squeeze-out",
+   "link": "https://container-news.com/hhla-ends-stock-exchange-listing-after-minority-shareholder-squeeze-out/",
+   "source": "containernews",
+   "published": "2026-11-29T05:00:35Z",
+   "seen": "2026-11-29T07:22:05Z",
+   "lang": "en",
+   "excerpt": "Hamburger Hafen und Logistik AG (HHLA) has ended its stock exchange listing after the squeeze-out of its minority shareholders was entered in the commercial register. Trading in HHLA shares ceased following the registration.",
+   "segments": [
+    "freight",
+    "finance"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "68c934b1768f",
    "title": "Her er finalistene til IFOY Awards 2027 - for første gang er et norsk selskap nominert",
-   "link": "https://www.mtlogistikk.no/ifoy-awards-internlogistikk-kunstig-intelligens/her-er-finalistene-til-ifoy-awards-2027-for-forste-gang-er-et-norsk-selskap-nominert/1368761",
+   "link": "https://www.mtlogistikk.no/ifoy-awards-internlogistikk-kunstig-intelligens/her-er-finalistene-til-ifoy-awards-2027-for-forste-gang-er-et-norsk-selskap-nominert/1368872",
    "source": "mtlogistikk",
    "published": null,
-   "seen": "2026-11-28T23:39:01Z",
+   "seen": "2026-11-29T03:52:05Z",
    "lang": "no",
    "excerpt": "",
    "segments": [
@@ -17,6 +38,48 @@
    "subs": [],
    "policy": false,
    "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "a96924d83298",
+   "title": "Ocean Alliance set to route FAL1 via Suez in both directions",
+   "link": "https://container-news.com/ocean-alliance-set-to-route-fal1-via-suez-in-both-directions/",
+   "source": "containernews",
+   "published": "2026-11-29T02:00:48Z",
+   "seen": "2026-11-29T07:22:05Z",
+   "lang": "en",
+   "excerpt": "The Ocean Alliance is set to route the westbound leg of its Far East–North Europe FAL1 service through the Suez Canal, according to DynaLiners. The CMA CGM-operated service resumed eastbound Suez transits in October.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "chokepoint"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "60d572b9b8d7",
+   "title": "Ohi container terminals earn Tokyo’s first Carbon Neutral Port certification",
+   "link": "https://container-news.com/ohi-container-terminals-earn-tokyos-first-carbon-neutral-port-certification/",
+   "source": "containernews",
+   "published": "2026-11-29T00:00:45Z",
+   "seen": "2026-11-29T07:22:05Z",
+   "lang": "en",
+   "excerpt": "Terminals No. 1 and No. 2 at Tokyo’s Ohi Container Wharf have become the first in the Port of Tokyo to receive Japan’s Carbon Neutral Port (CNP) certification.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
    "terms": [],
    "paywall": false
   },
@@ -18312,63 +18375,6 @@
     "lng",
     "loan-types"
    ],
-   "paywall": false
-  },
-  {
-   "id": "6f5edde1465a",
-   "title": "Response to Hafnia’s Intention to Exit its Shareholding in TORM",
-   "link": "https://www.hellenicshippingnews.com/response-to-hafnias-intention-to-exit-its-shareholding-in-torm/",
-   "source": "hsn",
-   "published": "2026-11-18T22:00:45Z",
-   "seen": "2026-11-19T02:32:30Z",
-   "lang": "en",
-   "excerpt": "The Board of TORM plc (“TORM”) (Nasdaq: TRMD or TRMD A) notes the announcement today by Hafnia Limited (“Hafnia”) regarding the proposed distribution of its approximately 19.8% shareholding in TORM to their shareholders.",
-   "segments": [
-    "finance"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [
-    "mna"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "bb0b504a4e2f",
-   "title": "CoCaptain Agentic Workflows: Putting the Veson Platform to Work for Operations, Chartering, and Claims",
-   "link": "https://www.hellenicshippingnews.com/cocaptain-agentic-workflows-putting-the-veson-platform-to-work-for-operations-chartering-and-claims/",
-   "source": "hsn",
-   "published": "2026-11-18T22:00:43Z",
-   "seen": "2026-11-19T02:32:30Z",
-   "lang": "en",
-   "excerpt": "With CoCaptain Agentic Workflows, the Veson Platform takes on more of the work it was built to manage. These prebuilt, configurable workflows automate routine tasks across Chartering, Operations, and Claims, helping teams keep information …",
-   "segments": [
-    "freight",
-    "insurance"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "3e69b15ccd95",
-   "title": "SeaVint 1.5: A Chief Officer’s Free Paperwork Program For Ships Now Keeps Hours Of Rest",
-   "link": "https://www.hellenicshippingnews.com/seavint-1-5-a-chief-officers-free-paperwork-program-for-ships-now-keeps-hours-of-rest/",
-   "source": "hsn",
-   "published": "2026-11-18T22:00:41Z",
-   "seen": "2026-11-19T02:32:30Z",
-   "lang": "en",
-   "excerpt": "SeaVint, a maritime software project started by a serving chief officer on a gas carrier, has released version 1.5 of SeaVint for the Master, a free Windows program that takes routine paperwork off the bridge.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
    "paywall": false
   }
  ]
