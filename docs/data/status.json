@@ -1,76 +1,77 @@
 {
- "updated": "2026-12-03T17:16:47Z",
+ "updated": "2026-12-04T09:39:28Z",
  "sources": {
   "lastebil": {
    "state": "ok",
    "items": 20,
    "kept": 20,
-   "checked": "2026-12-03T17:16:47Z"
+   "checked": "2026-12-04T09:39:28Z"
   },
   "mtlogistikk": {
    "state": "ok",
    "items": 40,
    "kept": 40,
-   "checked": "2026-12-03T17:16:47Z"
+   "checked": "2026-12-04T09:39:28Z"
   },
   "regjeringen": {
    "state": "ok",
    "items": 99,
    "kept": 2,
-   "checked": "2026-12-03T17:16:47Z"
+   "checked": "2026-12-04T09:39:28Z"
   },
   "freightwaves": {
    "state": "ok",
    "items": 56,
    "kept": 56,
-   "checked": "2026-12-03T17:16:47Z"
+   "checked": "2026-12-04T09:39:28Z"
   },
   "splash": {
    "state": "ok",
    "items": 10,
-   "kept": 9,
-   "checked": "2026-12-03T17:16:47Z"
+   "kept": 8,
+   "checked": "2026-12-04T09:39:28Z"
   },
   "hsn": {
    "state": "ok",
    "items": 20,
-   "kept": 15,
-   "checked": "2026-12-03T17:16:47Z"
+   "kept": 17,
+   "checked": "2026-12-04T09:39:28Z"
   },
   "gcaptain": {
    "state": "ok",
    "items": 12,
-   "kept": 11,
-   "checked": "2026-12-03T17:16:47Z"
+   "kept": 10,
+   "checked": "2026-12-04T09:39:28Z"
   },
   "marex": {
    "state": "ok",
-   "items": 81,
-   "kept": 40,
-   "checked": "2026-12-03T17:16:47Z"
+   "items": 92,
+   "kept": 49,
+   "checked": "2026-12-04T09:39:28Z"
   },
   "containernews": {
-   "state": "error",
-   "error": "The read operation timed out",
-   "checked": "2026-12-03T17:16:47Z"
+   "state": "ok",
+   "items": 10,
+   "kept": 9,
+   "checked": "2026-12-04T09:39:28Z"
   },
   "offshoreenergy": {
    "state": "error",
    "error": "HTTP Error 429: Too Many Requests",
-   "checked": "2026-12-03T17:16:47Z"
+   "checked": "2026-12-04T09:39:28Z"
   },
   "imn": {
    "state": "ok",
    "items": 10,
    "kept": 10,
-   "checked": "2026-12-03T17:16:47Z"
+   "checked": "2026-12-04T09:39:28Z"
   },
   "transinfo": {
    "state": "paused"
   },
   "_markets": {
    "brent": "error: The read operation timed out",
-   "fx": "ok (299 points)"
+   "fx": "ok (298 points)"
   }
  }
 }
