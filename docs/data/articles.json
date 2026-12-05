@@ -1,14 +1,52 @@
 {
- "updated": "2026-12-05T02:53:21Z",
+ "updated": "2026-12-05T11:53:19Z",
  "sample": false,
  "articles": [
   {
-   "id": "377ff679738e",
+   "id": "16db6c7042fd",
+   "title": "DP World to take slots on ZIM’s Levant Black Sea Express",
+   "link": "https://container-news.com/dp-world-to-take-slots-on-zims-levant-black-sea-express/",
+   "source": "containernews",
+   "published": "2026-12-05T11:00:23Z",
+   "seen": "2026-12-05T11:53:19Z",
+   "lang": "en",
+   "excerpt": "DP World Shipping Solutions will take slots on ZIM’s recently relaunched Levant Black Sea Express (LBX) and market the service as Israel–Black Sea. The service calls at Ashdod and Haifa before sailing to Constanta and Varna.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "9f3efbc4140e",
+   "title": "Nebraska troopers find $119K in stolen copper inside semi with fake plates",
+   "link": "https://www.freightwaves.com/news/nebraska-troopers-find-119k-in-stolen-copper-inside-semi-with-fake-plates",
+   "source": "freightwaves",
+   "published": "2026-12-05T11:00:00Z",
+   "seen": "2026-12-05T11:53:19Z",
+   "lang": "en",
+   "excerpt": "Troopers arrested two men on suspicion of receiving stolen property. The Mississippi Department of Public Safety assisted the investigation.",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "lou"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "45577e0ea9b5",
    "title": "Fra krigssonen til Svalbard – blant DHLs mest spesielle transporter i 2026",
-   "link": "https://www.mtlogistikk.no/dhl-group-flytransport-spesialtransport/fra-krigssonen-til-svalbard-blant-dhls-mest-spesielle-transporter-i-2026/1373993",
+   "link": "https://www.mtlogistikk.no/dhl-group-flytransport-spesialtransport/fra-krigssonen-til-svalbard-blant-dhls-mest-spesielle-transporter-i-2026/1374355",
    "source": "mtlogistikk",
    "published": null,
-   "seen": "2026-12-05T02:53:21Z",
+   "seen": "2026-12-05T09:23:19Z",
    "lang": "no",
    "excerpt": "",
    "segments": [
@@ -18,6 +56,137 @@
    "policy": false,
    "level": "national",
    "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "ac978a347dae",
+   "title": "Emirates Shipping Line and Wan Hai to launch India–Red Sea service",
+   "link": "https://container-news.com/emirates-shipping-line-and-wan-hai-to-launch-india-red-sea-service/",
+   "source": "containernews",
+   "published": "2026-12-05T09:00:20Z",
+   "seen": "2026-12-05T11:53:19Z",
+   "lang": "en",
+   "excerpt": "Emirates Shipping Line and Wan Hai Lines will launch a joint service in mid-December linking Mundra and Nhava Sheva with Jeddah and Aqaba. Each carrier will deploy two ships, with the four vessels averaging 2,800 TEU each.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "chokepoint",
+    "teu"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "b6e48c6a2e8b",
+   "title": "Straits Orient Lines launches fortnightly Port Klang–east India service",
+   "link": "https://container-news.com/straits-orient-lines-launches-fortnightly-port-klang-east-india-service/",
+   "source": "containernews",
+   "published": "2026-12-05T07:00:59Z",
+   "seen": "2026-12-05T11:53:19Z",
+   "lang": "en",
+   "excerpt": "Straits Orient Lines has launched the Straits East Coast Service (SES), linking Malaysia’s Port Klang with Visakhapatnam and Chennai on India’s east coast. The carrier operates the loop with a single 1,700 TEU vessel.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": true,
+   "level": "international",
+   "terms": [
+    "teu"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "caa3728707dd",
+   "title": "CU Lines to operate Red Sea Express alone after X-Press Feeders exits",
+   "link": "https://container-news.com/cu-lines-to-operate-red-sea-express-alone-after-x-press-feeders-exits/",
+   "source": "containernews",
+   "published": "2026-12-05T05:00:57Z",
+   "seen": "2026-12-05T11:53:19Z",
+   "lang": "en",
+   "excerpt": "X-Press Feeders has withdrawn from the China–Red Sea service it operated jointly with CU Lines. CU Lines will continue to run the Red Sea Express (REX) independently, using vessels ranging from 1,500 to 2,800 TEU, as reported by …",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "chokepoint",
+    "transshipment",
+    "teu"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "14d8f4aa310c",
+   "title": "Arkas to end slot charter on Hapag-Lloyd’s WAX service",
+   "link": "https://container-news.com/arkas-to-end-slot-charter-on-hapag-lloyds-wax-service/",
+   "source": "containernews",
+   "published": "2026-12-05T03:00:01Z",
+   "seen": "2026-12-05T11:53:19Z",
+   "lang": "en",
+   "excerpt": "Arkas will stop chartering slots on Hapag-Lloyd’s Mediterranean–West Africa Express (WAX), which Arkas markets as its West Africa Service (WBS). Hapag-Lloyd will continue to operate the full port rotation.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "d58eb879ba92",
+   "title": "40 Percent More Cruise Calls at Ports of Stockholm in 2027",
+   "link": "https://maritime-executive.com/article/40-percent-more-cruise-calls-at-ports-of-stockholm-in-2027",
+   "source": "marex",
+   "published": "2026-12-05T02:57:29Z",
+   "seen": "2026-12-05T11:53:19Z",
+   "lang": "en",
+   "excerpt": "Cruise traffic at Ports of Stockholm continues to grow strongly. In 2027, the ports are expected to welcome 216 cruise calls, an increase of 40 percen...",
+   "segments": [
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "bd6d90a3000a",
+   "title": "ClassNK Grants AiP for Ice Class IC 40,000 DWT Bulk Carrier",
+   "link": "https://maritime-executive.com/article/classnk-grants-aip-for-ice-class-ic-40-000-dwt-bulk-carrier-compliant-with-eedi-phase-3",
+   "source": "marex",
+   "published": "2026-12-05T02:56:14Z",
+   "seen": "2026-12-05T11:53:19Z",
+   "lang": "en",
+   "excerpt": "ClassNK has granted an Approval in Principle (AiP) for the design of a 40,000 DWT bulk carrier developed by Imabari Shipbuilding Co., Ltd. (‘Imabari S...",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "drybulk"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "class-society",
+    "dwt",
+    "dry-bulk"
+   ],
    "paywall": false
   },
   {
@@ -1281,6 +1450,26 @@
    "paywall": false
   },
   {
+   "id": "e258d6647e14",
+   "title": "CMP Opens the Container Terminal of the Future in Copenhagen",
+   "link": "https://maritime-executive.com/article/cmp-opens-the-container-terminal-of-the-future-in-copenhagen",
+   "source": "marex",
+   "published": "2026-12-04T16:31:36Z",
+   "seen": "2026-12-04T09:39:28Z",
+   "lang": "en",
+   "excerpt": "Today, Copenhagen Malmö Port (CMP) brings its new container terminal in Ydre Nordhavn into operation. The modern, future-proof terminal strengthens Co...",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
    "id": "7cc384a5d58e",
    "title": "Vant statlige distribusjons-kontrakter",
    "link": "https://www.mtlogistikk.no/aktiv-norgesdistribusjon-avisdistribusjon-helthjem/vant-statlige-distribusjons-kontrakter/1374470",
@@ -2495,26 +2684,6 @@
     "offshore"
    ],
    "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "e258d6647e14",
-   "title": "CMP Opens the Container Terminal of the Future in Copenhagen",
-   "link": "https://maritime-executive.com/article/cmp-opens-the-container-terminal-of-the-future-in-copenhagen",
-   "source": "marex",
-   "published": "2026-12-04T02:31:36Z",
-   "seen": "2026-12-04T09:39:28Z",
-   "lang": "en",
-   "excerpt": "Today, Copenhagen Malmö Port (CMP) brings its new container terminal in Ydre Nordhavn into operation. The modern, future-proof terminal strengthens Co...",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "containers"
-   ],
    "policy": false,
    "level": "international",
    "terms": [],
@@ -18208,177 +18377,6 @@
    "terms": [
     "recycling",
     "bimco"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "011e1c369742",
-   "title": "Banchero Costa Weekly Market Report, Week 47 2026",
-   "link": "https://www.hellenicshippingnews.com/banchero-costa-weekly-market-report-week-47-2026/",
-   "source": "hsn",
-   "published": "2026-11-24T22:00:54Z",
-   "seen": "2026-11-24T23:52:50Z",
-   "lang": "en",
-   "excerpt": "Steel products are one of the most important dry bulk commodities, accounting for 4.2 percent of all seaborne dry bulk trade in 2025,",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "drybulk",
-    "reports"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "dry-bulk"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "288cbf8a1149",
-   "title": "War-related pollution: who pays?",
-   "link": "https://www.hellenicshippingnews.com/war-related-pollution-who-pays/",
-   "source": "hsn",
-   "published": "2026-11-24T22:00:53Z",
-   "seen": "2026-11-24T23:52:50Z",
-   "lang": "en",
-   "excerpt": "Several international conventions establish strict shipowner liability backed by compulsory insurance. These include the 1992 International Convention on Civil Liability for Oil Pollution Damage (CLC), the 2001 International Convention on …",
-   "segments": [
-    "freight",
-    "insurance"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "bunkers"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "0330d2ace9ae",
-   "title": "Tresco Group acquires Green Maritime and sets course for seagoing shipping",
-   "link": "https://www.hellenicshippingnews.com/tresco-group-acquires-green-maritime-and-sets-course-for-seagoing-shipping/",
-   "source": "hsn",
-   "published": "2026-11-24T22:00:52Z",
-   "seen": "2026-11-24T23:52:50Z",
-   "lang": "en",
-   "excerpt": "Tresco, the Antwerp-based leader in inland navigation software backed by Strada Partners, has acquired Green Maritime, the Dutch specialist in operational data on board seagoing vessels.",
-   "segments": [
-    "freight",
-    "finance"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "6d9030db75ab",
-   "title": "ENGINE: East of Suez Bunker Fuel Availability Outlook",
-   "link": "https://www.hellenicshippingnews.com/engine-east-of-suez-bunker-fuel-availability-outlook-211/",
-   "source": "hsn",
-   "published": "2026-11-24T22:00:51Z",
-   "seen": "2026-11-24T23:52:50Z",
-   "lang": "en",
-   "excerpt": "Singapore and Malaysia Bunker fuel availability remains tight in Singapore, with terminal loading slots and barge capacity largely booked through November for most suppliers.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "reports"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "bunkers"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "45b15b96ab37",
-   "title": "Intermodal Weekly Market Report Week 47 2026 Broker’s Insight",
-   "link": "https://www.hellenicshippingnews.com/intermodal-weekly-market-report-week-47-2026-brokers-insight/",
-   "source": "hsn",
-   "published": "2026-11-24T22:00:50Z",
-   "seen": "2026-11-24T23:52:50Z",
-   "lang": "en",
-   "excerpt": "Brazil traditionally holds a prominent role in Atlantic Basin crude trading, with the expansion of its offshore production further underpinning",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "reports"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "intermodal"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "788955b8e50c",
-   "title": "CMB.TECH Announces Q3 2026 Results – Mineral Europa: a new dawn for shipping",
-   "link": "https://www.hellenicshippingnews.com/cmb-tech-announces-q3-2026-results-mineral-europa-a-new-dawn-for-shipping/",
-   "source": "hsn",
-   "published": "2026-11-24T22:00:49Z",
-   "seen": "2026-11-24T23:52:50Z",
-   "lang": "en",
-   "excerpt": "CMB.TECH NV reports its unaudited financial results today for the third quarter ended 30 September 2026. HIGHLIGHTS Financial highlights: Profit for the period of USD 373.9 million in Q3 2026.",
-   "segments": [
-    "freight",
-    "finance"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "ebitda",
-    "backlog"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "17e8ee16733f",
-   "title": "UK and EU aim to link emissions trading schemes by January 2028",
-   "link": "https://www.hellenicshippingnews.com/uk-and-eu-aim-to-link-emissions-trading-schemes-by-january-2028/",
-   "source": "hsn",
-   "published": "2026-11-24T22:00:47Z",
-   "seen": "2026-11-24T23:52:50Z",
-   "lang": "en",
-   "excerpt": "The UK and EU have agreed to link their emissions trading systems, targeting 1 January 2028 for the arrangement to take effect alongside the UK’s planned expansion of carbon pricing to international shipping.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [],
-   "policy": true,
-   "level": "international",
-   "terms": [
-    "eu-ets"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "b3b37aa23998",
-   "title": "Russia’s Baltic Military Sealift Under Attack Across Two Fronts",
-   "link": "https://www.hellenicshippingnews.com/russias-baltic-military-sealift-under-attack-across-two-fronts/",
-   "source": "hsn",
-   "published": "2026-11-24T22:00:45Z",
-   "seen": "2026-11-24T23:52:50Z",
-   "lang": "en",
-   "excerpt": "The two Russian vessels struck by drones within 24 hours in the Gulf of Finland and at the Libyan port of Benghazi were part of a coordinated fleet of cargo ships integral to supplying weapons and military equipment to African countries.",
-   "segments": [
-    "freight",
-    "insurance"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "sanctions",
-    "roro"
    ],
    "paywall": false
   }
