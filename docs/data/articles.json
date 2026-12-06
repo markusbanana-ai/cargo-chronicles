@@ -1,7 +1,132 @@
 {
- "updated": "2026-12-06T02:19:05Z",
+ "updated": "2026-12-06T11:49:44Z",
  "sample": false,
  "articles": [
+  {
+   "id": "377ff679738e",
+   "title": "Fra krigssonen til Svalbard – blant DHLs mest spesielle transporter i 2026",
+   "link": "https://www.mtlogistikk.no/dhl-group-flytransport-spesialtransport/fra-krigssonen-til-svalbard-blant-dhls-mest-spesielle-transporter-i-2026/1373993",
+   "source": "mtlogistikk",
+   "published": null,
+   "seen": "2026-12-06T11:49:44Z",
+   "lang": "no",
+   "excerpt": "",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "d42a54650a52",
+   "title": "Namsung adds fortnightly Oita call to South Korea–Japan service",
+   "link": "https://container-news.com/namsung-adds-fortnightly-oita-call-to-south-korea-japan-service/",
+   "source": "containernews",
+   "published": "2026-12-06T09:50:02Z",
+   "seen": "2026-12-06T11:49:44Z",
+   "lang": "en",
+   "excerpt": "Namsung Shipping will add Oita to its BJ1 service between South Korea and Japan. Oita will alternate with Hakata as the final Japanese port before the vessel returns to Busan, giving Oita a call every two weeks.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "teu"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "c81ff3da09c4",
+   "title": "Maersk to launch Jakarta–Tanjung Pelepas shuttle and add Subic Bay to PH1",
+   "link": "https://container-news.com/maersk-to-launch-jakarta-tanjung-pelepas-shuttle-and-add-subic-bay-to-ph1/",
+   "source": "containernews",
+   "published": "2026-12-06T07:30:01Z",
+   "seen": "2026-12-06T11:49:44Z",
+   "lang": "en",
+   "excerpt": "Maersk will expand its Indonesian feeder network in late December 2026 with a weekly shuttle between Jakarta and Tanjung Pelepas. The carrier will deploy a single 2,500 TEU vessel on the new service, which it will market as IN3.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "transshipment",
+    "teu"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "8761e80fff01",
+   "title": "Caribbean Feeder Services restores Port of Spain call on weekly Guyana loop",
+   "link": "https://container-news.com/caribbean-feeder-services-restores-port-of-spain-call-on-weekly-guyana-loop/",
+   "source": "containernews",
+   "published": "2026-12-06T05:00:25Z",
+   "seen": "2026-12-06T11:49:44Z",
+   "lang": "en",
+   "excerpt": "Caribbean Feeder Services (CFS) has reinstated Port of Spain on its weekly Guyana–Trinidad and Tobago Service (TGS). The revised rotation gives Port of Spain a direct weekly sailing to Georgetown, Guyana.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "transshipment"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "63a40fd12487",
+   "title": "Minstelønnen for godssjåfører økt med 6,8 prosent",
+   "link": "https://www.mtlogistikk.no/allmenngjoring-minstelonn-tariffnemnda/minstelonnen-for-godssjaforer-okt-med-68-prosent/1365968",
+   "source": "mtlogistikk",
+   "published": null,
+   "seen": "2026-12-06T03:19:44Z",
+   "lang": "no",
+   "excerpt": "",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "67ed1cbb89c4",
+   "title": "MTT Shipping orders four feeder ships from Linhai Huipu",
+   "link": "https://container-news.com/mtt-shipping-orders-four-feeder-ships-from-linhai-huipu/",
+   "source": "containernews",
+   "published": "2026-12-06T03:00:23Z",
+   "seen": "2026-12-06T11:49:44Z",
+   "lang": "en",
+   "excerpt": "Malaysia’s MTT Shipping has ordered four containerships from China’s Linhai Huipu Shipbuilding. The order comprises two 1,100 TEU ships and two 1,400 TEU ships, with a combined capacity of 5,000 TEU.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "transshipment",
+    "liner",
+    "teu"
+   ],
+   "paywall": false
+  },
   {
    "id": "57b209f5bbf4",
    "title": "Spot and rejection rate separation suggests shipper strategy shift",
@@ -42,24 +167,6 @@
    "terms": [
     "congestion"
    ],
-   "paywall": false
-  },
-  {
-   "id": "45577e0ea9b5",
-   "title": "Fra krigssonen til Svalbard – blant DHLs mest spesielle transporter i 2026",
-   "link": "https://www.mtlogistikk.no/dhl-group-flytransport-spesialtransport/fra-krigssonen-til-svalbard-blant-dhls-mest-spesielle-transporter-i-2026/1374355",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-12-05T23:49:05Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [],
    "paywall": false
   },
   {
@@ -18284,100 +18391,6 @@
     "shadow-fleet",
     "sanctions"
    ],
-   "paywall": false
-  },
-  {
-   "id": "f665ee1c5e07",
-   "title": "Judge Denies Release of Tanker as Owners Seek to Limit Liabilities",
-   "link": "https://maritime-executive.com/article/judge-denies-release-of-tanker-as-owners-seek-to-limit-liabilities",
-   "source": "marex",
-   "published": "2026-11-25T01:46:39Z",
-   "seen": "2026-11-25T08:28:40Z",
-   "lang": "en",
-   "excerpt": "Legal claims are mounting in the days following the tanker Atlantic Asphalt plowing into the docked river cruise ship American Heritage. While the sal...",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "tankers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "354c529a4963",
-   "title": "Nå starter logistikkhodepinen på E16",
-   "link": "https://www.mtlogistikk.no/anlegg-e16-laerdalstunnelen/na-starter-logistikkhodepinen-pa-e16/1361967",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-11-25T00:43:40Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "local",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "e2bc071769f6",
-   "title": "Who loses when Hormuz normalizes",
-   "link": "https://container-news.com/who-loses-when-hormuz-normalizes/",
-   "source": "containernews",
-   "published": "2026-11-25T00:24:10Z",
-   "seen": "2026-11-25T08:28:40Z",
-   "lang": "en",
-   "excerpt": "Most analysis of the Hormuz crisis has asked who pays for disruption. For 2027, the more consequential question is who pays for its end.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "chokepoint"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "e31347b10afe",
-   "title": "Russian Navy Shut Out of Sea of Azov by Wreckage of the Kerch Bridge",
-   "link": "https://maritime-executive.com/article/russian-navy-shut-out-of-sea-of-azov-by-wreckage-of-the-kerch-bridge",
-   "source": "marex",
-   "published": "2026-11-24T23:54:00Z",
-   "seen": "2026-11-25T08:28:40Z",
-   "lang": "en",
-   "excerpt": "The full strategic implications of the loss of the Kerch Strait road bridge will take time to shake out, but it is already clear that the destruction...",
-   "segments": [
-    "insurance"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "e286973a2197",
-   "title": "Video: Philippine Patrol Vessel Maneuvers to Avoid Chinese Maritime Militia",
-   "link": "https://maritime-executive.com/article/video-philippine-patrol-vessel-maneuvers-to-avoid-chinese-maritime-militia",
-   "source": "marex",
-   "published": "2026-11-24T23:12:56Z",
-   "seen": "2026-11-24T23:52:50Z",
-   "lang": "en",
-   "excerpt": "Philippine officials are reporting a new encounter with the Chinese in the Spratly Islands, but unlike other recent incidents, they were able to maneu...",
-   "segments": [
-    "freight"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
    "paywall": false
   }
  ]
