@@ -1,14 +1,215 @@
 {
- "updated": "2026-12-06T11:49:44Z",
+ "updated": "2026-12-06T20:27:49Z",
  "sample": false,
  "articles": [
   {
-   "id": "377ff679738e",
+   "id": "abee4ddd3ea1",
+   "title": "South Korea to Support Port Digitization in Indonesia",
+   "link": "https://maritime-executive.com/article/south-korea-to-support-port-digitization-in-indonesia",
+   "source": "marex",
+   "published": "2026-12-06T19:58:00Z",
+   "seen": "2026-12-06T20:27:49Z",
+   "lang": "en",
+   "excerpt": "South Korea’s Busan Port Authority (BPA) has partnered with the Asian Development Bank (ADB) to roll out its digital twin platform in the Indonesian p...",
+   "segments": [
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "3c4698d2f236",
+   "title": "Djibouti Seeks Bigger Role in the East African Feeder Shipping Market",
+   "link": "https://maritime-executive.com/article/djibouti-seeks-bigger-role-in-the-east-african-feeder-shipping-market",
+   "source": "marex",
+   "published": "2026-12-06T19:56:00Z",
+   "seen": "2026-12-06T20:27:49Z",
+   "lang": "en",
+   "excerpt": "Djibouti’s advanced port infrastructure continues to play an outsized role in the Horn of Africa and Red Sea shipping market. Djibouti’s strategic loc...",
+   "segments": [
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "transshipment",
+    "chokepoint"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "c92cdc52ac41",
+   "title": "Cosco Announces Further Expansion Plans at Chancay Port",
+   "link": "https://maritime-executive.com/article/cosco-announces-further-expansion-plans-at-chancay-port",
+   "source": "marex",
+   "published": "2026-12-06T19:55:00Z",
+   "seen": "2026-12-06T20:27:49Z",
+   "lang": "en",
+   "excerpt": "After almost two years in operation, Peru’s Chancay port has firmed up its position as a logistics hub connecting South America and Asia. This year, f...",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "7bc277a8b591",
+   "title": "Boxship That Completed South Korea’s First Arctic Voyage Put Up for Sale",
+   "link": "https://maritime-executive.com/article/south-korea-s-boxship-that-completed-first-arctic-voyage-put-up-for-sale",
+   "source": "marex",
+   "published": "2026-12-06T19:47:00Z",
+   "seen": "2026-12-06T20:27:49Z",
+   "lang": "en",
+   "excerpt": "A celebrated South Korean test voyage through the Arctic has exposed the challenging commercial realities of navigating the region. The company behind...",
+   "segments": [
+    "freight",
+    "finance"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "liner"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "98f097863ae4",
+   "title": "Iranian Fishermen Blame Port Authorities for Shipwreck Deaths",
+   "link": "https://maritime-executive.com/article/iranian-fishermen-blame-port-authorities-for-shipwreck-deaths",
+   "source": "marex",
+   "published": "2026-12-06T19:36:00Z",
+   "seen": "2026-12-06T20:27:49Z",
+   "lang": "en",
+   "excerpt": "The head of Bandar Anzali’s boat operators’ cooperative, Hamidreza Fath Shirin, and the fishermen’s union at the Iranian Caspian Sea port have blamed...",
+   "segments": [
+    "freight"
+   ],
+   "subs": [],
+   "policy": true,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "571e123802bc",
+   "title": "Iran Claims to Have Captured a Saronic Corsair Sea Drone",
+   "link": "https://maritime-executive.com/article/iran-claims-to-have-captured-a-saronic-corsair-sea-drone",
+   "source": "marex",
+   "published": "2026-12-06T19:31:00Z",
+   "seen": "2026-12-06T20:27:49Z",
+   "lang": "en",
+   "excerpt": "Iran’s Fars News Agency, which is closely associated with the IRGC, has published a picture of a beached Saronic Corsair sea drone, with the IRGC clai...",
+   "segments": [
+    "insurance"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "916d73acde75",
+   "title": "CMA CGM drops Huelva from weekly ALGOM service",
+   "link": "https://container-news.com/cma-cgm-drops-huelva-from-weekly-algom-service/",
+   "source": "containernews",
+   "published": "2026-12-06T18:23:04Z",
+   "seen": "2026-12-06T20:27:49Z",
+   "lang": "en",
+   "excerpt": "CMA CGM has removed Huelva from its Euronaf Loop Oran Mostaganem (ALGOM) service, which links Spain and France with Algeria. The weekly service uses vessels of around 1,100 TEU.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "teu"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "e4057c448b56",
+   "title": "Iran claims five oil tankers exploded while transiting the Strait of Hormuz",
+   "link": "https://www.hellenicshippingnews.com/iran-claims-five-oil-tankers-exploded-while-transiting-the-strait-of-hormuz/",
+   "source": "hsn",
+   "published": "2026-12-06T18:00:58Z",
+   "seen": "2026-12-06T20:27:49Z",
+   "lang": "en",
+   "excerpt": "Iran has claimed that five oil tankers exploded and caught fire while trying to transit the Strait of Hormuz. Iran’s Revolutionary Guard Navy said the oil tankers exploded and caught fire during ship-to-ship crude oil transfers while …",
+   "segments": [
+    "freight",
+    "insurance"
+   ],
+   "subs": [
+    "tankers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "chokepoint"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "509acb87ad42",
+   "title": "Shaping the Future of Global Shipping",
+   "link": "https://www.hellenicshippingnews.com/shaping-the-future-of-global-shipping/",
+   "source": "hsn",
+   "published": "2026-12-06T18:00:56Z",
+   "seen": "2026-12-06T20:27:49Z",
+   "lang": "en",
+   "excerpt": "This week, I am in London at the International Maritime Organization (IMO), where critical discussions are taking place about the future of global shipping and the policies that will shape the industry for decades to come.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [],
+   "policy": true,
+   "level": "international",
+   "terms": [
+    "imo"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "31e0b5360d80",
+   "title": "Gulf Security Must Work Even When Shipping Does Not",
+   "link": "https://www.hellenicshippingnews.com/gulf-security-must-work-even-when-shipping-does-not/",
+   "source": "hsn",
+   "published": "2026-12-06T18:00:52Z",
+   "seen": "2026-12-06T20:27:49Z",
+   "lang": "en",
+   "excerpt": "A Chatham House paper published on December 1 has reopened a difficult discussion about Gulf security: how should the region strengthen its capacity to withstand pressure while managing the strategic relationships on which it depends?",
+   "segments": [
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "45577e0ea9b5",
    "title": "Fra krigssonen til Svalbard – blant DHLs mest spesielle transporter i 2026",
-   "link": "https://www.mtlogistikk.no/dhl-group-flytransport-spesialtransport/fra-krigssonen-til-svalbard-blant-dhls-mest-spesielle-transporter-i-2026/1373993",
+   "link": "https://www.mtlogistikk.no/dhl-group-flytransport-spesialtransport/fra-krigssonen-til-svalbard-blant-dhls-mest-spesielle-transporter-i-2026/1374355",
    "source": "mtlogistikk",
    "published": null,
-   "seen": "2026-12-06T11:49:44Z",
+   "seen": "2026-12-06T17:57:49Z",
    "lang": "no",
    "excerpt": "",
    "segments": [
@@ -17,6 +218,105 @@
    "subs": [],
    "policy": false,
    "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "6974490bccdc",
+   "title": "Adani Ports Wins Approval to Buy Shipping Terminal Near Mumbai",
+   "link": "https://gcaptain.com/adani-ports-wins-approval-to-buy-shipping-terminal-near-mumbai/",
+   "source": "gcaptain",
+   "published": "2026-12-06T16:47:48Z",
+   "seen": "2026-12-06T20:27:49Z",
+   "lang": "en",
+   "excerpt": "By P R Sanjai Dec 6, 2026 (Bloomberg) —Adani Ports and Special Economic Zone Ltd. said Sunday it secured approval to acquire Karanja Terminal & Logistics Pvt., strengthening billionaire Gautam Adani’s...",
+   "segments": [
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "2a3750e65250",
+   "title": "Heung-A and Sinokor to take slots on weekly Far East–Red Sea service",
+   "link": "https://container-news.com/heung-a-and-sinokor-to-take-slots-on-weekly-far-east-red-sea-service/",
+   "source": "containernews",
+   "published": "2026-12-06T16:32:30Z",
+   "seen": "2026-12-06T20:27:49Z",
+   "lang": "en",
+   "excerpt": "Heung-A and Sinokor will offer weekly sailings between China and the Red Sea under the SRX service code. The two carriers will join Ocean Network Express (ONE) as slot charterers on the loop. ONE markets the service as RCS. RCL, T.S.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "chokepoint",
+    "transshipment"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "ce4d83917a68",
+   "title": "CMA CGM drops Antalya and Iskenderun from EMED2 service",
+   "link": "https://container-news.com/cma-cgm-drops-antalya-and-iskenderun-from-emed2-service/",
+   "source": "containernews",
+   "published": "2026-12-06T14:43:29Z",
+   "seen": "2026-12-06T20:27:49Z",
+   "lang": "en",
+   "excerpt": "CMA CGM has removed the Turkish ports of Antalya and Iskenderun from its weekly East Med Express 2 (EMED2) service. The carrier operates the loop with two vessels of around 1,000 TEU each.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "teu"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "5eb4690fdcfe",
+   "title": "Beyond the AI hype: Why shipping’s digital transformation remains a human challenge",
+   "link": "https://container-news.com/beyond-the-ai-hype-why-shippings-digital-transformation-remains-a-human-challenge/",
+   "source": "containernews",
+   "published": "2026-12-06T12:00:29Z",
+   "seen": "2026-12-06T20:27:49Z",
+   "lang": "en",
+   "excerpt": "As artificial intelligence becomes an increasingly prominent part of the maritime industry, the conversation is gradually shifting from what technology can offer to how shipping companies can effectively integrate it into their daily …",
+   "segments": [
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "0fc34e21c433",
+   "title": "Borderlands Mexico: Breaking the border’s ‘digital wall’ could transform trucking gateways",
+   "link": "https://www.freightwaves.com/news/borderlands-mexico-breaking-the-borders-digital-wall-could-transform-trucking-gateways",
+   "source": "freightwaves",
+   "published": "2026-12-06T12:00:00Z",
+   "seen": "2026-12-06T20:27:49Z",
+   "lang": "en",
+   "excerpt": "Texas A&M researcher proposes binational customs agency to streamline truck inspections, share data and strengthen North American trade.",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
    "terms": [],
    "paywall": false
   },
@@ -18089,309 +18389,6 @@
    "level": "international",
    "terms": [],
    "paywall": true
-  },
-  {
-   "id": "7e8c10ff7b4a",
-   "title": "China drops criminal charges against captain in NewNew Polar Bear cable disruption incident",
-   "link": "https://insurancemarinenews.com/insurance-marine-news/china-drops-criminal-charges-against-captain-in-newnew-polar-bear-cable-disruption-incident/",
-   "source": "imn",
-   "published": "2026-11-25T06:04:10Z",
-   "seen": "2026-11-25T08:28:40Z",
-   "lang": "en",
-   "excerpt": "",
-   "segments": [
-    "insurance",
-    "offshore"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": true
-  },
-  {
-   "id": "b1657986b766",
-   "title": "Marine round-up : 25th November 2026",
-   "link": "https://insurancemarinenews.com/insurance-marine-news/marine-round-up-25th-november-2026/",
-   "source": "imn",
-   "published": "2026-11-25T06:03:07Z",
-   "seen": "2026-11-25T08:28:40Z",
-   "lang": "en",
-   "excerpt": "",
-   "segments": [
-    "insurance"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": true
-  },
-  {
-   "id": "57bc564abfd0",
-   "title": "Ny venteplass på Bjørnfjell",
-   "link": "https://www.mtlogistikk.no/bjornfjell-e10-kolonnekjoring/ny-venteplass-pa-bjornfjell/1367767",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-11-25T05:58:40Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "3175d14e9b7f",
-   "title": "Temu-toll: - Norge kan ikke bare kopiere EU",
-   "link": "https://www.mtlogistikk.no/netthandel-shein-temu/temu-toll-norge-kan-ikke-bare-kopiere-eu/1367700",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-11-25T05:43:40Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": true,
-   "level": "national",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "23896df27219",
-   "title": "Smarter ships open the door to hybrid attacks",
-   "link": "https://container-news.com/smarter-ships-open-the-door-to-hybrid-attacks/",
-   "source": "containernews",
-   "published": "2026-11-25T05:30:59Z",
-   "seen": "2026-11-25T08:28:40Z",
-   "lang": "en",
-   "excerpt": "Merchant shipping is going through its fastest technological change since containerisation. Satellite broadband in low Earth orbit has moved ships from expensive, rationed connectivity to near-unlimited bandwidth within about two years.",
-   "segments": [
-    "freight",
-    "insurance"
-   ],
-   "subs": [
-    "containers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "e7bffa3ccbda",
-   "title": "Maersk storms into megamax league",
-   "link": "https://splash247.com/maersk-storms-into-megamax-league/",
-   "source": "splash",
-   "published": "2026-11-25T05:04:41Z",
-   "seen": "2026-11-24T23:52:50Z",
-   "lang": "en",
-   "excerpt": "Danish liner giant AP Moller-Maersk has confirmed an order for 12 ultra-large containerships of 24,000 teu, marking its entry into the largest boxship segment with an investment estimated at around $2.9bn.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "containers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "liner",
-    "dual-fuel"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "ef85e68af592",
-   "title": "Lila Global stays afloat in the VLCC segment",
-   "link": "https://splash247.com/lila-global-stays-afloat-in-the-vlcc-segment/",
-   "source": "splash",
-   "published": "2026-11-25T04:59:35Z",
-   "seen": "2026-11-25T08:28:40Z",
-   "lang": "en",
-   "excerpt": "Lila Global is staying afloat in the VLCC segment with the acquisition of a 22-year-old tanker known for storing fuel oil off Singapore. The company is behind the $110m purchase of the 2004-built, Dalian-built Southern Emperor.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "tankers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "vlcc",
-    "contango"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "f0e17e987e28",
-   "title": "Riyadh, Hodeidah and Ras Tanura Hit in Saudi-Houthi Exchange of Fire",
-   "link": "https://maritime-executive.com/article/riyadh-hodeidah-and-ras-tanura-hit-in-saudi-houthi-exchange-of-fire",
-   "source": "marex",
-   "published": "2026-11-25T04:32:47Z",
-   "seen": "2026-11-25T08:28:40Z",
-   "lang": "en",
-   "excerpt": "After a Houthi attack damaged a giant office tower in downtown Riyadh, Saudi forces hit the Houthi-controlled port of Hodeidah overnight Tuesday, foll...",
-   "segments": [
-    "insurance"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "53a9f8d3d3e5",
-   "title": "Ningbo–Middle East freight rates surge 453.5% YoY as container shipping enters a two-speed market",
-   "link": "https://container-news.com/ningbo-middle-east-freight-rates-surge-453-5-yoy-as-container-shipping-enters-a-two-speed-market/",
-   "source": "containernews",
-   "published": "2026-11-25T04:00:13Z",
-   "seen": "2026-11-25T08:28:40Z",
-   "lang": "en",
-   "excerpt": "The global container shipping market is entering a period of increasingly uneven freight pricing, with the Middle East emerging as one of the most striking examples of how regional disruption and operational uncertainty can reshape the …",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "containers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "486fd17a16a0",
-   "title": "Ukraine Denies Interfering in Libyan Affairs After Benghazi Drone Strike",
-   "link": "https://maritime-executive.com/article/ukraine-denies-interfering-in-libyan-affairs-after-benghazi-drone-strike",
-   "source": "marex",
-   "published": "2026-11-25T03:18:00Z",
-   "seen": "2026-11-25T08:28:40Z",
-   "lang": "en",
-   "excerpt": "Libya's Tripoli-based government claims that it has no knowledge of the Ukrainian drone boat attack on Russian warships at the port of Benghazi, which...",
-   "segments": [
-    "insurance"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "b03a5692f403",
-   "title": "Caspian Shipping Routes into Iran Under Pressure",
-   "link": "https://maritime-executive.com/article/caspian-shipping-routes-into-iran-under-pressure",
-   "source": "marex",
-   "published": "2026-11-25T03:01:00Z",
-   "seen": "2026-11-25T08:28:40Z",
-   "lang": "en",
-   "excerpt": "Other media outlets have joined The Maritime Executive’s examination of the alternative trade routes into Iran, now that the U.S. blockade of Iranian...",
-   "segments": [
-    "freight"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "ac079cdb4a8a",
-   "title": "Hormuz has followed the ships that sailed around it",
-   "link": "https://splash247.com/hormuz-has-followed-the-ships-that-sailed-around-it/",
-   "source": "splash",
-   "published": "2026-11-25T03:00:36Z",
-   "seen": "2026-11-25T08:28:40Z",
-   "lang": "en",
-   "excerpt": "Up to 50 tankers have been hit through their Fortinet firewalls. Who did it is still open. Where the ships were sailing is not. Brad Calloway from Zed Three explains.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "tankers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "chokepoint",
-    "vlcc"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "1314ded4b61a",
-   "title": "Brazilian giant maps out $86bn exploration and production drive",
-   "link": "https://splash247.com/brazilian-giant-maps-out-86bn-exploration-and-production-drive/",
-   "source": "splash",
-   "published": "2026-11-25T02:40:00Z",
-   "seen": "2026-11-25T08:28:40Z",
-   "lang": "en",
-   "excerpt": "Brazilian state-owned oil and gas giant Petrobras has approved its 2027–2031 business plan, earmarking around $86bn for exploration and production as part of a wider $122bn investment programme.",
-   "segments": [
-    "offshore"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "ep"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "14e9ff582c68",
-   "title": "Vår Energi raises $1.1bn following ConocoPhillips deal",
-   "link": "https://splash247.com/var-energi-raises-1-1bn-following-conocophillips-deal/",
-   "source": "splash",
-   "published": "2026-11-25T02:30:00Z",
-   "seen": "2026-11-25T08:28:40Z",
-   "lang": "en",
-   "excerpt": "Norwegian oil and gas producer Vår Energi has raised around NOK10.5bn ($1.1bn) through a private placement after agreeing to acquire ConocoPhillips’ Norwegian upstream business.",
-   "segments": [
-    "finance",
-    "offshore"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [
-    "private-placement",
-    "ep"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "8dca639dc7e3",
-   "title": "EU targets shadow fleet and Russian-insured tankers in new sanctions package",
-   "link": "https://container-news.com/eu-targets-shadow-fleet-and-russian-insured-tankers-in-new-sanctions-package/",
-   "source": "containernews",
-   "published": "2026-11-25T02:12:11Z",
-   "seen": "2026-11-25T08:28:40Z",
-   "lang": "en",
-   "excerpt": "The European Commission has proposed further restrictions on Russia’s maritime and energy sectors as part of its 22nd sanctions package against the country.",
-   "segments": [
-    "freight",
-    "insurance"
-   ],
-   "subs": [
-    "tankers"
-   ],
-   "policy": true,
-   "level": "international",
-   "terms": [
-    "shadow-fleet",
-    "sanctions"
-   ],
-   "paywall": false
   }
  ]
 }
