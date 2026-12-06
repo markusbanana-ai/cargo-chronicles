@@ -1,14 +1,56 @@
 {
- "updated": "2026-12-05T20:26:52Z",
+ "updated": "2026-12-06T02:19:05Z",
  "sample": false,
  "articles": [
   {
-   "id": "377ff679738e",
+   "id": "57b209f5bbf4",
+   "title": "Spot and rejection rate separation suggests shipper strategy shift",
+   "link": "https://www.freightwaves.com/news/spot-and-rejection-rate-separation-suggests-shipper-strategy-shift",
+   "source": "freightwaves",
+   "published": "2026-12-06T01:30:00Z",
+   "seen": "2026-12-06T02:19:05Z",
+   "lang": "en",
+   "excerpt": "Spot and tender rejection rate divergence may reveal several several structural and short-term transportation market shifts.",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "shipper-consignee"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "6e74286fba4f",
+   "title": "Maersk routes cargo via Indjija and Leget amid Rijeka congestion",
+   "link": "https://container-news.com/maersk-routes-cargo-via-indjija-and-leget-amid-rijeka-congestion/",
+   "source": "containernews",
+   "published": "2026-12-06T00:00:22Z",
+   "seen": "2026-12-06T02:19:05Z",
+   "lang": "en",
+   "excerpt": "Maersk is temporarily routing selected containers through the Indjija and Leget inland terminals to ease delays for customers whose cargo moves through the Port of Rijeka.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "congestion"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "45577e0ea9b5",
    "title": "Fra krigssonen til Svalbard – blant DHLs mest spesielle transporter i 2026",
-   "link": "https://www.mtlogistikk.no/dhl-group-flytransport-spesialtransport/fra-krigssonen-til-svalbard-blant-dhls-mest-spesielle-transporter-i-2026/1373993",
+   "link": "https://www.mtlogistikk.no/dhl-group-flytransport-spesialtransport/fra-krigssonen-til-svalbard-blant-dhls-mest-spesielle-transporter-i-2026/1374355",
    "source": "mtlogistikk",
    "published": null,
-   "seen": "2026-12-05T20:26:52Z",
+   "seen": "2026-12-05T23:49:05Z",
    "lang": "no",
    "excerpt": "",
    "segments": [
@@ -18,6 +60,46 @@
    "policy": false,
    "level": "national",
    "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "63eaec4b5c0b",
+   "title": "MSC drops Piraeus from Adriakia service",
+   "link": "https://container-news.com/msc-drops-piraeus-from-adriakia-service/",
+   "source": "containernews",
+   "published": "2026-12-05T21:44:56Z",
+   "seen": "2026-12-06T02:19:05Z",
+   "lang": "en",
+   "excerpt": "MSC has removed Piraeus from its Adriakia service linking Turkey and the Adriatic. Vessels now sail from Tekirdag to Izmit (Gebze) and then directly to Trieste, according to DynaLiners.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "6cca9679625e",
+   "title": "Hormuz Disruption To Delay Qatar’s North Field Expansion",
+   "link": "https://gcaptain.com/hormuz-disruption-to-delay-qatars-north-field-expansion/",
+   "source": "gcaptain",
+   "published": "2026-12-05T20:44:57Z",
+   "seen": "2026-12-06T02:19:05Z",
+   "lang": "en",
+   "excerpt": "Dec 5 (Reuters) – The construction of a part of QatarEnergy’s North Field gas expansion project will be delayed because shipping disruptions in the Strait of Hormuz, Energy Minister Saad al-Kaabi said on Saturday....",
+   "segments": [
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "chokepoint"
+   ],
    "paywall": false
   },
   {
@@ -99,6 +181,26 @@
    "terms": [
     "chokepoint"
    ],
+   "paywall": false
+  },
+  {
+   "id": "e258d6647e14",
+   "title": "CMP Opens the Container Terminal of the Future in Copenhagen",
+   "link": "https://maritime-executive.com/article/cmp-opens-the-container-terminal-of-the-future-in-copenhagen",
+   "source": "marex",
+   "published": "2026-12-05T16:31:36Z",
+   "seen": "2026-12-04T09:39:28Z",
+   "lang": "en",
+   "excerpt": "Today, Copenhagen Malmö Port (CMP) brings its new container terminal in Ydre Nordhavn into operation. The modern, future-proof terminal strengthens Co...",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [],
    "paywall": false
   },
   {
@@ -1587,26 +1689,6 @@
    "terms": [
     "fuel-surcharge"
    ],
-   "paywall": false
-  },
-  {
-   "id": "e258d6647e14",
-   "title": "CMP Opens the Container Terminal of the Future in Copenhagen",
-   "link": "https://maritime-executive.com/article/cmp-opens-the-container-terminal-of-the-future-in-copenhagen",
-   "source": "marex",
-   "published": "2026-12-04T16:31:36Z",
-   "seen": "2026-12-04T09:39:28Z",
-   "lang": "en",
-   "excerpt": "Today, Copenhagen Malmö Port (CMP) brings its new container terminal in Ydre Nordhavn into operation. The modern, future-proof terminal strengthens Co...",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "containers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [],
    "paywall": false
   },
   {
@@ -18295,78 +18377,6 @@
    "subs": [],
    "policy": false,
    "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "63a40fd12487",
-   "title": "Minstelønnen for godssjåfører økt med 6,8 prosent",
-   "link": "https://www.mtlogistikk.no/allmenngjoring-minstelonn-tariffnemnda/minstelonnen-for-godssjaforer-okt-med-68-prosent/1365968",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-11-24T22:52:50Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "f15ac9d3abc3",
-   "title": "Reitan selger seg ned i logistikkeiendom",
-   "link": "https://www.mtlogistikk.no/cbre-investment-management-hines-logistikkeiendom/reitan-selger-seg-ned-i-logistikkeiendom/1367595",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-11-24T22:37:50Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "a86cd1a40783",
-   "title": "MOL to receive dividend from Ocean Network Express",
-   "link": "https://container-news.com/mol-to-receive-dividend-from-ocean-network-express/",
-   "source": "containernews",
-   "published": "2026-11-24T22:36:07Z",
-   "seen": "2026-11-24T23:52:50Z",
-   "lang": "en",
-   "excerpt": "Mitsui O.S.K. Lines (MOL) will receive a US$310 million dividend from Ocean Network Express (ONE) following a resolution by the container carrier’s board of directors on 24 November.",
-   "segments": [
-    "finance"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "09efe91aa42f",
-   "title": "Svenskene vraker Temu og Shein",
-   "link": "https://www.mtlogistikk.no/netthandel-sverige/svenskene-vraker-temu-og-shein/1366970",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-11-24T22:22:50Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
    "terms": [],
    "paywall": false
   }
