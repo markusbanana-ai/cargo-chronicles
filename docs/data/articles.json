@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-08T18:17:49Z",
+ "updated": "2026-12-09T05:40:42Z",
  "sample": false,
  "articles": [
   {
-   "id": "0372ef17f5c0",
-   "title": "Tredobler den elektriske lastebilflåten med Einride",
-   "link": "https://www.mtlogistikk.no/einride-elektriske-lastebiler-postnord/tredobler-den-elektriske-lastebilflaten-med-einride/1375756",
+   "id": "14269fbe6c74",
+   "title": "Mer penger til grønnere tungtransport",
+   "link": "https://www.mtlogistikk.no/elektrisk-drift-elektrisk-lastebil-statsbudsjettet/mer-penger-til-gronnere-tungtransport/1375246",
    "source": "mtlogistikk",
    "published": null,
-   "seen": "2026-12-08T18:17:49Z",
+   "seen": "2026-12-09T04:40:42Z",
    "lang": "no",
    "excerpt": "",
    "segments": [
@@ -21,6 +21,1104 @@
    "paywall": false
   },
   {
+   "id": "b2f07982cb72",
+   "title": "DHT swoops on 10 VLCCs in $1.38bn deal with Eastern Pacific",
+   "link": "https://splash247.com/dht-swoops-on-10-vlccs-in-1-38bn-deal-with-eastern-pacific/",
+   "source": "splash",
+   "published": "2026-12-09T04:32:51Z",
+   "seen": "2026-12-08T18:17:49Z",
+   "lang": "en",
+   "excerpt": "New York-listed tanker owner DHT Holdings has struck a blockbuster deal for 10 VLCC newbuilding resales from Idan Ofer’s Eastern Pacific Shipping (EPS), bringing the Singapore-based shipping heavyweight on board as a major shareholder.",
+   "segments": [
+    "freight",
+    "finance"
+   ],
+   "subs": [
+    "tankers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "vlcc",
+    "newbuilding"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "22f93bab2e3e",
+   "title": "Teknologibedrift kuttet plukktiden med fem timer",
+   "link": "https://www.mtlogistikk.no/erp-integrasjon-hydx-lagerautomater/teknologibedrift-kuttet-plukktiden-med-fem-timer/1376609",
+   "source": "mtlogistikk",
+   "published": null,
+   "seen": "2026-12-09T04:10:42Z",
+   "lang": "no",
+   "excerpt": "",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "bae9d920015c",
+   "title": "Explainer: How Seoul and Washington fund maritime power",
+   "link": "https://container-news.com/explainer-how-seoul-and-washington-fund-maritime-power/",
+   "source": "containernews",
+   "published": "2026-12-09T04:00:36Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "South Korea’s Korea Ocean Business Corporation and Korea Asset Management Corporation launched a US$37m fund for domestic shipowners. The sum is small, but the method is telling.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "dfcf3fdfb84d",
+   "title": "Transportkjøpere får kontrollplikt fra nyttår",
+   "link": "https://www.mtlogistikk.no/budbil-budtjenester/transportkjopere-far-kontrollplikt-fra-nyttar/1376593",
+   "source": "mtlogistikk",
+   "published": null,
+   "seen": "2026-12-09T03:55:42Z",
+   "lang": "no",
+   "excerpt": "",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "14b26d6dc0be",
+   "title": "Hydrogentestene ferdig – dette skjer videre",
+   "link": "https://www.mtlogistikk.no/hydrogen-lastebil-mercedes-benz/hydrogentestene-ferdig-dette-skjer-videre/1376566",
+   "source": "mtlogistikk",
+   "published": null,
+   "seen": "2026-12-09T03:40:42Z",
+   "lang": "no",
+   "excerpt": "",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "49d8f27d4496",
+   "title": "Tredobler den elektriske lastebilflåten med Einride",
+   "link": "https://www.mtlogistikk.no/einride-elektriske-lastebiler-postnord/tredobler-den-elektriske-lastebilflaten-med-einride/1375951",
+   "source": "mtlogistikk",
+   "published": null,
+   "seen": "2026-12-09T03:25:42Z",
+   "lang": "no",
+   "excerpt": "",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "13b428e12e4d",
+   "title": "The Suez shortcut that will strand shipping’s empty containers",
+   "link": "https://splash247.com/the-suez-shortcut-that-will-strand-shippings-empty-containers/",
+   "source": "splash",
+   "published": "2026-12-09T03:00:00Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "Carriers are moving services back to Suez, cutting up to two weeks off Asia-Europe round trips. Every empty container plan built on the old transit times is about to break, at both ends of the trade.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "c7d89555cd37",
+   "title": "Jubler på vegne av tungtransporten etter budsjettforliket",
+   "link": "https://www.mtlogistikk.no/enova-gront-landtransportprogram-nullutslippskjoretoy/jubler-pa-vegne-av-tungtransporten-etter-budsjettforliket/1375671",
+   "source": "mtlogistikk",
+   "published": null,
+   "seen": "2026-12-09T02:55:42Z",
+   "lang": "no",
+   "excerpt": "",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": true,
+   "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "6822946b3375",
+   "title": "Åpnet ny containerterminal i København",
+   "link": "https://www.mtlogistikk.no/containerterminal-copenhagen-malmoe-port-kobenhavn/apnet-ny-containerterminal-i-kobenhavn/1375317",
+   "source": "mtlogistikk",
+   "published": null,
+   "seen": "2026-12-09T02:40:42Z",
+   "lang": "no",
+   "excerpt": "",
+   "segments": [
+    "road",
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "9deba599abaf",
+   "title": "Ransomware Attacks on Ships Soar as Cyber Threat Goes from IT to Ops",
+   "link": "https://maritime-executive.com/article/ransomware-attacks-on-ships-soar-as-cyber-threat-goes-from-it-to-ops",
+   "source": "marex",
+   "published": "2026-12-09T00:49:49Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "CYTUR, a maritime cybersecurity company based in South Korea, released the results of an analysis of 2026 maritime cyber incidents, reporting that the...",
+   "segments": [
+    "insurance"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "4366a060c954",
+   "title": "Bridge Over Paraguay River Seriously Damaged in Barge Strike",
+   "link": "https://maritime-executive.com/article/bridge-over-paraguay-river-seriously-damaged-in-barge-strike",
+   "source": "marex",
+   "published": "2026-12-09T00:39:00Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "A bridge over the Paraguay River was seriously damaged in a barge allision this week, according to local accounts. A Paraguayan towboat with six tank...",
+   "segments": [
+    "insurance"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "1a97c129a637",
+   "title": "Zelensky: NATO Won't Take Action on Black Sea Shipping Attacks",
+   "link": "https://maritime-executive.com/article/zelensky-nato-won-t-take-action-on-black-sea-shipping-attacks",
+   "source": "marex",
+   "published": "2026-12-09T00:11:00Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "On Tuesday, Ukrainian President Volodymyr Zelensky aired some frustration at NATO's unwillingness to defend shipping in the waters of the western Blac...",
+   "segments": [
+    "freight",
+    "insurance"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "1a8636d3d5de",
+   "title": "Second Vesta 15MW Wind Turbine Blade Breaks Causing Investor Concern",
+   "link": "https://maritime-executive.com/article/second-vesta-15mw-wind-turbine-blade-breaks-causing-investor-concern",
+   "source": "marex",
+   "published": "2026-12-09T00:06:38Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "Dannish wind turbine manufacturer Vestas confirmed in a statement over the weekend that a blade had broken in a recently commissioned offshore wind fa...",
+   "segments": [
+    "finance"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "offshore-wind"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "70e8c871dd38",
+   "title": "Germany’s Efforts to Revamp Offshore Wind Leases Incur Opposition",
+   "link": "https://maritime-executive.com/article/germany-s-efforts-to-revamp-offshore-wind-leases-incur-opposition",
+   "source": "marex",
+   "published": "2026-12-08T23:12:57Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "Germany’s federal government has been struggling with the steps required to reinvigorate development of its offshore wind energy sector. The governmen...",
+   "segments": [
+    "offshore"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "offshore-wind"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "56d52cb01ddd",
+   "title": "Trafigura Posts Record Profit as Hormuz Crisis Reshapes Global Shipping",
+   "link": "https://gcaptain.com/trafigura-posts-record-profit-as-hormuz-crisis-reshapes-global-shipping/",
+   "source": "gcaptain",
+   "published": "2026-12-08T23:07:07Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "Global commodities trading giant Trafigura reported record annual earnings on Tuesday, as the war with Iran and unprecedented disruption to global energy supply chains drove demand for its trading, shipping...",
+   "segments": [
+    "freight",
+    "finance"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "chokepoint"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "5647cacb8b99",
+   "title": "DHT Bets Big on Supertankers With 10 VLCC Newbuilds",
+   "link": "https://gcaptain.com/dht-bets-big-on-supertankers-with-10-vlcc-newbuilds/",
+   "source": "gcaptain",
+   "published": "2026-12-08T23:02:28Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "Crude oil tanker owner DHT Holdings (NYSE: DHT) announced Tuesday a major fleet expansion involving the acquisition of 10 very large crude carrier (VLCC) newbuildings from an affiliate of Singapore-based...",
+   "segments": [
+    "freight",
+    "finance"
+   ],
+   "subs": [
+    "tankers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "vlcc",
+    "newbuilding"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "158509868581",
+   "title": "ArcelorMittal and Lloyd’s Register advance global port standardisation",
+   "link": "https://container-news.com/arcelormittal-and-lloyds-register-advance-global-port-standardisation/",
+   "source": "containernews",
+   "published": "2026-12-08T22:32:54Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "Lloyd’s Register (LR) and ArcelorMittal have completed the first phase of a programme aimed at establishing consistent operating standards across ArcelorMittal’s global ports network, laying the foundation for the digital transformation of …",
+   "segments": [
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "42b54bc66752",
+   "title": "FMCA rejects HOS request, decision awaits on PAMT ask",
+   "link": "https://www.freightwaves.com/news/fmca-rejects-hos-request-decision-awaits-on-pamt-ask",
+   "source": "freightwaves",
+   "published": "2026-12-08T22:32:15Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "One carrier has been denied a request for an exemption from the Federal Motor Carrier Safety Administration (FMCSA) on an Hours of Service-related petition, while another on issues of training drivers for their CDL recently had its comment …",
+   "segments": [
+    "road",
+    "insurance"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "driving-rest"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "1322afc61a21",
+   "title": "US Treasury Removes Old Tankers in Sanctions Modernization Effort",
+   "link": "https://maritime-executive.com/article/us-treasury-removes-old-tankers-in-sanctions-modernization-effort",
+   "source": "marex",
+   "published": "2026-12-08T22:28:42Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "The US Treasury released a list of its updated sanctions, the fourth round since the beginning of the Trump administration, which included the removal...",
+   "segments": [
+    "freight",
+    "insurance"
+   ],
+   "subs": [
+    "tankers"
+   ],
+   "policy": true,
+   "level": "international",
+   "terms": [
+    "sanctions"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "5b28a038a6bc",
+   "title": "Baltic Dry Index Rises to Over 2-Month High",
+   "link": "https://www.hellenicshippingnews.com/baltic-dry-index-rises-to-over-2-month-high/",
+   "source": "hsn",
+   "published": "2026-12-08T22:00:59Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "The Baltic Exchange’s dry bulk freight index, which tracks shipping rates for vessels carrying dry bulk commodities, rose 1.2% to 3,336 points on Tuesday, its highest level since September 25, following a slight decline in the previous …",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "drybulk"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "bdi",
+    "baltic-exchange",
+    "dry-bulk",
+    "capesize"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "6d2cf5b4a1f0",
+   "title": "Strong Newbuilding Activity at 2026 Year-end",
+   "link": "https://www.hellenicshippingnews.com/strong-newbuilding-activity-at-2026-year-end/",
+   "source": "hsn",
+   "published": "2026-12-08T22:00:59Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "Newbuilding activity kept going from strength to strength over the past week. In its latest weekly report, shipbroker Banchero Costa said that “newbuilding activity this week was particularly strong, with a substantial number of orders …",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "drybulk"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "newbuilding",
+    "shipbroker",
+    "dry-bulk",
+    "car-carrier"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "7d4edaa53050",
+   "title": "MEPC 85: NZF delayed but vessel performance remains vital",
+   "link": "https://www.hellenicshippingnews.com/mepc-85-nzf-delayed-but-vessel-performance-remains-vital/",
+   "source": "hsn",
+   "published": "2026-12-08T22:00:58Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "Following two weeks of intensive negotiations, the International Maritime Organization (IMO) has moved a small step closer to agreeing a global regulatory framework to decarbonise shipping.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [],
+   "policy": true,
+   "level": "international",
+   "terms": [
+    "imo-nzf",
+    "imo"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "7a6adacd3c25",
+   "title": "Clean tanker rates caught between restocking and fleet growth",
+   "link": "https://www.hellenicshippingnews.com/clean-tanker-rates-caught-between-restocking-and-fleet-growth/",
+   "source": "hsn",
+   "published": "2026-12-08T22:00:57Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "Clean product tanker freight markets are entering 2027 with an important demand boost from inventory restocking, but the balance is likely to become more challenging as additional vessels enter service and current market inefficiencies …",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "tankers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "product-tanker"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "1fc5bf9e5674",
+   "title": "IMO MEPC 85: Certified emissions could widen LNG dual-fuel cost advantage",
+   "link": "https://www.hellenicshippingnews.com/imo-mepc-85-certified-emissions-could-widen-lng-dual-fuel-cost-advantage/",
+   "source": "hsn",
+   "published": "2026-12-08T22:00:57Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "The International Maritime Organization (IMO) did not adopt its Net-Zero Framework (NZF) at the 85th session of the Marine Environment Protection Committee (MEPC 85), but negotiators moved toward a softer start and backed letting fossil …",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "gas"
+   ],
+   "policy": true,
+   "level": "international",
+   "terms": [
+    "imo",
+    "imo-nzf",
+    "lng",
+    "dual-fuel",
+    "ep",
+    "liner"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "686a95d1a4e2",
+   "title": "Fuel Switch Snapshot: B100 overtakes VLSFO in Rotterdam",
+   "link": "https://www.hellenicshippingnews.com/fuel-switch-snapshot-b100-overtakes-vlsfo-in-rotterdam/",
+   "source": "hsn",
+   "published": "2026-12-08T22:00:55Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "Rotterdam’s LNG prices have fallen by $97-101/mt depending on engine type over the past week, pulled down by a drop in front-month TTF. Liquefied biomethane (LBM) prices have followed, falling by $76-80/mt depending on engine type.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "gas"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "bunkers",
+    "lng",
+    "fueleu"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "c0498715d10b",
+   "title": "Banchero Costa Weekly Market Report, Week 49 2026",
+   "link": "https://www.hellenicshippingnews.com/banchero-costa-weekly-market-report-week-49-2026/",
+   "source": "hsn",
+   "published": "2026-12-08T22:00:54Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "Limestone is one of the smaller commodiÇ es in the dry bulk seaborne market, accounÇ ngfor just 1.2 percent of all seaborne dry bulk",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "drybulk",
+    "reports"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "dry-bulk"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "319edec2a069",
+   "title": "ENGINE: East of Suez Bunker Fuel Availability Outlook",
+   "link": "https://www.hellenicshippingnews.com/engine-east-of-suez-bunker-fuel-availability-outlook-213/",
+   "source": "hsn",
+   "published": "2026-12-08T22:00:51Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "Singapore and Malaysia Bunker fuel availability remains tight in Singapore, with most terminal loading slots and barge capacity already booked, a source said. VLSFO lead times have shortened to 10-15 days, down from 15-29 days last week.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "reports"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "bunkers"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "1e23c4732430",
+   "title": "Intermodal Weekly Market Report Week 49 2026 Broker’s Insight",
+   "link": "https://www.hellenicshippingnews.com/intermodal-weekly-market-report-week-49-2026-brokers-insight/",
+   "source": "hsn",
+   "published": "2026-12-08T22:00:50Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "The intensification of El Niño has emerged as a growing concern for the shipping industry heading into 2027. The World Meteorological",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "reports"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "intermodal"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "7e7b40afeea2",
+   "title": "IACS Council meeting global maritime safety challenges",
+   "link": "https://www.hellenicshippingnews.com/iacs-council-meeting-global-maritime-safety-challenges/",
+   "source": "hsn",
+   "published": "2026-12-08T22:00:47Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "Against a backdrop of increasing geo-political upheaval and irregular operating conditions, exacerbated by disruptive technologies, and increasing regional regulations, IACS’ ability to develop and co-ordinate over a thousand concurrent …",
+   "segments": [
+    "freight",
+    "insurance"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "19d092ce99c7",
+   "title": "Capital Maritime Finance Corp. Announces The Acquisition Of Three Containership Newbuildings Each With Ten-Year Time Charters",
+   "link": "https://www.hellenicshippingnews.com/capital-maritime-finance-corp-announces-the-acquisition-of-three-containership-newbuildings-each-with-ten-year-time-charters/",
+   "source": "hsn",
+   "published": "2026-12-08T22:00:45Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "Capital Maritime Finance Corp., an international shipping company, yesterday announced that it has agreed to acquire three containership newbuildings for an aggregate purchase price of $277.0 million.",
+   "segments": [
+    "freight",
+    "finance"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "liner",
+    "newbuilding",
+    "time-charter",
+    "lng",
+    "dual-fuel",
+    "panamax",
+    "teu",
+    "transshipment"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "83311c5ade05",
+   "title": "Bluefins Systems and lomarlabs Collaborate to Advance Wave-Powered Propulsion for Cleaner, More Efficient Shipping",
+   "link": "https://www.hellenicshippingnews.com/bluefins-systems-and-lomarlabs-collaborate-to-advance-wave-powered-propulsion-for-cleaner-more-efficient-shipping/",
+   "source": "hsn",
+   "published": "2026-12-08T22:00:43Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "French maritime technology company Bluefins Systems and maritime venture catalyst lomarlabs have announced a new collaboration to accelerate the development and commercial deployment of WaveDrive, a whale-inspired auxiliary propulsion …",
+   "segments": [
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "c176bc210a48",
+   "title": "Diana Shipping Inc. Announces Direct Continuation of Time Charter Contract for m/v DSI Aquarius With Bunge",
+   "link": "https://www.hellenicshippingnews.com/diana-shipping-inc-announces-direct-continuation-of-time-charter-contract-for-m-v-dsi-aquarius-with-bunge/",
+   "source": "hsn",
+   "published": "2026-12-08T22:00:41Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "Diana Shipping Inc., a global shipping company specializing in the ownership and bareboat charter-in of dry bulk vessels, announced that, through a separate wholly-owned subsidiary, it has extended the time charter contract with Bunge SA …",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "drybulk"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "time-charter",
+    "bareboat",
+    "dry-bulk",
+    "supramax"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "bec716ce4368",
+   "title": "LR expands energy and environmental management certification",
+   "link": "https://www.hellenicshippingnews.com/lr-expands-energy-and-environmental-management-certification/",
+   "source": "hsn",
+   "published": "2026-12-08T22:00:37Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "Lloyd’s Register (LR) has gained accreditation to provide ISO 50001 certification, expanding its management systems offering to help maritime organisations bring energy management into a more integrated approach to auditing and assurance.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "1711741fcd5d",
+   "title": "IAPH regrets stalemate on key NZF measures at MEPC",
+   "link": "https://www.hellenicshippingnews.com/iaph-regrets-stalemate-on-key-nzf-measures-at-mepc/",
+   "source": "hsn",
+   "published": "2026-12-08T22:00:35Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "The International Association of Ports and Harbors (IAPH) – a recognised NGO at the IMO and the global voice for world ports for more than 70 years – regrets that MEPC 85 concluded without any meaningful progress on the economic measure …",
+   "segments": [
+    "freight"
+   ],
+   "subs": [],
+   "policy": true,
+   "level": "international",
+   "terms": [
+    "imo-nzf",
+    "imo"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "3b8f69ef577e",
+   "title": "Georgia Ports posts record November container volumes",
+   "link": "https://www.hellenicshippingnews.com/georgia-ports-posts-record-november-container-volumes/",
+   "source": "hsn",
+   "published": "2026-12-08T22:00:31Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "The Port of Savannah reported record volumes in November, handling 503,499 twenty-foot equivalent container units (TEUs), an increase of 13.6 percent compared to the previous year.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "teu"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "8dc684c99fd0",
+   "title": "Norsk Dun investerer millioner i norsk robotlager",
+   "link": "https://www.mtlogistikk.no/blue-robot-lagerautomatisering-mysen/norsk-dun-investerer-millioner-i-norsk-robotlager/1369286",
+   "source": "mtlogistikk",
+   "published": null,
+   "seen": "2026-12-08T21:55:42Z",
+   "lang": "no",
+   "excerpt": "",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "ddfaa9da0ac9",
+   "title": "Hydrogen Pipeline Fire Shuts Down Maasvlakte Container Terminals",
+   "link": "https://maritime-executive.com/article/hydrogen-pipeline-fire-shuts-down-maasvlakte-container-terminals",
+   "source": "marex",
+   "published": "2026-12-08T21:52:00Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "A fire from a hydrogen pipeline caused a shutdown in the Maasvlakte section of the Port of Rotterdam, according to local authorities. It has since bee...",
+   "segments": [
+    "freight",
+    "insurance"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "a2e37e17e4b0",
+   "title": "Air cargo executive de Bruijn resurfaces at ATSG",
+   "link": "https://www.freightwaves.com/news/air-cargo-executive-de-bruijn-resurfaces-at-atsg",
+   "source": "freightwaves",
+   "published": "2026-12-08T21:35:44Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "Air Transport Services Group has named Kirsten de Bruijn to lead commercial strategy. She has experience at several major cargo carriers, but her stint at WestJet didn’t end in success.",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "ace535eddc2f",
+   "title": "Transfix adds AI tool that turns emailed tenders into shipment drafts for brokers",
+   "link": "https://www.freightwaves.com/news/transfix-adds-ai-tool-that-turns-emailed-tenders-into-shipment-drafts-for-brokers",
+   "source": "freightwaves",
+   "published": "2026-12-08T21:08:05Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "Transfix has launched Smart Build, an artificial intelligence tool that converts incoming freight tenders into prefilled shipment drafts, aiming to reduce manual data entry for freight brokers.",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "d1acc3e6079e",
+   "title": "ABB publishes environmental declaration for marine shaft generator system",
+   "link": "https://container-news.com/abb-publishes-environmental-declaration-for-marine-shaft-generator-system/",
+   "source": "containernews",
+   "published": "2026-12-08T21:00:52Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "ABB has published a system-level Environmental Product Declaration (EPD) for its marine shaft generator solution, providing third-party-verified environmental data covering the system’s entire lifecycle.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "98a5ca28aca6",
+   "title": "Singapore Eyes U.S. Ethanol as Next Alternative Marine Fuel",
+   "link": "https://gcaptain.com/singapore-eyes-u-s-ethanol-as-next-alternative-marine-fuel/",
+   "source": "gcaptain",
+   "published": "2026-12-08T20:43:42Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "Singapore, the world’s largest marine refueling hub, is exploring the use of U.S.-produced ethanol as a marine fuel, potentially opening a significant new market for American agricultural exports. The Maritime...",
+   "segments": [
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "bunkers"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "37967dc92966",
+   "title": "Nytt maritimt støtteprogram - Enova ønsker innspill",
+   "link": "https://www.mtlogistikk.no/enova-hybridskip-ladeinfrastruktur/nytt-maritimt-stotteprogram-enova-onsker-innspill/1367809",
+   "source": "mtlogistikk",
+   "published": null,
+   "seen": "2026-12-08T20:40:42Z",
+   "lang": "no",
+   "excerpt": "",
+   "segments": [
+    "road",
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "ded8928ef48d",
+   "title": "Riverboat Salvage Operations Proceed as Judge Consolidates Legal Cases",
+   "link": "https://maritime-executive.com/article/riverboat-salvage-operations-proceed-as-judge-consolidates-legal-cases",
+   "source": "marex",
+   "published": "2026-12-08T20:31:50Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "Nearly a month after the river cruise ship American Heritage was hit and sank at its dock in New Orleans, the U.S. Coast Guard reported the first phas...",
+   "segments": [
+    "insurance"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "salvage"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "7395ce889754",
+   "title": "SONAR Pricing Power Index Rises to 79 as Rail Volume Surges",
+   "link": "https://www.freightwaves.com/news/sonar-pricing-power-index-rises-to-79-as-rail-volume-surges",
+   "source": "freightwaves",
+   "published": "2026-12-08T19:51:27Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "Rail volume climbed to 37,058 loaded containers, its second-highest reading in its history and within 0.2% of the all-time daily high of 37,117 set on November 25.",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "breakeven",
+    "spot-market",
+    "ftl"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "5f4b1b6979e3",
+   "title": "Iran’s Expanding Tanker Attacks Threaten Gulf Oil and Gas Recovery",
+   "link": "https://gcaptain.com/261812-2/",
+   "source": "gcaptain",
+   "published": "2026-12-08T19:08:32Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "Iran is mounting almost daily missile and drone attacks on shipping near the Strait of Hormuz, the sternest test yet of the recovery in Persian Gulf oil and gas flows.",
+   "segments": [
+    "freight",
+    "insurance"
+   ],
+   "subs": [
+    "tankers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "chokepoint"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "80a86ae65482",
+   "title": "Explainer: Depth in Korea, reach in India",
+   "link": "https://container-news.com/explainer-depth-in-korea-reach-in-india/",
+   "source": "containernews",
+   "published": "2026-12-08T19:00:20Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "Why some trends in India’s ship repair strategy are now confirmed, why others are not, and which scenarios they make plausible.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "03445fada1aa",
+   "title": "Asia-West Coast container rates higher on capacity squeeze ahead of Lunar New Year rush",
+   "link": "https://www.freightwaves.com/news/asia-west-coast-container-rates-higher-on-capacity-squeeze-ahead-of-lunar-new-year-rush",
+   "source": "freightwaves",
+   "published": "2026-12-08T18:54:27Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "Trans-Pacific container prices retreat but remain high for the year ahead of expected early Lunar New Year demand.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "1949039e46c3",
+   "title": "DoorDash and Wing to bring drone delivery to 7 additional cities",
+   "link": "https://www.freightwaves.com/news/doordash-and-wing-to-bring-drone-delivery-to-7-additional-cities",
+   "source": "freightwaves",
+   "published": "2026-12-08T18:46:08Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "DoorDash is layering drone service onto its existing delivery infrastructure and plans to expand its reach through a bigger partnership with Wing.",
+   "segments": [
+    "road",
+    "insurance"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "7f1530afaec5",
+   "title": "Armed Guards on Bulker Exchange Gunfire with Pirates off Yemen",
+   "link": "https://maritime-executive.com/article/armed-guards-on-bulker-exchange-gunfire-with-pirates-off-yemen",
+   "source": "marex",
+   "published": "2026-12-08T18:45:24Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "There are reports of an unsuccessful pirate incident today, December 8, in the Gulf of Aden off Yemen. It comes as the authorities have warned that we...",
+   "segments": [
+    "freight",
+    "insurance"
+   ],
+   "subs": [
+    "drybulk"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "dry-bulk"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "6ebc2a8c301c",
+   "title": "Port Watchmen, Driverless Trucks, and the Economics of Labor Supply",
+   "link": "https://www.freightwaves.com/news/port-watchmen-driverless-trucks-and-the-economics-of-labor-supply",
+   "source": "freightwaves",
+   "published": "2026-12-08T18:39:28Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "In late October 2026, roughly 250 security guards — “watchmen,” in the union’s own term — at six marine terminals across the Ports of Los Angeles and Long Beach authorized a strike.",
+   "segments": [
+    "road",
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "5402560f50af",
+   "title": "Protection Means More Than Stopping Theft",
+   "link": "https://www.freightwaves.com/news/protection-means-more-than-stopping-theft",
+   "source": "freightwaves",
+   "published": "2026-12-08T18:33:17Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "Fleet cameras have long been sold on safety, but the risks fleets face reach well beyond the road. Lytx’s Brendon Hill explains why protection is an umbrella, and why AI is what makes visibility protective",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "6da556317eee",
+   "title": "Routine Unlashing of Containers at Sea Led to Baltic Klipper Cargo Loss, MAIB Finds",
+   "link": "https://gcaptain.com/routine-unlashing-of-containers-at-sea-led-to-baltic-klipper-cargo-loss-maib-finds/",
+   "source": "gcaptain",
+   "published": "2026-12-08T18:21:26Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "A longstanding practice of unlashing shipping containers before arriving in port led to the loss of 16 containers from the refrigerated cargo ship Baltic Klipper off southern England last December, according to...",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "reefer"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "0d25196902b4",
+   "title": "Bessent Claims Victory Over Iranian Oil Exports as Treasury Expands Sanctions",
+   "link": "https://gcaptain.com/bessent-claims-victory-over-iranian-oil-exports-as-treasury-expands-sanctions/",
+   "source": "gcaptain",
+   "published": "2026-12-08T18:19:53Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "US Treasury Secretary Scott Bessent said on Tuesday that Iran's economic collapse is accelerating due to US pressure, as Washington imposed fresh sanctions targeting a shipping network accused of transporting millions of dollars' worth of …",
+   "segments": [
+    "freight",
+    "insurance"
+   ],
+   "subs": [],
+   "policy": true,
+   "level": "international",
+   "terms": [
+    "sanctions"
+   ],
+   "paywall": false
+  },
+  {
    "id": "26bd84b4618d",
    "title": "The Oil Spill Nobody Owned",
    "link": "https://maritime-executive.com/article/the-oil-spill-nobody-owned",
@@ -30,6 +1128,82 @@
    "lang": "en",
    "excerpt": "For five months we’ve watched an oil pollution disaster unfold, one satellite image at a time. On June 22, we spotted a tanker aground at Al Qibliyyah...",
    "segments": [
+    "insurance"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "55a56ed8b0ae",
+   "title": "Coast Guard Warns Towing Vessel Operators Over Crew Fatigue After Two Serious Casualties",
+   "link": "https://gcaptain.com/coast-guard-warns-towing-vessel-operators-over-crew-fatigue-after-two-serious-casualties/",
+   "source": "gcaptain",
+   "published": "2026-12-08T18:13:03Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "The U.S. Coast Guard has issued a marine safety alert warning towing vessel operators against the misuse of reduced-manning authorizations and improper recording of crew rest hours following two serious...",
+   "segments": [
+    "insurance"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "c9a0f1bfb1f5",
+   "title": "India Lifts Curbs on Chinese Tankers For Gulf Oil Imports",
+   "link": "https://gcaptain.com/india-lifts-curbs-on-chinese-tankers-for-gulf-oil-imports/",
+   "source": "gcaptain",
+   "published": "2026-12-08T18:06:57Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "India has temporarily allowed its largest state refiners to hire tankers with flags from China or Hong Kong to carry imports of oil and gas from the Persian Gulf, according to a document seen by Bloomberg.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "tankers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "df0af6f333f6",
+   "title": "Wabtec launches Forgeworks, targets customers as co-investors in rail innovation platform",
+   "link": "https://www.freightwaves.com/news/wabtec-launches-forgeworks-targets-customers-as-co-investors-in-rail-innovation-platform",
+   "source": "freightwaves",
+   "published": "2026-12-08T18:06:00Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "Wabtec's new Forgeworks brand pairs its Advanced Technology Group with customers who co-invest in new products.",
+   "segments": [
+    "road",
+    "finance"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "690f90e12631",
+   "title": "Ransomware Attacks on Shipping Lines, Ports and Shipyards Surge 224% as Threat Reaches Ships at Sea",
+   "link": "https://gcaptain.com/ransomware-attacks-on-shipping-lines-ports-and-shipyards-surge-224-as-threat-reaches-ships-at-sea/",
+   "source": "gcaptain",
+   "published": "2026-12-08T18:05:10Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "Ransomware attacks targeting shipping companies, ports and shipyards more than tripled in 2026, according to a new maritime cybersecurity report that warns the industry’s growing digital connectivity is exposing ships...",
+   "segments": [
+    "freight",
     "insurance"
    ],
    "subs": [],
@@ -100,20 +1274,22 @@
    "paywall": false
   },
   {
-   "id": "87ebb214ed1f",
-   "title": "Jubler på vegne av tungtransporten etter budsjettforliket",
-   "link": "https://www.mtlogistikk.no/enova-gront-landtransportprogram-nullutslippskjoretoy/jubler-pa-vegne-av-tungtransporten-etter-budsjettforliket/1375652",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-12-08T17:47:49Z",
-   "lang": "no",
-   "excerpt": "",
+   "id": "fc9502d731f6",
+   "title": "Record November as Port of Savannah container throughput jumps 13.6%",
+   "link": "https://www.freightwaves.com/news/record-november-as-port-of-savannah-container-throughput-jumps-13-6",
+   "source": "freightwaves",
+   "published": "2026-12-08T18:00:00Z",
+   "seen": "2026-12-09T05:40:42Z",
+   "lang": "en",
+   "excerpt": "The Port of Savannah handled record container volume in November as Georgia Ports advances major terminal and infrastructure projects.",
    "segments": [
-    "road"
+    "freight"
    ],
-   "subs": [],
-   "policy": true,
-   "level": "national",
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
    "terms": [],
    "paywall": false
   },
@@ -267,24 +1443,6 @@
    "paywall": false
   },
   {
-   "id": "bec1317eff91",
-   "title": "Mer penger til grønnere tungtransport",
-   "link": "https://www.mtlogistikk.no/elektrisk-drift-elektrisk-lastebil-statsbudsjettet/mer-penger-til-gronnere-tungtransport/1375269",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-12-08T15:47:49Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [],
-   "paywall": false
-  },
-  {
    "id": "75f8fee9cfd0",
    "title": "The Road to Autonomy presses truck developers on driverless runs",
    "link": "https://www.freightwaves.com/news/the-road-to-autonomy-driverless-truck-disclosure",
@@ -359,27 +1517,6 @@
    "subs": [],
    "policy": false,
    "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "7a06b2431019",
-   "title": "Åpnet ny containerterminal i København",
-   "link": "https://www.mtlogistikk.no/containerterminal-copenhagen-malmoe-port-kobenhavn/apnet-ny-containerterminal-i-kobenhavn/1375113",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-12-08T13:47:49Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road",
-    "freight"
-   ],
-   "subs": [
-    "containers"
-   ],
-   "policy": false,
-   "level": "national",
    "terms": [],
    "paywall": false
   },
@@ -543,30 +1680,6 @@
    "level": "national",
    "terms": [
     "driver-cpc"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "b2f07982cb72",
-   "title": "DHT swoops on 10 VLCCs in $1.38bn deal with Eastern Pacific",
-   "link": "https://splash247.com/dht-swoops-on-10-vlccs-in-1-38bn-deal-with-eastern-pacific/",
-   "source": "splash",
-   "published": "2026-12-08T12:32:51Z",
-   "seen": "2026-12-08T18:17:49Z",
-   "lang": "en",
-   "excerpt": "New York-listed tanker owner DHT Holdings has struck a blockbuster deal for 10 VLCC newbuilding resales from Idan Ofer’s Eastern Pacific Shipping (EPS), bringing the Singapore-based shipping heavyweight on board as a major shareholder.",
-   "segments": [
-    "freight",
-    "finance"
-   ],
-   "subs": [
-    "tankers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "vlcc",
-    "newbuilding"
    ],
    "paywall": false
   },
@@ -17307,1125 +18420,6 @@
     "liner"
    ],
    "paywall": false
-  },
-  {
-   "id": "a52627292ec4",
-   "title": "Helgebrief uke 48: Planene møter virkeligheten",
-   "link": "https://www.mtlogistikk.no/helgebrief-kronikk-ukerapport/helgebrief-uke-48-planene-moter-virkeligheten/1369857",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-11-27T19:44:37Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "e2024374097e",
-   "title": "Vil ha raskere dieselkompensasjon",
-   "link": "https://www.mtlogistikk.no/diesel-nlf-statsbudsjettet/vil-ha-raskere-dieselkompensasjon/1370147",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-11-27T19:29:37Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "4a8968c15547",
-   "title": "Emirates Shipping Line to launch EFIX through slot agreement",
-   "link": "https://container-news.com/emirates-shipping-line-to-launch-efix-through-slot-agreement/",
-   "source": "containernews",
-   "published": "2026-11-27T19:00:16Z",
-   "seen": "2026-11-27T21:14:37Z",
-   "lang": "en",
-   "excerpt": "Emirates Shipping Line will begin offering its EFIX service in mid-December through a slot agreement on an existing Far East–Indian Subcontinent loop, according to DynaLiners.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "containers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "liner"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "4bba08747f5d",
-   "title": "KCC taking concrete steps on whale exposure with insights from HUB Ocean",
-   "link": "https://www.hellenicshippingnews.com/kcc-taking-concrete-steps-on-whale-exposure-with-insights-from-hub-ocean/",
-   "source": "hsn",
-   "published": "2026-11-27T18:00:57Z",
-   "seen": "2026-11-27T21:14:37Z",
-   "lang": "en",
-   "excerpt": "In 2025, Klaveness Combination Carriers ASA (KCC) and HUB Ocean announced a collaboration to better understand how KCC’s shipping operations interact with sensitive marine ecosystems.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "ais"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "3ddc714f79eb",
-   "title": "Lion Shipbrokers Weekly Market Report, Week 48 2026",
-   "link": "https://www.hellenicshippingnews.com/lion-shipbrokers-weekly-market-report-week-48-2026/",
-   "source": "hsn",
-   "published": "2026-11-27T18:00:29Z",
-   "seen": "2026-11-27T21:14:37Z",
-   "lang": "en",
-   "excerpt": "Sale & Purchase: The second-hand market stayed busy, with a further thirty-one vessels reported sold (20 bulkers, 7 tankers and 4 containerships)",
-   "segments": [
-    "freight",
-    "finance"
-   ],
-   "subs": [
-    "reports"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "shipbroker",
-    "sale-purchase",
-    "dry-bulk",
-    "liner"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "f0a1910d010c",
-   "title": "CLARKSONS HELLAS – SnP WEEKLY",
-   "link": "https://www.hellenicshippingnews.com/clarksons-hellas-snp-weekly-20/",
-   "source": "hsn",
-   "published": "2026-11-27T18:00:26Z",
-   "seen": "2026-11-27T21:14:37Z",
-   "lang": "en",
-   "excerpt": "This week, attacks around Hormuz have reached their highest levels since the war began, with 17 tankers struck so far this month. Diplomacy offers little near-term relief: Iran insists the strait stays closed until its demands are met …",
-   "segments": [
-    "insurance"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "chokepoint",
-    "sanctions"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "c4341a713e62",
-   "title": "Ellerman to combine parts of Baltex and IPEX2 services",
-   "link": "https://container-news.com/ellerman-to-combine-parts-of-baltex-and-ipex2-services/",
-   "source": "containernews",
-   "published": "2026-11-27T18:00:14Z",
-   "seen": "2026-11-27T21:14:37Z",
-   "lang": "en",
-   "excerpt": "Ellerman City Liners will combine parts of its Baltex and IPEX2 services rather than suspend Baltex as previously reported, according to DynaLiners.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "containers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "e83427f8c1d0",
-   "title": "Cuba Runs SAR Op for Three Missing Seafarers After Containership Sinks",
-   "link": "https://maritime-executive.com/article/cuba-runs-sar-op-for-three-missing-seafarers-after-containership-sinks",
-   "source": "marex",
-   "published": "2026-11-27T17:52:13Z",
-   "seen": "2026-11-27T21:14:37Z",
-   "lang": "en",
-   "excerpt": "Cuba’s Maritime Administration reported that a search and rescue operation had been launched after a small containership with a spotty record sank nor...",
-   "segments": [
-    "freight",
-    "insurance"
-   ],
-   "subs": [
-    "containers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "liner"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "2b451ffd15da",
-   "title": "Precious Shipping lines up five-ship buying spree",
-   "link": "https://splash247.com/precious-shipping-lines-up-five-ship-buying-spree/",
-   "source": "splash",
-   "published": "2026-11-27T17:50:09Z",
-   "seen": "2026-11-27T21:14:37Z",
-   "lang": "en",
-   "excerpt": "Thailand’s Precious Shipping is lining up the acquisition of five more vessels through a fresh series of joint ventures with Malaysia’s Emstraits Navigation and Singapore-based Lianson Fleet.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "drybulk",
-    "tankers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "dry-bulk"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "9926f892a2c0",
-   "title": "Okee Maritime buys two newbuilds as Costamare expands capacity on five ships",
-   "link": "https://container-news.com/okee-maritime-buys-two-newbuilds-as-costamare-expands-capacity-on-five-ships/",
-   "source": "containernews",
-   "published": "2026-11-27T17:00:14Z",
-   "seen": "2026-11-27T21:14:37Z",
-   "lang": "en",
-   "excerpt": "German shipowner Okee Maritime has bought two 1,800 TEU containerships under construction at Huanghai Shipbuilding, according to TradeWinds. The vessels were originally ordered by Greece’s Cosmoship and are due for delivery in mid-2027.",
-   "segments": [
-    "freight",
-    "finance"
-   ],
-   "subs": [
-    "containers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "newbuilding",
-    "teu",
-    "liner"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "62f9320c826d",
-   "title": "Evergreen, OOCL and X-Press Feeders drop Port Klang from Kenya service",
-   "link": "https://container-news.com/evergreen-oocl-and-x-press-feeders-drop-port-klang-from-kenya-service/",
-   "source": "containernews",
-   "published": "2026-11-27T16:00:22Z",
-   "seen": "2026-11-27T21:14:37Z",
-   "lang": "en",
-   "excerpt": "Evergreen, OOCL and X-Press Feeders have removed the southbound Port Klang call from their joint Far East–Kenya service, according to DynaLiners.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "containers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "transshipment"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "706765258160",
-   "title": "Historic Great Lakes Bulker Departs for Boneyard",
-   "link": "https://maritime-executive.com/article/historic-great-lakes-bulker-set-to-depart-for-boneyard",
-   "source": "marex",
-   "published": "2026-11-27T15:59:40Z",
-   "seen": "2026-11-27T21:14:37Z",
-   "lang": "en",
-   "excerpt": "Michipicoten, which until recently was the third- or fourth-oldest Great Lakes bulker still in service, departed on Friday, November 27, to be scrappe...",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "drybulk"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "dry-bulk"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "7bd7ec1d1691",
-   "title": "Rio Tinto Ships First Ore From Giant Simandou Mine to Europe",
-   "link": "https://gcaptain.com/rio-tinto-ships-first-ore-from-giant-simandou-mine-to-europe/",
-   "source": "gcaptain",
-   "published": "2026-11-27T15:32:47Z",
-   "seen": "2026-11-27T21:14:37Z",
-   "lang": "en",
-   "excerpt": "Guinea’s giant Simandou iron ore project, which began stepping up production this year, has exported its first cargo to a European customer, according to Kpler.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "34bfb82e01e2",
-   "title": "Building a Culture of Safety: Leadership, Accountability, and Workforce Commitment",
-   "link": "https://gcaptain.com/building-a-culture-of-safety-leadership-accountability-and-workforce-commitment/",
-   "source": "gcaptain",
-   "published": "2026-11-27T15:26:39Z",
-   "seen": "2026-11-27T21:14:37Z",
-   "lang": "en",
-   "excerpt": "In the ship repair industry, safety is more than a regulatory requirement or a box to check. It is a fundamental part of successful operations and a responsibility that must be reinforced...",
-   "segments": [
-    "insurance"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "b45bef586dc3",
-   "title": "Weekly US rail freight climbs 4.7% as intermodal surges 8.3%",
-   "link": "https://www.freightwaves.com/news/weekly-us-rail-freight-climbs-4-7-as-intermodal-surges-8-3",
-   "source": "freightwaves",
-   "published": "2026-11-27T14:45:31Z",
-   "seen": "2026-11-27T21:14:37Z",
-   "lang": "en",
-   "excerpt": "U.S. freight by rail rose 4.7% year over year in the latest week, led by an 8.3% surge in intermodal volumes.",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "intermodal"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "d28061f5354d",
-   "title": "Universal Africa Lines to extend Caribbean network to Venezuela",
-   "link": "https://container-news.com/universal-africa-lines-to-extend-caribbean-network-to-venezuela/",
-   "source": "containernews",
-   "published": "2026-11-27T14:00:17Z",
-   "seen": "2026-11-27T21:14:37Z",
-   "lang": "en",
-   "excerpt": "Universal Africa Lines (UAL) plans to extend its multipurpose shipping network to Venezuela. DynaLiners reports that the carrier is expected to add Venezuelan coverage to its UAL Caribbean Shuttle, although the Venezuelan port and start …",
-   "segments": [
-    "freight"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "efe9415a5b6f",
-   "title": "Marine Alliance snaps up German marine insurance broker Marincon",
-   "link": "https://splash247.com/marine-alliance-snaps-up-german-marine-insurance-broker-marincon/",
-   "source": "splash",
-   "published": "2026-11-27T13:42:53Z",
-   "seen": "2026-11-27T21:14:37Z",
-   "lang": "en",
-   "excerpt": "Norwegian marine insurance group Marine Alliance has acquired Hamburg-based Marincon, adding a fourth specialist brokerage to its growing European network. The company has taken full ownership of Marincon GmbH & Co.",
-   "segments": [
-    "finance",
-    "insurance"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [
-    "insurance-broker"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "a9610a0b317a",
-   "title": "Vil lade flere lastebiler uten å bygge ut strømnettet",
-   "link": "https://www.mtlogistikk.no/batterilagring-megawattlading-mobilityx/vil-lade-flere-lastebiler-uten-a-bygge-ut-stromnettet/1363414",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-11-27T13:14:37Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "1d62547a7420",
-   "title": "Baltic Dry Index falls to 3137 down 15 points",
-   "link": "https://www.hellenicshippingnews.com/baltic-dry-index-falls-to-3137-down-15-points/",
-   "source": "hsn",
-   "published": "2026-11-27T13:00:50Z",
-   "seen": "2026-11-27T21:14:37Z",
-   "lang": "en",
-   "excerpt": "Today, Friday, November 27 2026, the Baltic Dry Index decreased by 15 points, reaching 3137 points. Baltic Dry Index is compiled by the London-based Baltic Exchange and covers prices for transported cargo such as coal, grain and iron ore.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "drybulk"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "bdi",
-    "baltic-exchange"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "b07b47b19dee",
-   "title": "Explainer: How Red Sea task force open three contests",
-   "link": "https://container-news.com/explainer-how-red-sea-task-force-open-three-contests/",
-   "source": "containernews",
-   "published": "2026-11-27T13:00:46Z",
-   "seen": "2026-11-27T21:14:37Z",
-   "lang": "en",
-   "excerpt": "The states bordering the Red Sea and the Western Indian Ocean took a step that looks procedural but is not.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "chokepoint"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "f7b51f8831a7",
-   "title": "Seamec lands fresh DSV charter offshore India",
-   "link": "https://splash247.com/seamec-lands-fresh-dsv-charter-offshore-india/",
-   "source": "splash",
-   "published": "2026-11-27T13:00:00Z",
-   "seen": "2026-11-27T21:14:37Z",
-   "lang": "en",
-   "excerpt": "Indian offshore vessel operator Seamec has secured a charter from compatriot oil and gas company Hindustan Oil Exploration Company (HOEC) for one of its diving support vessels (DSVs).",
-   "segments": [
-    "road",
-    "freight",
-    "offshore"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "bimco",
-    "charter-party"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "ff8247a2dc15",
-   "title": "X-Press Feeders launches new China–Indonesia service",
-   "link": "https://container-news.com/x-press-feeders-launches-new-china-indonesia-service/",
-   "source": "containernews",
-   "published": "2026-11-27T12:00:19Z",
-   "seen": "2026-11-27T12:12:40Z",
-   "lang": "en",
-   "excerpt": "X-Press Feeders will launch the Central China Java X-Press (CCJX), a new fixed-day weekly service directly connecting Central China with Indonesia.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "containers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "transshipment",
-    "teu"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "dec2a9a9a2b4",
-   "title": "Netherlands opens 2GW offshore wind tender",
-   "link": "https://splash247.com/netherlands-opens-2gw-offshore-wind-tender/",
-   "source": "splash",
-   "published": "2026-11-27T12:00:00Z",
-   "seen": "2026-11-27T12:12:40Z",
-   "lang": "en",
-   "excerpt": "The Netherlands has launched tenders for two offshore wind farms with a combined generating capacity of 2GW, backed by a maximum subsidy budget of nearly €9.5bn ($10.43bn).",
-   "segments": [
-    "road",
-    "offshore"
-   ],
-   "subs": [],
-   "policy": true,
-   "level": "international",
-   "terms": [
-    "offshore-wind"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "6429344430b8",
-   "title": "LastMile digitaliserer logistikken for matkasseleverandør",
-   "link": "https://www.mtlogistikk.no/hjemlevering-kokkeloren-lastmile/lastmile-digitaliserer-logistikken-for-matkasseleverandor/1367821",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-11-27T11:12:40Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "cd29af2c17ca",
-   "title": "Navibulgar adds handymax pair to growing China orderbook",
-   "link": "https://splash247.com/navibulgar-adds-handymax-pair-to-growing-china-orderbook/",
-   "source": "splash",
-   "published": "2026-11-27T11:10:25Z",
-   "seen": "2026-11-27T12:12:40Z",
-   "lang": "en",
-   "excerpt": "Bulgarian dry bulk owner Navibulgar has returned to China’s Yangzijiang Shipbuilding for another pair of handymax bulk carriers, expanding its newbuilding programme to 13 vessels.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "drybulk"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "supramax",
-    "orderbook",
-    "dry-bulk",
-    "newbuilding",
-    "dwt"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "ed4e5b5b25b3",
-   "title": "EDT Offshore kicks off fleet renewal with subsea newbuild",
-   "link": "https://splash247.com/edt-offshore-kicks-off-fleet-renewal-with-subsea-newbuild/",
-   "source": "splash",
-   "published": "2026-11-27T11:05:00Z",
-   "seen": "2026-11-27T12:12:40Z",
-   "lang": "en",
-   "excerpt": "Cyprus-based EDT Offshore has ordered a subsea construction vessel at China’s ZPMC, with an option for a second unit, kicking off a newbuilding programme aimed at expanding its offshore capabilities.",
-   "segments": [
-    "freight",
-    "offshore"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "newbuilding",
-    "csv"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "6c68c1cf6aa3",
-   "title": "Shipping fuel shocks could hit consumer prices in vulnerable economies nearly twice as hard",
-   "link": "https://www.hellenicshippingnews.com/shipping-fuel-shocks-could-hit-consumer-prices-in-vulnerable-economies-nearly-twice-as-hard/",
-   "source": "hsn",
-   "published": "2026-11-27T11:00:59Z",
-   "seen": "2026-11-27T12:12:40Z",
-   "lang": "en",
-   "excerpt": "A sustained 70–80% rise in maritime fuel costs could increase consumer prices by 0.35% in least developed countries (LDCs), almost twice the global average of 0.19%.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "885b11b2fbd6",
-   "title": "UK port congestion, empty-container restrictions add upward pressure to freight rates",
-   "link": "https://www.hellenicshippingnews.com/uk-port-congestion-empty-container-restrictions-add-upward-pressure-to-freight-rates/",
-   "source": "hsn",
-   "published": "2026-11-27T11:00:57Z",
-   "seen": "2026-11-27T12:12:40Z",
-   "lang": "en",
-   "excerpt": "Congestion across the UK container logistics network is tightening effective vessel and equipment capacity, adding upward pressure to freight prices as carriers contend with import backlogs, schedule disruption and restrictions on …",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "containers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "congestion",
-    "backlog"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "606320ec0c15",
-   "title": "BIMCO regrets European Parliament vote to exclude Indian yards",
-   "link": "https://www.hellenicshippingnews.com/bimco-regrets-european-parliament-vote-to-exclude-indian-yards/",
-   "source": "hsn",
-   "published": "2026-11-27T11:00:55Z",
-   "seen": "2026-11-27T12:12:40Z",
-   "lang": "en",
-   "excerpt": "BIMCO is concerned by the European Parliament’s decision on 25 November to reject the inclusion of two Indian yards on the European List of ship recycling facilities.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [],
-   "policy": true,
-   "level": "international",
-   "terms": [
-    "bimco",
-    "recycling"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "020d480f30c6",
-   "title": "Understanding current regulatory requirements shaping battery-powered vessel design",
-   "link": "https://www.hellenicshippingnews.com/understanding-current-regulatory-requirements-shaping-battery-powered-vessel-design/",
-   "source": "hsn",
-   "published": "2026-11-27T11:00:51Z",
-   "seen": "2026-11-27T12:12:40Z",
-   "lang": "en",
-   "excerpt": "Summary • There is currently no global regulatory framework governing requirements for battery-powered vessels, with classification societies stepping in to fill the gap • While classification societies share a common focus on safety …",
-   "segments": [
-    "freight"
-   ],
-   "subs": [],
-   "policy": true,
-   "level": "international",
-   "terms": [
-    "class-society"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "3eaa7e0f7094",
-   "title": "AI money keeps flowing into logistics, but a softer 2027 freight market will demand proof, says Deep Current",
-   "link": "https://www.hellenicshippingnews.com/ai-money-keeps-flowing-into-logistics-but-a-softer-2027-freight-market-will-demand-proof-says-deep-current/",
-   "source": "hsn",
-   "published": "2026-11-27T11:00:49Z",
-   "seen": "2026-11-27T12:12:40Z",
-   "lang": "en",
-   "excerpt": "Dealmaking in logistics technology surged in 2026 and funding is on course to rise, but a softer 2027 freight market will reward only the AI that is embedded in clear workflows and delivers measurable savings, according to the year-end …",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "864ab19047f0",
-   "title": "Why the Mediterranean is a hotspot for oil spills after tanker sinks near Ibiza",
-   "link": "https://www.hellenicshippingnews.com/why-the-mediterranean-is-a-hotspot-for-oil-spills-after-tanker-sinks-near-ibiza/",
-   "source": "hsn",
-   "published": "2026-11-27T11:00:47Z",
-   "seen": "2026-11-27T12:12:40Z",
-   "lang": "en",
-   "excerpt": "Spanish authorities are scrambling to contain any damage to its “vulnerable” Mediterranean waters following a huge oil spill. On Thursday (26 November), a tanker carrying up to 7,000 tonnes of diesel sank off the coast of Ibiza, leaving …",
-   "segments": [
-    "freight",
-    "insurance"
-   ],
-   "subs": [
-    "tankers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "852503c8f069",
-   "title": "Force Technology, Hempel and Teekay Step Up Vessel Performance Collaboration",
-   "link": "https://www.hellenicshippingnews.com/force-technology-hempel-and-teekay-step-up-vessel-performance-collaboration/",
-   "source": "hsn",
-   "published": "2026-11-27T11:00:45Z",
-   "seen": "2026-11-27T12:12:40Z",
-   "lang": "en",
-   "excerpt": "Force Technology has extended its long-standing partnership with marine coatings manufacturer Hempel A/S and shipowner Teekay, to advance data-driven vessel performance monitoring with focus on measurement and verification of fuel …",
-   "segments": [
-    "freight"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "3db3d0712d8a",
-   "title": "Fujairah fuel oil stocks edge up 1% in November",
-   "link": "https://www.hellenicshippingnews.com/fujairah-fuel-oil-stocks-edge-up-1-in-november/",
-   "source": "hsn",
-   "published": "2026-11-27T11:00:41Z",
-   "seen": "2026-11-27T12:12:40Z",
-   "lang": "en",
-   "excerpt": "Fujairah’s fuel oil stocks have averaged 1% higher so far in November than across October, Fujairah Oil Industry Zone (FOIZ) and S&P Global data shows.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "tankers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "sale-purchase",
-    "units"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "b6defb059f31",
-   "title": "Antwerp: Why the port is embracing the night",
-   "link": "https://www.hellenicshippingnews.com/antwerp-why-the-port-is-embracing-the-night/",
-   "source": "hsn",
-   "published": "2026-11-27T11:00:39Z",
-   "seen": "2026-11-27T12:12:40Z",
-   "lang": "en",
-   "excerpt": "Space in the port is limited, our ambitions aren’t. Michel Marstboom, Commercial Manager at DP World Antwerp Gateway, still sees plenty of room for growth. Not by taking up more space, but by making smarter use of existing infrastructure.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "4277e8a1fb77",
-   "title": "Iron Ore Slips on Weak Fundamentals",
-   "link": "https://www.hellenicshippingnews.com/iron-ore-slips-on-weak-fundamentals-3/",
-   "source": "hsn",
-   "published": "2026-11-27T11:00:37Z",
-   "seen": "2026-11-27T12:12:40Z",
-   "lang": "en",
-   "excerpt": "Iron ore futures dropped below CNY 660 per ton, surrendering some recent gains as concerns over weakening demand and expectations of increased global supply continued to pressure the market.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "drybulk"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "9415af362df8",
-   "title": "Oil rises as WTI jumps nearly 3%, Gulf attacks threaten crude supply recovery",
-   "link": "https://www.hellenicshippingnews.com/oil-rises-as-wti-jumps-nearly-3-gulf-attacks-threaten-crude-supply-recovery/",
-   "source": "hsn",
-   "published": "2026-11-27T11:00:29Z",
-   "seen": "2026-11-27T12:12:40Z",
-   "lang": "en",
-   "excerpt": "Oil prices rose on Friday, extending their weekly recovery as renewed attacks on Saudi energy infrastructure and commercial shipping around the Strait of Hormuz heightened concerns that escalating Middle East hostilities could disrupt the …",
-   "segments": [
-    "freight",
-    "insurance"
-   ],
-   "subs": [
-    "tankers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "chokepoint",
-    "lt-utc"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "926824a00a26",
-   "title": "European shares extend rally, but bruising November leaves AI scars",
-   "link": "https://www.hellenicshippingnews.com/european-shares-extend-rally-but-bruising-november-leaves-ai-scars/",
-   "source": "hsn",
-   "published": "2026-11-27T11:00:21Z",
-   "seen": "2026-11-27T12:12:40Z",
-   "lang": "en",
-   "excerpt": "European equities pushed higher on Friday, extending a late-week relief rally as institutional dealing desks attempted to salvage a bruising November defined by artificial intelligence whiplash and stubbornly hawkish monetary policy.",
-   "segments": [
-    "finance"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "salvage"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "2b82e249a95d",
-   "title": "Kamerateknologi kan gi smartere fiskelogistikk",
-   "link": "https://www.mtlogistikk.no/holdbarhet-maritech-eye-maskinlaering/kamerateknologi-kan-gi-smartere-fiskelogistikk/1367832",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-11-27T10:57:40Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "91da6f511ec0",
-   "title": "Uke 48: Rederiene rigger for et prisløft i desember",
-   "link": "https://www.mtlogistikk.no/drewry-sjofrakt-spotpris/uke-48-rederiene-rigger-for-et-prisloft-i-desember/1369443",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-11-27T10:42:40Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road",
-    "freight"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "a83e67acc247",
-   "title": "Krav på over 300 millioner etter Balder Bulk-konkursen",
-   "link": "https://www.mtlogistikk.no/balder-bulk-konkurs-litra/krav-pa-over-300-millioner-etter-balder-bulk-konkursen/1369782",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-11-27T10:27:40Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": true,
-   "level": "national",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "a43100061cab",
-   "title": "Det grønne skiftet går saktere enn ventet i Europas største marked",
-   "link": "https://www.mtlogistikk.no/elektrisk-lastebil-gronn-omstilling-gront-landtransportprogram/det-gronne-skiftet-gar-saktere-enn-ventet-i-europas-storste-marked/1369555",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-11-27T10:12:40Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "bdef08fb3832",
-   "title": "CMA CGM strengthens partnership with Maritime Singapore",
-   "link": "https://container-news.com/cma-cgm-strengthens-partnership-with-maritime-singapore/",
-   "source": "containernews",
-   "published": "2026-11-27T10:00:46Z",
-   "seen": "2026-11-27T12:12:40Z",
-   "lang": "en",
-   "excerpt": "The CMA CGM Group is deepening its collaboration with Maritime Singapore in talent development, maritime innovation and sustainable shipping.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "containers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "d9979fd47939",
-   "title": "Prysmian gets green light for $1bn Greek cable programme",
-   "link": "https://splash247.com/prysmian-gets-green-light-for-1bn-greek-cable-programme/",
-   "source": "splash",
-   "published": "2026-11-27T10:00:00Z",
-   "seen": "2026-11-27T12:12:40Z",
-   "lang": "en",
-   "excerpt": "Italian cabling giant Prysmian has received the go-ahead from Greece’s Independent Power Transmission Operator (IPTO) to proceed with seven electricity interconnection projects worth up to €910m ($998.3m).",
-   "segments": [
-    "offshore"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "7b2573f8c3bf",
-   "title": "Sallaum Lines seals $60m US shipping deal",
-   "link": "https://splash247.com/sallaum-lines-seals-60m-us-shipping-deal/",
-   "source": "splash",
-   "published": "2026-11-27T09:53:51Z",
-   "seen": "2026-11-27T12:12:40Z",
-   "lang": "en",
-   "excerpt": "Car carrier operator Sallaum Lines has secured a two-year extension to a shipping contract with an undisclosed American manufacturer in a deal worth $60m.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "car-carrier",
-    "lng",
-    "dual-fuel"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "309bb090f540",
-   "title": "Japan turns to South Korea to revive LNG carrier construction",
-   "link": "https://splash247.com/japan-turns-to-south-korea-to-revive-lng-carrier-construction/",
-   "source": "splash",
-   "published": "2026-11-27T09:24:00Z",
-   "seen": "2026-11-27T12:12:40Z",
-   "lang": "en",
-   "excerpt": "Japan is seeking technological assistance from South Korea as it looks to re-establish itself in the lucrative LNG carrier construction market, marking a significant shift in relations between two longstanding shipbuilding rivals.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "gas"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "lng-carrier"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "9256fdc963f5",
-   "title": "Wood scores FEED work on Spain-France offshore hydrogen link",
-   "link": "https://splash247.com/wood-scores-feed-work-on-spain-france-offshore-hydrogen-link/",
-   "source": "splash",
-   "published": "2026-11-27T09:20:00Z",
-   "seen": "2026-11-27T12:12:40Z",
-   "lang": "en",
-   "excerpt": "UK engineering and consulting firm Wood has secured a front-end engineering design (FEED) contract for the proposed BarMar subsea hydrogen pipeline connecting Spain and France.",
-   "segments": [
-    "offshore"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "bb9932c0ef91",
-   "title": "Pakistan’s coal imports surge 51% as LNG supplies collapse",
-   "link": "https://splash247.com/pakistans-coal-imports-surge-51-as-lng-supplies-collapse/",
-   "source": "splash",
-   "published": "2026-11-27T09:17:52Z",
-   "seen": "2026-11-27T12:12:40Z",
-   "lang": "en",
-   "excerpt": "The fallout from the Middle East conflict is generating significant new employment opportunities for mid-sized bulkers, with Pakistan’s dramatic switch from gas to coal providing one of the clearest examples yet of how disruption to one …",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "drybulk",
-    "gas"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "lng",
-    "dry-bulk",
-    "shipbroker"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "4dcae72462e8",
-   "title": "MSC expands Asia service through the Northwest Seaport Alliance Gateway",
-   "link": "https://container-news.com/msc-expands-asia-service-through-the-northwest-seaport-alliance-gateway/",
-   "source": "containernews",
-   "published": "2026-11-27T09:00:25Z",
-   "seen": "2026-11-27T12:12:40Z",
-   "lang": "en",
-   "excerpt": "The Northwest Seaport Alliance has welcomed Mediterranean Shipping Company’s enhancement of its Asia-Pacific Northwest network, which brings more service through the NWSA gateway and new cargo opportunities through Seattle.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "containers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "d91dcb74d7f2",
-   "title": "China faces daunting shipbuilding arithmetic",
-   "link": "https://splash247.com/china-faces-daunting-shipbuilding-arithmetic/",
-   "source": "splash",
-   "published": "2026-11-27T08:45:00Z",
-   "seen": "2026-11-27T01:43:17Z",
-   "lang": "en",
-   "excerpt": "Chinese shipbuilders are scheduled to deliver more than three times as much bulk carrier and tanker tonnage in 2028 as they did last year, according to fresh research from Banchero Costa that raises further questions over the industry’s …",
-   "segments": [
-    "freight"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "dry-bulk",
-    "orderbook",
-    "dwt"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "5831454c5cb6",
-   "title": "Splash Wrap: Under fire, under scrutiny",
-   "link": "https://splash247.com/splash-wrap-under-fire-under-scrutiny/",
-   "source": "splash",
-   "published": "2026-11-27T08:26:18Z",
-   "seen": "2026-11-27T12:12:40Z",
-   "lang": "en",
-   "excerpt": "The Strait of Hormuz and the war in Ukraine dominated Splash’s coverage yet again this week, with the maritime security situation deteriorating on both fronts.",
-   "segments": [
-    "freight",
-    "insurance"
-   ],
-   "subs": [
-    "containers",
-    "drybulk",
-    "tankers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "chokepoint"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "8eb7d7a0980e",
-   "title": "Maersk revises US and Canada demurrage and detention tariffs",
-   "link": "https://container-news.com/maersk-revises-us-and-canada-demurrage-and-detention-tariffs/",
-   "source": "containernews",
-   "published": "2026-11-27T08:00:51Z",
-   "seen": "2026-11-27T12:12:40Z",
-   "lang": "en",
-   "excerpt": "Maersk will revise several demurrage and detention tariffs in the United States and Canada from 1 January 2027, based on the applicable Price Calculation Date.",
-   "segments": [
-    "freight",
-    "insurance"
-   ],
-   "subs": [
-    "containers"
-   ],
-   "policy": true,
-   "level": "international",
-   "terms": [
-    "dnd",
-    "reefer"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "c15db1af5d2b",
-   "title": "Tankship sinks off Ibiza with diesel load on board",
-   "link": "https://insurancemarinenews.com/insurance-marine-news/tankship-sinks-off-ibiza-with-diesel-load-on-board/",
-   "source": "imn",
-   "published": "2026-11-27T07:09:20Z",
-   "seen": "2026-11-27T12:12:40Z",
-   "lang": "en",
-   "excerpt": "",
-   "segments": [
-    "road",
-    "insurance"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": true
-  },
-  {
-   "id": "211fbd6f5ae6",
-   "title": "Fourth vessel attacked in SoH is identified",
-   "link": "https://insurancemarinenews.com/insurance-marine-news/fourth-vessel-attacked-in-soh-is-identified/",
-   "source": "imn",
-   "published": "2026-11-27T07:08:37Z",
-   "seen": "2026-11-27T12:12:40Z",
-   "lang": "en",
-   "excerpt": "",
-   "segments": [
-    "insurance"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": true
   }
  ]
 }
