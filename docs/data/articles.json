@@ -1,7 +1,86 @@
 {
- "updated": "2026-12-12T14:44:51Z",
+ "updated": "2026-12-13T05:57:15Z",
  "sample": false,
  "articles": [
+  {
+   "id": "0fb74f2e87a5",
+   "title": "Warehousing prices hit COVID-era highs as capacity shrinks",
+   "link": "https://www.freightwaves.com/news/warehousing-prices-hit-covid-era-highs-as-capacity-shrinks",
+   "source": "freightwaves",
+   "published": "2026-12-13T01:30:00Z",
+   "seen": "2026-12-13T05:57:15Z",
+   "lang": "en",
+   "excerpt": "Warehousing capacity is in decline, which will have a lasting impact on transportation and supply chains into 2027.",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "fccae4aafe8c",
+   "title": "Nederland-fergen tar et nytt steg – men skipet er fortsatt ukjent",
+   "link": "https://www.mtlogistikk.no/ferge-kristiansand-kristiansand-havn/nederland-fergen-tar-et-nytt-steg-men-skipet-er-fortsatt-ukjent/1342651",
+   "source": "mtlogistikk",
+   "published": null,
+   "seen": "2026-12-13T00:27:15Z",
+   "lang": "no",
+   "excerpt": "",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "374f6e05ca26",
+   "title": "Accordia Shipping Begins Service Between Port Everglades and Puerto Cabello",
+   "link": "https://maritime-executive.com/article/accordia-shipping-begins-service-between-port-everglades-and-puerto-cabello",
+   "source": "marex",
+   "published": "2026-12-12T22:15:06Z",
+   "seen": "2026-12-08T04:21:43Z",
+   "lang": "en",
+   "excerpt": "Accordia Shipping LLC, a U.S. ocean carrier operating roll-on/roll-off (RoRo) and container services between the United States and the Caribbean, has...",
+   "segments": [
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "roro"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "77bd55105a25",
+   "title": "Everllence Two-Stroke Ethanol Engines Selected for 12 New Bulk Carriers",
+   "link": "https://maritime-executive.com/article/everllence-two-stroke-ethanol-engines-selected-for-12-new-bulk-carriers",
+   "source": "marex",
+   "published": "2026-12-12T21:19:29Z",
+   "seen": "2026-12-10T09:32:04Z",
+   "lang": "en",
+   "excerpt": "Everllence has secured orders for 12 × ME-LGIMe (Liquid Gas Injection Methanol, ethanol-capable) two-stroke engines for new 210,000-dwt bulk carriers....",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "drybulk"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "dry-bulk",
+    "dwt"
+   ],
+   "paywall": false
+  },
   {
    "id": "c0210946a166",
    "title": "Helgebrief uke 50: Hvor avhengige tør vi være?",
@@ -3999,29 +4078,6 @@
    "policy": true,
    "level": "international",
    "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "77bd55105a25",
-   "title": "Everllence Two-Stroke Ethanol Engines Selected for 12 New Bulk Carriers",
-   "link": "https://maritime-executive.com/article/everllence-two-stroke-ethanol-engines-selected-for-12-new-bulk-carriers",
-   "source": "marex",
-   "published": "2026-12-09T23:31:45Z",
-   "seen": "2026-12-10T09:32:04Z",
-   "lang": "en",
-   "excerpt": "Everllence has secured orders for 12 × ME-LGIMe (Liquid Gas Injection Methanol, ethanol-capable) two-stroke engines for new 210,000-dwt bulk carriers....",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "drybulk"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "dry-bulk",
-    "dwt"
-   ],
    "paywall": false
   },
   {
@@ -8671,26 +8727,6 @@
    "policy": true,
    "level": "international",
    "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "374f6e05ca26",
-   "title": "Accordia Shipping Begins Service Between Port Everglades and Puerto Cabello",
-   "link": "https://maritime-executive.com/article/accordia-shipping-begins-service-between-port-everglades-and-puerto-cabello",
-   "source": "marex",
-   "published": "2026-12-07T22:09:36Z",
-   "seen": "2026-12-08T04:21:43Z",
-   "lang": "en",
-   "excerpt": "Accordia Shipping LLC, a U.S. ocean carrier operating roll-on/roll-off (RoRo) and container services between the United States and the Caribbean, has...",
-   "segments": [
-    "freight"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "roro"
-   ],
    "paywall": false
   },
   {
@@ -18337,46 +18373,6 @@
    "level": "international",
    "terms": [],
    "paywall": false
-  },
-  {
-   "id": "17d30696e2aa",
-   "title": "Tindall Riley to take over UK War Risk Association’s management",
-   "link": "https://insurancemarinenews.com/insurance-marine-news/tindall-riley-to-take-over-uk-war-risk-associations-management/",
-   "source": "imn",
-   "published": "2026-12-02T07:34:16Z",
-   "seen": "2026-12-02T15:05:36Z",
-   "lang": "en",
-   "excerpt": "",
-   "segments": [
-    "insurance"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "war-risk"
-   ],
-   "paywall": true
-  },
-  {
-   "id": "fef56a11b31d",
-   "title": "Desperately Seeking Consensus: No IMO Net Zero Framework vote this year",
-   "link": "https://insurancemarinenews.com/insurance-marine-news/desperately-seeking-consensus-no-imo-net-zero-framework-vote-this-year/",
-   "source": "imn",
-   "published": "2026-12-02T07:33:32Z",
-   "seen": "2026-12-02T15:05:36Z",
-   "lang": "en",
-   "excerpt": "",
-   "segments": [
-    "insurance"
-   ],
-   "subs": [],
-   "policy": true,
-   "level": "international",
-   "terms": [
-    "imo-nzf"
-   ],
-   "paywall": true
   }
  ]
 }
