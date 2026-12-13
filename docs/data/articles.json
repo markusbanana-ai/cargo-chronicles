@@ -1,7 +1,193 @@
 {
- "updated": "2026-12-13T05:57:15Z",
+ "updated": "2026-12-13T21:29:02Z",
  "sample": false,
  "articles": [
+  {
+   "id": "aa0316c08e81",
+   "title": "SSA Marine Celebrates 3M TEU Milestone at Terminal in Panama",
+   "link": "https://maritime-executive.com/article/ssa-marine-celebrates-3m-teu-milestone-at-its-terminal-in-panama",
+   "source": "marex",
+   "published": "2026-12-13T21:14:00Z",
+   "seen": "2026-12-13T21:29:02Z",
+   "lang": "en",
+   "excerpt": "SSA Marine is demonstrating determination to cement its position as the largest container terminal operator in the Americas, despite increasing compet...",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "teu"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "9c2b4c6d2fb1",
+   "title": "SpaceX, Blue Origin Are Tapping Supercooled LNG For Rocket Fuel",
+   "link": "https://gcaptain.com/spacex-blue-origin-are-tapping-supercooled-lng-for-rocket-fuel/",
+   "source": "gcaptain",
+   "published": "2026-12-13T18:30:24Z",
+   "seen": "2026-12-13T21:29:02Z",
+   "lang": "en",
+   "excerpt": "By Ruth Liao Dec 13, 2026 (Bloomberg) –America’s fast-growing space industry has a new fuel — and will need an entirely new supply chain to make it work. Rockets from SpaceX and...",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "gas"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "lng"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "8f8771b2eb0b",
+   "title": "Russia Says It Struck Three Cargo Ships Near Ukraine’s Odesa",
+   "link": "https://gcaptain.com/russia-says-it-struck-three-cargo-ships-near-ukraines-odesa/",
+   "source": "gcaptain",
+   "published": "2026-12-13T16:28:15Z",
+   "seen": "2026-12-13T21:29:02Z",
+   "lang": "en",
+   "excerpt": "Dec 13 (Reuters) – Russia’s Defence Ministry said on Sunday that its forces had struck three cargo ships around the Black Sea port of Odesa, as well as Ukrainian energy and industrial facilities, in...",
+   "segments": [
+    "insurance"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "e060197957a2",
+   "title": "Iran Says Five Tankers Hit Naval Mines In Strait Of Hormuz",
+   "link": "https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/",
+   "source": "gcaptain",
+   "published": "2026-12-13T16:07:20Z",
+   "seen": "2026-12-13T21:29:02Z",
+   "lang": "en",
+   "excerpt": "DUBAI, Dec 13 (Reuters) – Five tankers have struck naval mines and caught fire in the Strait of Hormuz since the early hours of Sunday, Iran’s Revolutionary Guards navy said in two separate statements,...",
+   "segments": [
+    "freight",
+    "insurance"
+   ],
+   "subs": [
+    "tankers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "chokepoint"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "d39395127217",
+   "title": "EU Vote Vindicates Investment in Indian Ship Recycling, Says Wirana",
+   "link": "https://maritime-executive.com/article/eu-vote-vindicates-investment-in-indian-ship-recycling-says-wirana",
+   "source": "marex",
+   "published": "2026-12-13T15:59:00Z",
+   "seen": "2026-12-13T21:29:02Z",
+   "lang": "en",
+   "excerpt": "An overwhelming vote by EU member states to support the inclusion of two Indian ship recycling facilities on the European List has vindicated years of...",
+   "segments": [
+    "freight",
+    "finance"
+   ],
+   "subs": [],
+   "policy": true,
+   "level": "international",
+   "terms": [
+    "recycling"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "93edc05faaea",
+   "title": "Global Trade Chases AI Demand With Suez Transits Nearing Normal",
+   "link": "https://gcaptain.com/global-trade-chases-ai-demand-with-suez-transits-nearing-normal/",
+   "source": "gcaptain",
+   "published": "2026-12-13T15:51:25Z",
+   "seen": "2026-12-13T21:29:02Z",
+   "lang": "en",
+   "excerpt": "By Brendan Murray and Laura Curtis Dec 13, 2026 (Bloomberg) –Global merchandise trade, which started 2026 with a weak outlook, is ending the year smashing records and straining freight networks that...",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "a49aff3ea133",
+   "title": "Borderlands Mexico: Texas bridge pilot expansion hinges on cross-border freight growth",
+   "link": "https://www.freightwaves.com/news/borderlands-mexico-texas-bridge-pilot-expansion-hinges-on-cross-border-freight-growth",
+   "source": "freightwaves",
+   "published": "2026-12-13T12:00:00Z",
+   "seen": "2026-12-13T21:29:02Z",
+   "lang": "en",
+   "excerpt": "The World Trade Bridge in Laredo, Texas, has extended Saturday commercial operating hours for another 90 days.",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "c0b19918e947",
+   "title": "Romania’s Portort Buys Four US Drones To Guard Black Sea Port",
+   "link": "https://gcaptain.com/romanias-portort-buys-four-us-drones-to-guard-black-sea-port/",
+   "source": "gcaptain",
+   "published": "2026-12-13T01:58:03Z",
+   "seen": "2026-12-13T21:29:02Z",
+   "lang": "en",
+   "excerpt": "BUCHAREST, Dec 10 (Reuters) – Romania’s Black Sea port of Constanta has bought four US Triton surveillance drones, with eight more to follow, to protect one of the European Union’s largest grain-exporting facilities, its...",
+   "segments": [
+    "freight",
+    "finance",
+    "insurance"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "7649f24d5453",
+   "title": "US Wants More Oil Tankers Through Strait Of Hormuz",
+   "link": "https://gcaptain.com/us-wants-more-oil-tankers-through-strait-of-hormuz/",
+   "source": "gcaptain",
+   "published": "2026-12-13T01:32:28Z",
+   "seen": "2026-12-13T21:29:02Z",
+   "lang": "en",
+   "excerpt": "By Ari Natter and Kailey Leinz Dec 12, 2026, 2:06 PM (Bloomberg) –US officials asked shipowners and commodity traders to send more tankers through the Strait of Hormuz during a meeting...",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "tankers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "chokepoint"
+   ],
+   "paywall": false
+  },
   {
    "id": "0fb74f2e87a5",
    "title": "Warehousing prices hit COVID-era highs as capacity shrinks",
@@ -18168,206 +18354,6 @@
    ],
    "subs": [
     "containers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "2f0f809947ad",
-   "title": "Australian watchdog approves Saipem–Subsea 7 megamerger",
-   "link": "https://splash247.com/australian-watchdog-approves-saipem-subsea-7-megamerger/",
-   "source": "splash",
-   "published": "2026-12-02T10:00:00Z",
-   "seen": "2026-12-02T15:05:36Z",
-   "lang": "en",
-   "excerpt": "Australia’s competition regulator has approved the proposed merger between Italian offshore engineering giant Saipem and offshore engineering and construction contractor Subsea 7 following an in-depth investigation.",
-   "segments": [
-    "offshore"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "mna"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "47db7fad7500",
-   "title": "Sanctioned LNG Carrier Calls at Norway, Raising Questions Over Norwegian Support for Russian Gas Operations",
-   "link": "https://gcaptain.com/sanctioned-lng-carrier-calls-at-norway-raising-questions-over-norwegian-support-for-russian-gas-operations/",
-   "source": "gcaptain",
-   "published": "2026-12-02T09:43:09Z",
-   "seen": "2026-12-02T15:05:36Z",
-   "lang": "en",
-   "excerpt": "The sanctioned LNG carrier Melicertes, formerly known as North Moon, received assistance from Norwegian port authorities for a crew exchange off the Arctic port of Vardø on Tuesday, raising fresh questions about Norway's continued …",
-   "segments": [
-    "freight",
-    "insurance"
-   ],
-   "subs": [
-    "gas"
-   ],
-   "policy": true,
-   "level": "national",
-   "terms": [
-    "sanctions",
-    "lng-carrier",
-    "lng"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "bf68e350ae45",
-   "title": "Iran War to Create Lasting Risk Premium for LNG Flow, Vitol Says",
-   "link": "https://gcaptain.com/iran-war-to-create-lasting-risk-premium-for-lng-flow-vitol-says/",
-   "source": "gcaptain",
-   "published": "2026-12-02T09:31:00Z",
-   "seen": "2026-12-02T15:05:36Z",
-   "lang": "en",
-   "excerpt": "Liquefied natural gas buyers will likely face a lasting supply risk premium on prices, potentially reshaping future contracts as the war in the Middle East continues to disrupt global flows of the fuel, according to Vitol Group.",
-   "segments": [
-    "freight",
-    "insurance"
-   ],
-   "subs": [
-    "gas"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "lng"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "1c8fcfa882c7",
-   "title": "Iran Says Tanker Catches Fire After Hitting Sea Mine in Strait of Hormuz",
-   "link": "https://gcaptain.com/iran-says-tanker-catches-fire-after-hitting-sea-mine-in-strait-of-hormuz/",
-   "source": "gcaptain",
-   "published": "2026-12-02T09:30:00Z",
-   "seen": "2026-12-02T15:05:36Z",
-   "lang": "en",
-   "excerpt": "A tanker caught fire early on Wednesday after striking a sea mine in the eastern Strait of Hormuz, having entered a prohibited area with its identification and navigation systems switched off, Iran's navy said, according to state media.",
-   "segments": [
-    "freight",
-    "insurance"
-   ],
-   "subs": [
-    "tankers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "chokepoint"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "e856a886a94a",
-   "title": "Hapag-Lloyd expands West African presence with new office in Togo",
-   "link": "https://container-news.com/hapag-lloyd-expands-west-african-presence-with-new-office-in-togo/",
-   "source": "containernews",
-   "published": "2026-12-02T09:00:26Z",
-   "seen": "2026-12-02T15:05:36Z",
-   "lang": "en",
-   "excerpt": "Hapag-Lloyd has strengthened its presence in West Africa with the opening of a new office in Lomé, Togo, officially inaugurated on 1 December 2026.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "containers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "d2d0b8bcec10",
-   "title": "Europe opens new front in shadow fleet crackdown",
-   "link": "https://splash247.com/europe-opens-new-front-in-shadow-fleet-crackdown/",
-   "source": "splash",
-   "published": "2026-12-02T08:40:47Z",
-   "seen": "2026-12-02T15:05:36Z",
-   "lang": "en",
-   "excerpt": "The European Union has extended its maritime campaign against Russia’s shadow fleet into the Arabian Sea, while fresh figures show Ukrainian attacks have reduced Russian oil refining activity to levels last seen in the 1990s.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "tankers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "shadow-fleet"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "58e07d818726",
-   "title": "Panama’s calm before the drought",
-   "link": "https://splash247.com/panamas-calm-before-the-drought/",
-   "source": "splash",
-   "published": "2026-12-02T08:00:51Z",
-   "seen": "2026-12-02T15:05:36Z",
-   "lang": "en",
-   "excerpt": "The canal is easing transit restrictions just as El Niño gathers strength, offering shipowners a potentially short-lived window of relief. Gabriel Fuentes, Erik Kolstad and Lea Svendsen crunch the numbers.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "containers",
-    "drybulk",
-    "tankers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "chokepoint"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "d2262ba91122",
-   "title": "Wan Hai opens three Kaohsiung wharves after NT$15 billion investment",
-   "link": "https://container-news.com/wan-hai-opens-three-kaohsiung-wharves-after-nt15-billion-investment/",
-   "source": "containernews",
-   "published": "2026-12-02T08:00:50Z",
-   "seen": "2026-12-02T15:05:36Z",
-   "lang": "en",
-   "excerpt": "Wan Hai Lines inaugurated Wharves 79, 80 and 81 at the Port of Kaohsiung on 1 December, bringing its new facility at Container Terminal No. 5 into full operation.",
-   "segments": [
-    "freight",
-    "finance"
-   ],
-   "subs": [
-    "containers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "teu"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "21fdda2407de",
-   "title": "Vale forecasts 3% drop in seaborne iron ore demand by 2030",
-   "link": "https://splash247.com/vale-forecasts-3-drop-in-seaborne-iron-ore-demand-by-2030/",
-   "source": "splash",
-   "published": "2026-12-02T07:45:00Z",
-   "seen": "2026-12-02T15:05:36Z",
-   "lang": "en",
-   "excerpt": "Brazilian mining giant Vale expects global seaborne iron ore demand to shrink by nearly 3% by 2030, with weakening Chinese appetite for the steelmaking ingredient outweighing growth across emerging markets.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "drybulk"
    ],
    "policy": false,
    "level": "international",
