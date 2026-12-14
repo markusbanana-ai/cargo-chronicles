@@ -1,76 +1,76 @@
 {
- "updated": "2026-12-13T21:29:02Z",
+ "updated": "2026-12-14T13:58:31Z",
  "sources": {
   "lastebil": {
    "state": "ok",
    "items": 20,
    "kept": 20,
-   "checked": "2026-12-13T21:29:02Z"
+   "checked": "2026-12-14T13:58:31Z"
   },
   "mtlogistikk": {
    "state": "ok",
    "items": 40,
    "kept": 40,
-   "checked": "2026-12-13T21:29:02Z"
+   "checked": "2026-12-14T13:58:31Z"
   },
   "regjeringen": {
    "state": "ok",
    "items": 100,
-   "kept": 0,
-   "checked": "2026-12-13T21:29:02Z"
+   "kept": 3,
+   "checked": "2026-12-14T13:58:31Z"
   },
   "freightwaves": {
    "state": "ok",
    "items": 56,
    "kept": 56,
-   "checked": "2026-12-13T21:29:02Z"
+   "checked": "2026-12-14T13:58:31Z"
   },
   "splash": {
    "state": "ok",
    "items": 10,
    "kept": 10,
-   "checked": "2026-12-13T21:29:02Z"
+   "checked": "2026-12-14T13:58:31Z"
   },
   "hsn": {
    "state": "ok",
    "items": 20,
-   "kept": 17,
-   "checked": "2026-12-13T21:29:02Z"
+   "kept": 13,
+   "checked": "2026-12-14T13:58:31Z"
   },
   "gcaptain": {
    "state": "ok",
    "items": 12,
    "kept": 10,
-   "checked": "2026-12-13T21:29:02Z"
+   "checked": "2026-12-14T13:58:31Z"
   },
   "marex": {
    "state": "ok",
-   "items": 79,
-   "kept": 41,
-   "checked": "2026-12-13T21:29:02Z"
+   "items": 75,
+   "kept": 36,
+   "checked": "2026-12-14T13:58:31Z"
   },
   "containernews": {
    "state": "error",
    "error": "HTTP Error 307: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nTemporary Redirect",
-   "checked": "2026-12-13T21:29:02Z"
+   "checked": "2026-12-14T13:58:31Z"
   },
   "offshoreenergy": {
    "state": "error",
    "error": "HTTP Error 429: Too Many Requests",
-   "checked": "2026-12-13T21:29:02Z"
+   "checked": "2026-12-14T13:58:31Z"
   },
   "imn": {
    "state": "ok",
    "items": 10,
    "kept": 10,
-   "checked": "2026-12-13T21:29:02Z"
+   "checked": "2026-12-14T13:58:31Z"
   },
   "transinfo": {
    "state": "paused"
   },
   "_markets": {
-   "brent": "ok (296 points)",
-   "fx": "ok (297 points)"
+   "brent": "ok (295 points)",
+   "fx": "ok (296 points)"
   }
  }
 }
