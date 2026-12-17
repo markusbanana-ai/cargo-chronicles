@@ -1,7 +1,88 @@
 {
- "updated": "2026-12-17T00:01:37Z",
+ "updated": "2026-12-17T05:47:44Z",
  "sample": false,
  "articles": [
+  {
+   "id": "5c8cbb16b768",
+   "title": "DP World adds four methanol dual-fuel vessels",
+   "link": "https://container-news.com/dp-world-adds-four-methanol-dual-fuel-vessels/",
+   "source": "containernews",
+   "published": "2026-12-17T05:30:00Z",
+   "seen": "2026-12-17T05:47:44Z",
+   "lang": "en",
+   "excerpt": "DP World’s marine services business, Shipping Solutions EAM, has introduced four new methanol dual-fuel container vessels into its European network, adding 5,000 TEU of combined capacity across Northern Europe and the Mediterranean and …",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "dual-fuel",
+    "teu"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "7fd8339ee2c3",
+   "title": "Port of Leith moves closer to commercial-scale green hydrogen and e-methanol production",
+   "link": "https://container-news.com/port-of-leith-moves-closer-to-commercial-scale-green-hydrogen-and-e-methanol-production/",
+   "source": "containernews",
+   "published": "2026-12-17T02:00:57Z",
+   "seen": "2026-12-17T05:47:44Z",
+   "lang": "en",
+   "excerpt": "A consortium led by Scottish clean energy company PlusZero, together with Forth Ports Group and Waterwhelm, has been awarded UK Government grant funding through the seventh round of the Clean Maritime Demonstration Competition subject to …",
+   "segments": [
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "97940a4a5c17",
+   "title": "Treasury Sanctions Bahamas-Based Cocaine Smuggling Network",
+   "link": "https://maritime-executive.com/article/treasury-sanctions-bahamas-based-cocaine-smuggling-network",
+   "source": "marex",
+   "published": "2026-12-17T00:58:00Z",
+   "seen": "2026-12-17T05:47:44Z",
+   "lang": "en",
+   "excerpt": "The Trump administration has announced new sanctions on a drug-trafficking organization based in the Bahamas, which allegedly uses a network of mariti...",
+   "segments": [
+    "insurance"
+   ],
+   "subs": [],
+   "policy": true,
+   "level": "international",
+   "terms": [
+    "sanctions"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "c063db80de2b",
+   "title": "Hapag-Lloyd introduces container renomination charges in Saudi Arabia",
+   "link": "https://container-news.com/hapag-lloyd-introduces-container-renomination-charges-in-saudi-arabia/",
+   "source": "containernews",
+   "published": "2026-12-17T00:46:18Z",
+   "seen": "2026-12-17T05:47:44Z",
+   "lang": "en",
+   "excerpt": "Hapag-Lloyd has announced the implementation of Container Renomination Charges (ADO) in Saudi Arabia for customer-induced cargo rollovers, effective January 2027.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
   {
    "id": "cb1413152ef9",
    "title": "Engine Room Fire Forces NYK’s Japanese Cruise Ship to Cancel Cruises",
@@ -508,26 +589,6 @@
    "paywall": false
   },
   {
-   "id": "dfcb173e704e",
-   "title": "Amazon showdown in NYC: online retailer sticks to exit threat",
-   "link": "https://www.freightwaves.com/news/amazon-showdown-in-nyc-online-retailer-sticks-to-exit-threat",
-   "source": "freightwaves",
-   "published": "2026-12-16T21:32:18Z",
-   "seen": "2026-12-17T00:01:37Z",
-   "lang": "en",
-   "excerpt": "As the New York City Council heads toward a Thursday vote on the Delivery Protection Act (DPA), a government regulation of the parcel delivery sector more sweeping than anything that has come before it anywhere in the U.S., the primary …",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": true,
-   "level": "international",
-   "terms": [
-    "ism"
-   ],
-   "paywall": false
-  },
-  {
    "id": "560a2669d1c8",
    "title": "UniUni halts US parcel pickups as Christmas delivery deadline looms",
    "link": "https://www.freightwaves.com/news/uniuni-halts-us-parcel-pickups-as-christmas-delivery-deadline-looms",
@@ -565,6 +626,26 @@
    "terms": [
     "intermodal",
     "fuel-surcharge"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "dfcb173e704e",
+   "title": "Amazon showdown in NYC: online retailer sticks to exit threat",
+   "link": "https://www.freightwaves.com/news/amazon-showdown-in-nyc-online-retailer-sticks-to-exit-threat",
+   "source": "freightwaves",
+   "published": "2026-12-16T20:32:00Z",
+   "seen": "2026-12-17T00:01:37Z",
+   "lang": "en",
+   "excerpt": "As the New York City Council heads toward a Thursday vote on the Delivery Protection Act (DPA), a government regulation of the parcel delivery sector more sweeping than anything that has come before it anywhere in the U.S., the primary …",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": true,
+   "level": "international",
+   "terms": [
+    "ism"
    ],
    "paywall": false
   },
@@ -18219,89 +18300,6 @@
     "sale-purchase",
     "dwt"
    ],
-   "paywall": false
-  },
-  {
-   "id": "72f22a0a9255",
-   "title": "Helm Operations Launches Admiral, Bringing AI to Maritime Operations",
-   "link": "https://maritime-executive.com/article/helm-operations-launches-admiral-bringing-ai-to-maritime-operations",
-   "source": "marex",
-   "published": "2026-12-06T20:30:00Z",
-   "seen": "2026-12-07T02:31:36Z",
-   "lang": "en",
-   "excerpt": "Helm Operations, maker of the Helm CONNECT fleet management platform, today launched Admiral, its agentic AI platform for maritime operations, in beta...",
-   "segments": [
-    "freight"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "8091dd98b869",
-   "title": "Purus returns to Samsung for $248m LNG carrier",
-   "link": "https://splash247.com/purus-adds-to-samsung-lng-carrier-orderbook/",
-   "source": "splash",
-   "published": "2026-12-06T20:02:00Z",
-   "seen": "2026-12-07T02:31:36Z",
-   "lang": "en",
-   "excerpt": "Singapore-headquartered Purus has been linked to another LNG carrier newbuilding at Samsung Heavy Industries (SHI), extending its run of orders at the South Korean shipbuilder.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "gas"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "lng-carrier",
-    "newbuilding"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "2329e746d36c",
-   "title": "Diana locks in $53m Glencore charter",
-   "link": "https://splash247.com/diana-locks-in-53m-glencore-charter/",
-   "source": "splash",
-   "published": "2026-12-06T20:00:00Z",
-   "seen": "2026-12-07T02:31:36Z",
-   "lang": "en",
-   "excerpt": "Greek bulker owner Diana Shipping has secured nearly five years of employment for one of its largest vessels in a deal with commodities giant Glencore worth at least $53.28m in gross revenue.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "drybulk"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "dry-bulk",
-    "dwt",
-    "capesize"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "abee4ddd3ea1",
-   "title": "South Korea to Support Port Digitization in Indonesia",
-   "link": "https://maritime-executive.com/article/south-korea-to-support-port-digitization-in-indonesia",
-   "source": "marex",
-   "published": "2026-12-06T19:58:00Z",
-   "seen": "2026-12-06T20:27:49Z",
-   "lang": "en",
-   "excerpt": "South Korea’s Busan Port Authority (BPA) has partnered with the Asian Development Bank (ADB) to roll out its digital twin platform in the Indonesian p...",
-   "segments": [
-    "freight"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
    "paywall": false
   }
  ]
