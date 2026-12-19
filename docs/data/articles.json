@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-19T21:14:02Z",
+ "updated": "2026-12-19T23:52:19Z",
  "sample": false,
  "articles": [
+  {
+   "id": "8816099c93a0",
+   "title": "Port of Los Angeles sets record cargo handling in November",
+   "link": "https://container-news.com/port-of-los-angeles-sets-record-cargo-handling-in-november/",
+   "source": "containernews",
+   "published": "2026-12-19T23:45:08Z",
+   "seen": "2026-12-19T23:52:19Z",
+   "lang": "en",
+   "excerpt": "The Port of Los Angeles handled 974,089 TEUs in November, 25% more than a year earlier and the busiest November in its history. The result carries the nation’s busiest container port past 10 million TEUs in only 11 months for the first …",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "teu"
+   ],
+   "paywall": false
+  },
   {
    "id": "e8217f948d57",
    "title": "SITC opens China’s first fully automated off-dock container depot",
@@ -18215,29 +18237,6 @@
     "chokepoint",
     "shipper-consignee",
     "liner"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "d58c212197de",
-   "title": "What to expect: IMO Maritime Safety Committee (MSC 112), 14-18 December, 2026",
-   "link": "https://www.hellenicshippingnews.com/what-to-expect-imo-maritime-safety-committee-msc-112-14-18-december-2026/",
-   "source": "hsn",
-   "published": "2026-12-09T11:00:57Z",
-   "seen": "2026-12-09T20:51:58Z",
-   "lang": "en",
-   "excerpt": "The International Maritime Organization’s Maritime Safety Committee (MSC) will meet for its 112th session in person at IMO Headquarters in London from 14 to 18 December 2026. The meeting will be chaired by Capt.",
-   "segments": [
-    "freight",
-    "insurance"
-   ],
-   "subs": [
-    "containers"
-   ],
-   "policy": true,
-   "level": "international",
-   "terms": [
-    "imo"
    ],
    "paywall": false
   }
