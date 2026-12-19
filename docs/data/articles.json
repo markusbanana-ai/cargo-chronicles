@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-19T11:59:09Z",
+ "updated": "2026-12-19T17:00:03Z",
  "sample": false,
  "articles": [
+  {
+   "id": "2ba90053609f",
+   "title": "Port of Oakland recorded slight increase in November",
+   "link": "https://container-news.com/port-of-oakland-recorded-slight-increase-in-november/",
+   "source": "containernews",
+   "published": "2026-12-19T15:00:11Z",
+   "seen": "2026-12-19T17:00:03Z",
+   "lang": "en",
+   "excerpt": "The Port of Oakland handled 177,302 TEUs in November 2026, a 1.8% increase in total container volume on November 2025. Loaded imports totalled 78,796 TEUs, up 7.8 percent year on year and 8.3 percent from October.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "teu"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "3889e13ef79b",
+   "title": "Rotterdam, Antwerp and Chemelot clusters launch pilot circularity hub",
+   "link": "https://container-news.com/rotterdam-antwerp-and-chemelot-clusters-launch-pilot-circularity-hub/",
+   "source": "containernews",
+   "published": "2026-12-19T13:00:58Z",
+   "seen": "2026-12-19T17:00:03Z",
+   "lang": "en",
+   "excerpt": "Following the Draghi report on European competitiveness, the European Commission intends to establish Circularity Hubs across Europe. These are regions where cross-border cooperation ensures the high-value reuse of raw materials and other …",
+   "segments": [
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
   {
    "id": "bd07ac4f3a8d",
    "title": "JAXPORT welcomes first containership using increased 205-foot air draft clearance",
@@ -703,7 +743,7 @@
    "published": "2026-12-18T19:25:06Z",
    "seen": "2026-12-18T21:56:54Z",
    "lang": "en",
-   "excerpt": "Houthi forces remain on the offensive in Yemen, with their immediate capture of the besieged city of Taiz. The defenders of Taiz have beaten off numer...",
+   "excerpt": "Houthi forces remain on the offensive in Yemen, with their immediate objective the capture of the besieged city of Taiz. The defenders of Taiz have be...",
    "segments": [
     "freight"
    ],
@@ -18201,49 +18241,6 @@
    "policy": false,
    "level": "international",
    "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "22142098ce59",
-   "title": "Beyond Suez: How container carriers are reshaping the Red Sea market",
-   "link": "https://container-news.com/beyond-suez-how-container-carriers-are-reshaping-the-red-sea-market/",
-   "source": "containernews",
-   "published": "2026-12-09T11:00:31Z",
-   "seen": "2026-12-09T20:51:58Z",
-   "lang": "en",
-   "excerpt": "The debate over the return of container shipping to the Suez Canal often overlooks another important development. Carriers are actively reshaping the Red Sea’s regional shipping network through new services, vessel-sharing agreements and …",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "containers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "chokepoint"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "9e5e43315b6a",
-   "title": "Crown Estate hands financing boost to UK offshore wind supply chain",
-   "link": "https://splash247.com/crown-estate-hands-financing-boost-to-uk-offshore-wind-supply-chain/",
-   "source": "splash",
-   "published": "2026-12-09T11:00:00Z",
-   "seen": "2026-12-09T20:51:58Z",
-   "lang": "en",
-   "excerpt": "The Crown Estate has selected nine offshore wind supply chain projects across England and Wales for more than £9m ($11.7m) in development funding under the third round of its Supply Chain Accelerator programme.",
-   "segments": [
-    "finance",
-    "offshore"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "offshore-wind"
-   ],
    "paywall": false
   }
  ]
