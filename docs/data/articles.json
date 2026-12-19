@@ -1,7 +1,70 @@
 {
- "updated": "2026-12-19T05:06:11Z",
+ "updated": "2026-12-19T11:59:09Z",
  "sample": false,
  "articles": [
+  {
+   "id": "bd07ac4f3a8d",
+   "title": "JAXPORT welcomes first containership using increased 205-foot air draft clearance",
+   "link": "https://container-news.com/jaxport-welcomes-first-containership-using-increased-205-foot-air-draft-clearance/",
+   "source": "containernews",
+   "published": "2026-12-19T11:00:34Z",
+   "seen": "2026-12-19T11:59:09Z",
+   "lang": "en",
+   "excerpt": "Jacksonville Port Authority (JAXPORT) welcomed the 13,700-TEU HMM Garnet on 17 December 2026, marking the first vessel call using the increased overhead clearance on the St. Johns River near Blount Island.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "liner",
+    "teu"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "1d2cf7052965",
+   "title": "FS Group outlines €200 billion investment plan with focus on rail freight and intermodal connectivity",
+   "link": "https://container-news.com/fs-group-outlines-e200-billion-investment-plan-with-focus-on-rail-freight-and-intermodal-connectivity/",
+   "source": "containernews",
+   "published": "2026-12-19T09:00:48Z",
+   "seen": "2026-12-19T11:59:09Z",
+   "lang": "en",
+   "excerpt": "Italy’s state-owned railway group Ferrovie dello Stato Italiane (FS Group) has unveiled its 2027–2031 Business Plan, outlining a €200 billion investment programme through 2036, with rail infrastructure, logistics and intermodal freight …",
+   "segments": [
+    "finance"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "intermodal"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "a2f465b59454",
+   "title": "CLdN to launch direct Santander–Liverpool RoRo service",
+   "link": "https://container-news.com/cldn-to-launch-direct-santander-liverpool-roro-service/",
+   "source": "containernews",
+   "published": "2026-12-19T07:00:59Z",
+   "seen": "2026-12-19T11:59:09Z",
+   "lang": "en",
+   "excerpt": "CLdN is expanding its freight network between Spain and the United Kingdom with the introduction of a new direct roll-on/roll-off (RoRo) service connecting Santander and Liverpool, scheduled to launch on 1 February 2027.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "roro"
+   ],
+   "paywall": false
+  },
   {
    "id": "b840b35b432c",
    "title": "Gemini Cooperation: Buying time to sell certainty",
@@ -19,6 +82,24 @@
    ],
    "policy": false,
    "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "14269fbe6c74",
+   "title": "Mer penger til grønnere tungtransport",
+   "link": "https://www.mtlogistikk.no/elektrisk-drift-elektrisk-lastebil-statsbudsjettet/mer-penger-til-gronnere-tungtransport/1375246",
+   "source": "mtlogistikk",
+   "published": null,
+   "seen": "2026-12-19T04:44:09Z",
+   "lang": "no",
+   "excerpt": "",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "national",
    "terms": [],
    "paywall": false
   },
@@ -18164,94 +18245,6 @@
     "offshore-wind"
    ],
    "paywall": false
-  },
-  {
-   "id": "ddc4f3de83db",
-   "title": "Eastern Pacific moves for $156m LPG carrier double",
-   "link": "https://splash247.com/eastern-pacific-moves-for-156m-lpg-carrier-double/",
-   "source": "splash",
-   "published": "2026-12-09T10:30:00Z",
-   "seen": "2026-12-09T20:51:58Z",
-   "lang": "en",
-   "excerpt": "Idan Ofer’s Eastern Pacific Shipping (EPS) is moving to renew its midsize gas carrier fleet with a reported $156m newbuilding deal in South Korea.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "gas"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "lpg",
-    "newbuilding",
-    "shipbroker"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "4f167c907378",
-   "title": "DryDel breaks into boxships with Hengli newbuild deal",
-   "link": "https://splash247.com/drydel-breaks-into-boxships-with-hengli-newbuild-deal/",
-   "source": "splash",
-   "published": "2026-12-09T10:21:51Z",
-   "seen": "2026-12-09T20:51:58Z",
-   "lang": "en",
-   "excerpt": "Greek dry bulk owner DryDel Shipping is branching out into container shipping, turning to China’s Hengli Shipbuilding for its maiden boxship order.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "containers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "liner",
-    "newbuilding",
-    "dry-bulk",
-    "transshipment",
-    "scrubber"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "0ab3b7145f96",
-   "title": "South Korea sets Arctic shipping law in motion",
-   "link": "https://splash247.com/south-korea-sets-arctic-shipping-law-in-motion/",
-   "source": "splash",
-   "published": "2026-12-09T10:10:00Z",
-   "seen": "2026-12-09T20:51:58Z",
-   "lang": "en",
-   "excerpt": "South Korea is putting the regulatory machinery in place to accelerate the commercial use of Arctic shipping routes, with its cabinet approving an implementing decree for the country’s new Arctic shipping law this week.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [],
-   "policy": true,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "f4035e91ae70",
-   "title": "Registration for Cargo and Marine Insurance London 2027 is Open",
-   "link": "https://insurancemarinenews.com/insurance-marine-news/registration-for-cargo-and-marine-insurance-london-2027-is-open/",
-   "source": "imn",
-   "published": "2026-12-09T09:21:08Z",
-   "seen": "2026-12-09T20:51:58Z",
-   "lang": "en",
-   "excerpt": "The registration gates are now officially open for both Cargo Insurance London (23rd March 2027) and Marine Insurance London (24th March 2027).",
-   "segments": [
-    "insurance"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "cargo-insurance"
-   ],
-   "paywall": true
   }
  ]
 }
