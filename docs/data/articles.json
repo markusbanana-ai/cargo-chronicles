@@ -1,7 +1,90 @@
 {
- "updated": "2026-12-20T12:09:10Z",
+ "updated": "2026-12-20T17:18:10Z",
  "sample": false,
  "articles": [
+  {
+   "id": "1821dbb94c8f",
+   "title": "Northern Sea Route container traffic grows but Asia–Europe trade remains limited",
+   "link": "https://container-news.com/northern-sea-route-container-traffic-grows-but-asia-europe-trade-remains-limited/",
+   "source": "containernews",
+   "published": "2026-12-20T16:00:56Z",
+   "seen": "2026-12-20T17:18:10Z",
+   "lang": "en",
+   "excerpt": "Container shipping activity along the Northern Sea Route (NSR) expanded in 2026, although commercial operations between the Far East and Northern Europe remained limited in scale and faced significant operational challenges.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "97f48780ecd6",
+   "title": "Two Oil Tankers Struck By Drone At Iraq’s Basra Ports",
+   "link": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/",
+   "source": "gcaptain",
+   "published": "2026-12-20T15:13:55Z",
+   "seen": "2026-12-20T17:18:10Z",
+   "lang": "en",
+   "excerpt": "Dec 20 (Reuters) – Two oil tankers were struck by a drone in the ship-to-ship loading area at Iraq’s Basra ports, security and port sources said on Sunday. An unidentified drone hit the SHT2, a Marshall Islands-flagged...",
+   "segments": [
+    "freight",
+    "insurance"
+   ],
+   "subs": [
+    "tankers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "66ddae8c668b",
+   "title": "Maersk’s Aliança expands Brazilian cabotage network through Norcoast",
+   "link": "https://container-news.com/maersks-alianca-expands-brazilian-cabotage-network-through-norcoast/",
+   "source": "containernews",
+   "published": "2026-12-20T12:12:29Z",
+   "seen": "2026-12-20T17:18:10Z",
+   "lang": "en",
+   "excerpt": "Aliança Navegação e Logística, the Brazilian subsidiary of Maersk, is set to expand its domestic container shipping network with the addition of Paranaguá and Itajaí.",
+   "segments": [
+    "road",
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "cabotage"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "4aba398da9e4",
+   "title": "Borderlands Mexico: Cargo theft falls 27.6%, but violent attacks persist",
+   "link": "https://www.freightwaves.com/news/borderlands-mexico-cargo-theft-falls-27-6-but-violent-attacks-persist",
+   "source": "freightwaves",
+   "published": "2026-12-20T12:00:00Z",
+   "seen": "2026-12-20T17:18:10Z",
+   "lang": "en",
+   "excerpt": "Mexico is reporting significant declines in cargo truck theft, but trucking industry officials warn that increasingly violent attacks continue.",
+   "segments": [
+    "road",
+    "insurance"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
   {
    "id": "ef1c89324545",
    "title": "European Commission approves first Indian ship recycling facilities",
@@ -18156,88 +18239,6 @@
    "policy": false,
    "level": "international",
    "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "575e209a672a",
-   "title": "Port of Brisbane CEO says long-term infrastructure choices must keep pace",
-   "link": "https://container-news.com/port-of-brisbane-ceo-says-long-term-infrastructure-choices-must-keep-pace/",
-   "source": "containernews",
-   "published": "2026-12-09T14:00:55Z",
-   "seen": "2026-12-09T20:51:58Z",
-   "lang": "en",
-   "excerpt": "Neil Stephens, CEO of the Port of Brisbane, says he has gained a renewed appreciation of the foresight shown by those who laid the foundations of Queensland’s largest multi-cargo port.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "d117d37a7086",
-   "title": "THE CAPACITY PURGE",
-   "link": "https://www.freightwaves.com/news/the-capacity-purge",
-   "source": "freightwaves",
-   "published": "2026-12-09T14:00:00Z",
-   "seen": "2026-12-09T20:51:58Z",
-   "lang": "en",
-   "excerpt": "Which lanes lose trucks next? How federal enforcement is removing truckload capacity, how much has already left, and which regions face the tightest 2027 EXECUTIVE SUMMARYFederal enforcement is now the biggest force on truckload supply.",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "ftl"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "cb394cf13599",
-   "title": "EnQuest and Ithaca under fire over North Sea well decom failures",
-   "link": "https://splash247.com/enquest-and-ithaca-under-fire-over-north-sea-well-decom-failures/",
-   "source": "splash",
-   "published": "2026-12-09T13:00:00Z",
-   "seen": "2026-12-09T20:51:58Z",
-   "lang": "en",
-   "excerpt": "The UK’s North Sea Transition Authority (NSTA) has singled out EnQuest and Ithaca Energy for deteriorating compliance with offshore well decommissioning requirements, with more than 100 wells across the UK sector missing regulatory …",
-   "segments": [
-    "insurance",
-    "offshore"
-   ],
-   "subs": [],
-   "policy": true,
-   "level": "international",
-   "terms": [
-    "decommissioning"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "5fb103a010ba",
-   "title": "SAIC Anji picks China Merchants yard for supersized car carrier pair",
-   "link": "https://splash247.com/saic-anji-picks-china-merchants-yard-for-supersized-car-carrier-pair/",
-   "source": "splash",
-   "published": "2026-12-09T12:47:00Z",
-   "seen": "2026-12-09T20:51:58Z",
-   "lang": "en",
-   "excerpt": "China’s SAIC Anji Logistics has selected China Merchants Jinling Shipyard to build its largest-ever car carriers, moving ahead with a pair of 11,000 ceu LNG dual-fuel newbuilds.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "car-carrier",
-    "lng",
-    "dual-fuel",
-    "newbuilding"
-   ],
    "paywall": false
   }
  ]
