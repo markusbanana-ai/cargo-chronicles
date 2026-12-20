@@ -1,7 +1,93 @@
 {
- "updated": "2026-12-19T23:52:19Z",
+ "updated": "2026-12-20T04:55:23Z",
  "sample": false,
  "articles": [
+  {
+   "id": "bc29df6181c5",
+   "title": "CMA CGM adds Port Said and revises EPIC service rotation",
+   "link": "https://container-news.com/cma-cgm-adds-port-said-and-revises-epic-service-rotation/",
+   "source": "containernews",
+   "published": "2026-12-20T04:23:51Z",
+   "seen": "2026-12-20T04:55:23Z",
+   "lang": "en",
+   "excerpt": "CMA CGM has revised its Europe Pakistan India Consortium (EPIC) service, connecting North Europe with the Middle East and the Indian subcontinent.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "4c3442cd20ba",
+   "title": "Yemen’s Houthis Threaten Saudi Ports After Ras Isa Operation",
+   "link": "https://gcaptain.com/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation/",
+   "source": "gcaptain",
+   "published": "2026-12-20T02:39:09Z",
+   "seen": "2026-12-20T04:55:23Z",
+   "lang": "en",
+   "excerpt": "Dec 19 (Reuters) – Yemen’s Iran-aligned Houthis threatened to strike Saudi Arabia’s Red Sea ports on Saturday after Saudi-led forces targeted Yemen’s port of Ras Isa. The Saudi-led coalition said it took action against three...",
+   "segments": [
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "chokepoint"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "77f24b0c8f01",
+   "title": "Greek shipowner Alberta Shipmanagement expands containership orderbook",
+   "link": "https://container-news.com/greek-shipowner-alberta-shipmanagement-expands-containership-orderbook/",
+   "source": "containernews",
+   "published": "2026-12-20T02:00:48Z",
+   "seen": "2026-12-20T04:55:23Z",
+   "lang": "en",
+   "excerpt": "Greek shipowner Alberta Shipmanagement has ordered two additional 1,900 TEU feeder containerships from China’s Huangpu Wenchong Shipbuilding, further expanding its presence in the container shipping sector.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "liner",
+    "orderbook",
+    "teu",
+    "transshipment",
+    "newbuilding"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "eba81c3e24fa",
+   "title": "Why truckload capacity didn’t recover in 2026",
+   "link": "https://www.freightwaves.com/news/why-truckload-capacity-didnt-recover-in-2026",
+   "source": "freightwaves",
+   "published": "2026-12-20T01:30:00Z",
+   "seen": "2026-12-20T04:55:23Z",
+   "lang": "en",
+   "excerpt": "Carrier capacity does not appear to have recovered this past year despite increasing rates.",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "ftl"
+   ],
+   "paywall": false
+  },
   {
    "id": "8816099c93a0",
    "title": "Port of Los Angeles sets record cargo handling in November",
@@ -18158,85 +18244,6 @@
    "level": "international",
    "terms": [
     "mna"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "565f3c28fc54",
-   "title": "Saverys makes final move to take Exmar private",
-   "link": "https://splash247.com/saverys-makes-final-move-to-take-exmar-private/",
-   "source": "splash",
-   "published": "2026-12-09T11:23:00Z",
-   "seen": "2026-12-09T20:51:58Z",
-   "lang": "en",
-   "excerpt": "Belgian shipowner Nicolas Saverys is closing in on taking Exmar private after more than three years of efforts to gain full control of the Antwerp-based gas shipping and infrastructure group.",
-   "segments": [
-    "finance"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "6429344430b8",
-   "title": "LastMile digitaliserer logistikken for matkasseleverandør",
-   "link": "https://www.mtlogistikk.no/hjemlevering-kokkeloren-lastmile/lastmile-digitaliserer-logistikken-for-matkasseleverandor/1367821",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-12-09T11:21:58Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "404e0157a3a1",
-   "title": "COSCO clears out older tanker tonnage",
-   "link": "https://splash247.com/cosco-clears-out-older-tanker-tonnage/",
-   "source": "splash",
-   "published": "2026-12-09T11:12:00Z",
-   "seen": "2026-12-09T20:51:58Z",
-   "lang": "en",
-   "excerpt": "Chinese tanker heavyweight COSCO Shipping Energy Transportation (CSET) is moving to offload three smaller tankers as it pushes ahead with a wider overhaul of its fleet.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "containers",
-    "tankers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "7cb512729cca",
-   "title": "Drewry: Suez Canal Crossings on the Rise",
-   "link": "https://www.hellenicshippingnews.com/drewry-suez-canal-crossings-on-the-rise/",
-   "source": "hsn",
-   "published": "2026-12-09T11:00:59Z",
-   "seen": "2026-12-09T20:51:58Z",
-   "lang": "en",
-   "excerpt": "Drewry’s Red Sea Diversion Tracker delivers timely intelligence to shippers, carriers, ports and other stakeholders on the evolving structure of carrier networks. This tracker page is updated fortnightly (every other Tuesday).",
-   "segments": [
-    "freight"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "chokepoint",
-    "shipper-consignee",
-    "liner"
    ],
    "paywall": false
   }
