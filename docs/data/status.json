@@ -1,74 +1,77 @@
 {
- "updated": "2026-12-20T21:33:57Z",
+ "updated": "2026-12-21T05:34:08Z",
  "sources": {
   "lastebil": {
    "state": "ok",
    "items": 20,
    "kept": 20,
-   "checked": "2026-12-20T21:33:57Z"
+   "checked": "2026-12-21T05:34:08Z"
   },
   "mtlogistikk": {
-   "state": "error",
-   "error": "HTTP Error 403: Forbidden",
-   "checked": "2026-12-20T21:33:57Z"
+   "state": "ok",
+   "items": 40,
+   "kept": 40,
+   "checked": "2026-12-21T05:34:08Z"
   },
   "regjeringen": {
    "state": "ok",
    "items": 99,
    "kept": 2,
-   "checked": "2026-12-20T21:33:57Z"
+   "checked": "2026-12-21T05:34:08Z"
   },
   "freightwaves": {
    "state": "ok",
    "items": 56,
    "kept": 56,
-   "checked": "2026-12-20T21:33:57Z"
+   "checked": "2026-12-21T05:34:08Z"
   },
   "splash": {
-   "state": "error",
-   "error": "mismatched tag: line 93, column 2",
-   "checked": "2026-12-20T21:33:57Z"
+   "state": "ok",
+   "items": 10,
+   "kept": 9,
+   "checked": "2026-12-21T05:34:08Z"
   },
   "hsn": {
    "state": "ok",
    "items": 20,
    "kept": 16,
-   "checked": "2026-12-20T21:33:57Z"
+   "checked": "2026-12-21T05:34:08Z"
   },
   "gcaptain": {
    "state": "ok",
    "items": 12,
    "kept": 11,
-   "checked": "2026-12-20T21:33:57Z"
+   "checked": "2026-12-21T05:34:08Z"
   },
   "marex": {
    "state": "ok",
-   "items": 79,
-   "kept": 43,
-   "checked": "2026-12-20T21:33:57Z"
+   "items": 74,
+   "kept": 40,
+   "checked": "2026-12-21T05:34:08Z"
   },
   "containernews": {
    "state": "ok",
    "items": 10,
    "kept": 9,
-   "checked": "2026-12-20T21:33:57Z"
+   "checked": "2026-12-21T05:34:08Z"
   },
   "offshoreenergy": {
    "state": "error",
    "error": "HTTP Error 429: Too Many Requests",
-   "checked": "2026-12-20T21:33:57Z"
+   "checked": "2026-12-21T05:34:08Z"
   },
   "imn": {
-   "state": "error",
-   "error": "mismatched tag: line 93, column 2",
-   "checked": "2026-12-20T21:33:57Z"
+   "state": "ok",
+   "items": 10,
+   "kept": 10,
+   "checked": "2026-12-21T05:34:08Z"
   },
   "transinfo": {
    "state": "paused"
   },
   "_markets": {
-   "brent": "ok (296 points)",
-   "fx": "ok (297 points)"
+   "brent": "error: HTTP Error 403: Forbidden",
+   "fx": "ok (296 points)"
   }
  }
 }
