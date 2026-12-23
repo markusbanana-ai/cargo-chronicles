@@ -1,14 +1,145 @@
 {
- "updated": "2026-12-22T23:02:05Z",
+ "updated": "2026-12-23T05:57:13Z",
  "sample": false,
  "articles": [
   {
-   "id": "173e18ae85bc",
-   "title": "Setter inn fire nye el-Scaniaer for Asko",
-   "link": "https://www.mtlogistikk.no/distribusjon-elektrisk-lastebil-norsk-scania/setter-inn-fire-nye-el-scaniaer-for-asko/1384300",
+   "id": "1eac75f21af7",
+   "title": "Avdekker dekkfeil med kunstig intelligens for å unngå milliontap",
+   "link": "https://www.mtlogistikk.no/dekkskannere-kunstig-intelligens-statens-vegvesen/avdekker-dekkfeil-med-kunstig-intelligens-for-a-unnga-milliontap/1385161",
    "source": "mtlogistikk",
    "published": null,
-   "seen": "2026-12-22T22:47:05Z",
+   "seen": "2026-12-23T05:57:13Z",
+   "lang": "no",
+   "excerpt": "",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "c999b08071bf",
+   "title": "31 timer, 348 millioner stopp og svært liten tid til grøt",
+   "link": "https://www.mtlogistikk.no/distribusjon-julelevering-julenissen/31-timer-348-millioner-stopp-og-svaert-liten-tid-til-grot/1384102",
+   "source": "mtlogistikk",
+   "published": null,
+   "seen": "2026-12-23T04:27:13Z",
+   "lang": "no",
+   "excerpt": "",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "5bb7f4c31edf",
+   "title": "- Vi har glemt å planlegge og å prioritere",
+   "link": "https://www.mtlogistikk.no/beredskap-eirik-guldvog-per-martin-norheim-martinsen/vi-har-glemt-a-planlegge-og-a-prioritere/1380025",
+   "source": "mtlogistikk",
+   "published": null,
+   "seen": "2026-12-23T04:12:13Z",
+   "lang": "no",
+   "excerpt": "",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "f6a63291d50c",
+   "title": "Explainer: Saudi ports under new operational status",
+   "link": "https://container-news.com/explainer-saudi-ports-under-new-operational-status/",
+   "source": "containernews",
+   "published": "2026-12-23T04:00:03Z",
+   "seen": "2026-12-23T05:57:13Z",
+   "lang": "en",
+   "excerpt": "Saudi Arabia’s Red Sea gateways can survive the Houthi threat. Working normally under it is another matter. On 19 December, after Saudi-led forces struck the Houthi-held port of Ras Isa, the Houthis declared every Saudi port on the Red Sea …",
+   "segments": [
+    "freight",
+    "insurance"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "chokepoint"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "698146f5e6ae",
+   "title": "Borg Havn avlaster pressede bilhavner",
+   "link": "https://www.mtlogistikk.no/bilimport-borg-havn-harald-a-moller/borg-havn-avlaster-pressede-bilhavner/1384483",
+   "source": "mtlogistikk",
+   "published": null,
+   "seen": "2026-12-23T03:42:13Z",
+   "lang": "no",
+   "excerpt": "",
+   "segments": [
+    "road",
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "e588247525b1",
+   "title": "Turkish Shipyard Proposes Building Two U.S. Navy Frigates in Istanbul",
+   "link": "https://maritime-executive.com/article/turkish-shipyard-proposes-building-two-u-s-navy-frigates-in-istanbul",
+   "source": "marex",
+   "published": "2026-12-23T03:20:00Z",
+   "seen": "2026-12-23T05:57:13Z",
+   "lang": "en",
+   "excerpt": "Turkish shipbuilder DESAN Shipyard has reached an agreement with a Navy MRO contractor in Newport News, East Coast Repair, to compete in future solici...",
+   "segments": [
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "c04b8b4bd8e7",
+   "title": "Damen Delivers CF 3850 Hybrid to Rova Shipping",
+   "link": "https://maritime-executive.com/article/damen-delivers-cf-3850-hybrid-to-rova-shipping",
+   "source": "marex",
+   "published": "2026-12-23T03:16:45Z",
+   "seen": "2026-12-23T05:57:13Z",
+   "lang": "en",
+   "excerpt": "Damen Shipyards Group has delivered a Combi Freighter (CF) 3850 Hybrid to Rova Shipping. The vessel, named Rova, is a hybrid version of the CF 3850, f...",
+   "segments": [
+    "freight",
+    "offshore"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "0b4e8a51c1f3",
+   "title": "Setter inn fire nye el-Scaniaer for Asko",
+   "link": "https://www.mtlogistikk.no/distribusjon-elektrisk-lastebil-norsk-scania/setter-inn-fire-nye-el-scaniaer-for-asko/1384374",
+   "source": "mtlogistikk",
+   "published": null,
+   "seen": "2026-12-23T02:27:13Z",
    "lang": "no",
    "excerpt": "",
    "segments": [
@@ -22,22 +153,124 @@
    "paywall": false
   },
   {
-   "id": "9958a66654b7",
-   "title": "Borg Havn avlaster pressede bilhavner",
-   "link": "https://www.mtlogistikk.no/bilimport-borg-havn-harald-a-moller/borg-havn-avlaster-pressede-bilhavner/1383655",
+   "id": "2c3f643c6ad3",
+   "title": "Vareeierundersøkelsen 2026 er nå tilgjengelig - last ned rapporten her",
+   "link": "https://www.mtlogistikk.no/forsyningskjeder-logistikk-norske-vareeiere/vareeierundersokelsen-2026-er-na-tilgjengelig/1271402",
    "source": "mtlogistikk",
    "published": null,
-   "seen": "2026-12-22T22:32:05Z",
+   "seen": "2026-12-23T01:57:13Z",
    "lang": "no",
    "excerpt": "",
    "segments": [
-    "road",
-    "freight"
+    "road"
    ],
    "subs": [],
    "policy": false,
    "level": "national",
    "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "fd1d16069938",
+   "title": "Ernst Russ sells feeder containership and expands bulker fleet",
+   "link": "https://container-news.com/ernst-russ-sells-feeder-containership-and-expands-bulker-fleet/",
+   "source": "containernews",
+   "published": "2026-12-23T01:10:11Z",
+   "seen": "2026-12-23T05:57:13Z",
+   "lang": "en",
+   "excerpt": "Ernst Russ AG continues to diversify and rejuvenate its fleet through the acquisition of two modern handymax bulkers and the sale of an older feeder containership.",
+   "segments": [
+    "freight",
+    "finance"
+   ],
+   "subs": [
+    "containers",
+    "drybulk"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "transshipment",
+    "liner",
+    "dry-bulk",
+    "supramax",
+    "teu"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "96d421f9aac0",
+   "title": "Port of NY/NJ Replaces Deteriorated Berth in Newark to Expand Capacity",
+   "link": "https://maritime-executive.com/article/port-of-ny-nj-replaces-deteriorated-berth-in-newark-to-expand-capacity",
+   "source": "marex",
+   "published": "2026-12-23T00:01:24Z",
+   "seen": "2026-12-23T05:57:13Z",
+   "lang": "en",
+   "excerpt": "The Port Authority for New York and New Jersey highlights that it is moving forward with the replacement of a deteriorated berth that was not in use a...",
+   "segments": [
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "f785799d8618",
+   "title": "Port Everglades and Royal Caribbean Group Extend Partnership Through 2030",
+   "link": "https://maritime-executive.com/article/port-everglades-and-royal-caribbean-group-extend-partnership-through-2030",
+   "source": "marex",
+   "published": "2026-12-22T23:17:25Z",
+   "seen": "2026-12-23T05:57:13Z",
+   "lang": "en",
+   "excerpt": "Broward County’s Port Everglades and Royal Caribbean Group are building on their longstanding partnership with a four-year extension of the vacation c...",
+   "segments": [
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "eef55bc96fbb",
+   "title": "IRGC Strikes Basra Shipping in Bid to Protect its Position in Iraq",
+   "link": "https://maritime-executive.com/article/irgc-strikes-basra-shipping-in-bid-to-protect-its-position-in-iraq",
+   "source": "marex",
+   "published": "2026-12-22T23:07:58Z",
+   "seen": "2026-12-23T05:57:13Z",
+   "lang": "en",
+   "excerpt": "Iraq often enjoys friendly relations with the Islamic Republic of Iran, but attacks on Iraqi shipping in recent days have revealed deeper tensions. Wh...",
+   "segments": [
+    "freight",
+    "insurance"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "718f8ae75546",
+   "title": "Revised Bid for Zim is Not Getting Support from Shipping Administration",
+   "link": "https://maritime-executive.com/article/revised-bid-for-zim-is-not-getting-support-from-shipping-administration",
+   "source": "marex",
+   "published": "2026-12-22T23:02:30Z",
+   "seen": "2026-12-23T05:57:13Z",
+   "lang": "en",
+   "excerpt": "Just a week after Hapag-Lloyd and the Israeli investment fund FIMI submitted revised terms for the proposed takeover of Zim, it is still reportedly fa...",
+   "segments": [
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "mna"
+   ],
    "paywall": false
   },
   {
@@ -517,24 +750,6 @@
    "terms": [
     "teu"
    ],
-   "paywall": false
-  },
-  {
-   "id": "1609f1f49711",
-   "title": "Avdekker dekkfeil med kunstig intelligens for å unngå milliontap",
-   "link": "https://www.mtlogistikk.no/dekkskannere-kunstig-intelligens-statens-vegvesen/avdekker-dekkfeil-med-kunstig-intelligens-for-a-unnga-milliontap/1385209",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-12-22T21:32:05Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [],
    "paywall": false
   },
   {
@@ -18126,225 +18341,6 @@
     "salvage"
    ],
    "paywall": true
-  },
-  {
-   "id": "30b0132a4b04",
-   "title": "MAIB calls for workboat alarm rule grounding while watchkeeper slept",
-   "link": "https://insurancemarinenews.com/insurance-marine-news/maib-calls-for-workboat-alarm-rule-grounding-while-watchkeeper-slept/",
-   "source": "imn",
-   "published": "2026-12-14T06:05:34Z",
-   "seen": "2026-12-14T13:58:31Z",
-   "lang": "en",
-   "excerpt": "",
-   "segments": [
-    "insurance"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": true
-  },
-  {
-   "id": "980571e477aa",
-   "title": "Marine round-up : 14th December 2026",
-   "link": "https://insurancemarinenews.com/insurance-marine-news/marine-round-up-14th-december-2026/",
-   "source": "imn",
-   "published": "2026-12-14T06:01:45Z",
-   "seen": "2026-12-14T13:58:31Z",
-   "lang": "en",
-   "excerpt": "",
-   "segments": [
-    "insurance"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": true
-  },
-  {
-   "id": "063ad1e965b3",
-   "title": "Three Turkish Freighters Hit by Drone Attacks in Black Sea",
-   "link": "https://maritime-executive.com/article/three-turkish-freighters-hit-by-drone-attacks-in-black-sea",
-   "source": "marex",
-   "published": "2026-12-14T03:44:00Z",
-   "seen": "2026-12-14T13:58:31Z",
-   "lang": "en",
-   "excerpt": "Two more Turkish freighters have been attacked in the Black Sea, causing damage and injuring three crewmembers, according to accounts from around the...",
-   "segments": [
-    "insurance"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "dc266cfe11d2",
-   "title": "Video: 16 Tugs Refloat Grounded Container Ship Near Antwerp",
-   "link": "https://maritime-executive.com/article/video-16-tugs-refloat-grounded-container-ship-near-antwerp",
-   "source": "marex",
-   "published": "2026-12-14T02:48:00Z",
-   "seen": "2026-12-14T13:58:31Z",
-   "lang": "en",
-   "excerpt": "A 13,000 TEU container ship that ran aground in The Netherlands' Western Scheldt has been successfully refloated, thanks to the efforts of 16 tugs and...",
-   "segments": [
-    "freight",
-    "insurance"
-   ],
-   "subs": [
-    "containers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "liner",
-    "teu"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "2f39fa0bd83a",
-   "title": "Samferdselsministeren besøker Oslo Taxi",
-   "link": "https://www.regjeringen.no/no/aktuelt/samferdselsministeren-besoker-oslo-taxi/id3197042/",
-   "source": "regjeringen",
-   "published": "2026-12-14T02:00:00Z",
-   "seen": "2026-12-14T13:58:31Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "ef0cf3797e82",
-   "title": "Samferdselsministeren har digitalt møte med Alpin-VM 2029",
-   "link": "https://www.regjeringen.no/no/aktuelt/samferdselsministeren-har-digitalt-mote-med-alpin-vm-2029/id3197043/",
-   "source": "regjeringen",
-   "published": "2026-12-14T02:00:00Z",
-   "seen": "2026-12-14T13:58:31Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "aa0316c08e81",
-   "title": "SSA Marine Celebrates 3M TEU Milestone at Terminal in Panama",
-   "link": "https://maritime-executive.com/article/ssa-marine-celebrates-3m-teu-milestone-at-its-terminal-in-panama",
-   "source": "marex",
-   "published": "2026-12-13T21:14:00Z",
-   "seen": "2026-12-13T21:29:02Z",
-   "lang": "en",
-   "excerpt": "SSA Marine is demonstrating determination to cement its position as the largest container terminal operator in the Americas, despite increasing compet...",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "containers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "teu"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "9c2b4c6d2fb1",
-   "title": "SpaceX, Blue Origin Are Tapping Supercooled LNG For Rocket Fuel",
-   "link": "https://gcaptain.com/spacex-blue-origin-are-tapping-supercooled-lng-for-rocket-fuel/",
-   "source": "gcaptain",
-   "published": "2026-12-13T18:30:24Z",
-   "seen": "2026-12-13T21:29:02Z",
-   "lang": "en",
-   "excerpt": "By Ruth Liao Dec 13, 2026 (Bloomberg) –America’s fast-growing space industry has a new fuel — and will need an entirely new supply chain to make it work. Rockets from SpaceX and...",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "gas"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "lng"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "8f8771b2eb0b",
-   "title": "Russia Says It Struck Three Cargo Ships Near Ukraine’s Odesa",
-   "link": "https://gcaptain.com/russia-says-it-struck-three-cargo-ships-near-ukraines-odesa/",
-   "source": "gcaptain",
-   "published": "2026-12-13T16:28:15Z",
-   "seen": "2026-12-13T21:29:02Z",
-   "lang": "en",
-   "excerpt": "Dec 13 (Reuters) – Russia’s Defence Ministry said on Sunday that its forces had struck three cargo ships around the Black Sea port of Odesa, as well as Ukrainian energy and industrial facilities, in...",
-   "segments": [
-    "insurance"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "e060197957a2",
-   "title": "Update: Iran Says Five Tankers Hit Naval Mines In Strait Of Hormuz, US Denies Any Ships Hit",
-   "link": "https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/",
-   "source": "gcaptain",
-   "published": "2026-12-13T16:07:20Z",
-   "seen": "2026-12-13T21:29:02Z",
-   "lang": "en",
-   "excerpt": "DUBAI, Dec 13 (Reuters) – Five tankers have struck naval mines and caught fire in the Strait of Hormuz since the early hours of Sunday, Iran’s Revolutionary Guards navy said in two separate statements,...",
-   "segments": [
-    "freight",
-    "insurance"
-   ],
-   "subs": [
-    "tankers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "chokepoint"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "93edc05faaea",
-   "title": "Global Trade Chases AI Demand With Suez Transits Nearing Normal",
-   "link": "https://gcaptain.com/global-trade-chases-ai-demand-with-suez-transits-nearing-normal/",
-   "source": "gcaptain",
-   "published": "2026-12-13T15:51:25Z",
-   "seen": "2026-12-13T21:29:02Z",
-   "lang": "en",
-   "excerpt": "By Brendan Murray and Laura Curtis Dec 13, 2026 (Bloomberg) –Global merchandise trade, which started 2026 with a weak outlook, is ending the year smashing records and straining freight networks that...",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "containers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
   }
  ]
 }
