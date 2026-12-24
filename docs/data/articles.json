@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-24T01:26:17Z",
+ "updated": "2026-12-24T10:16:27Z",
  "sample": false,
  "articles": [
   {
-   "id": "38305c3e4cee",
-   "title": "Samskips første hydrogenskip er på vannet",
-   "link": "https://www.mtlogistikk.no/hydrogendrevne-containerskip-norwegian-hydrogen-samskip/samskips-forste-hydrogenskip-er-pa-vannet/1385848",
+   "id": "1eac75f21af7",
+   "title": "Avdekker dekkfeil med kunstig intelligens for å unngå milliontap",
+   "link": "https://www.mtlogistikk.no/dekkskannere-kunstig-intelligens-statens-vegvesen/avdekker-dekkfeil-med-kunstig-intelligens-for-a-unnga-milliontap/1385161",
    "source": "mtlogistikk",
    "published": null,
-   "seen": "2026-12-24T01:11:17Z",
+   "seen": "2026-12-24T09:31:27Z",
    "lang": "no",
    "excerpt": "",
    "segments": [
@@ -18,6 +18,144 @@
    "policy": false,
    "level": "national",
    "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "97caba518510",
+   "title": "Samskips første hydrogenskip er på vannet",
+   "link": "https://www.mtlogistikk.no/hydrogendrevne-containerskip-norwegian-hydrogen-samskip/samskips-forste-hydrogenskip-er-pa-vannet/1385945",
+   "source": "mtlogistikk",
+   "published": null,
+   "seen": "2026-12-24T08:46:27Z",
+   "lang": "no",
+   "excerpt": "",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "698146f5e6ae",
+   "title": "Borg Havn avlaster pressede bilhavner",
+   "link": "https://www.mtlogistikk.no/bilimport-borg-havn-harald-a-moller/borg-havn-avlaster-pressede-bilhavner/1384483",
+   "source": "mtlogistikk",
+   "published": null,
+   "seen": "2026-12-24T08:01:27Z",
+   "lang": "no",
+   "excerpt": "",
+   "segments": [
+    "road",
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "b6017ec5c3ff",
+   "title": "Geopolitical uncertainty and the resilience of container shipping stocks",
+   "link": "https://container-news.com/geopolitical-uncertainty-and-the-resilience-of-container-shipping-stocks/",
+   "source": "containernews",
+   "published": "2026-12-24T07:00:19Z",
+   "seen": "2026-12-24T10:16:27Z",
+   "lang": "en",
+   "excerpt": "Geopolitical uncertainty dominated the container shipping industry in 2026. Military conflicts, maritime security threats, trade restrictions and disruptions across strategic waterways reshaped global supply chains.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "39a3ecf28ba6",
+   "title": "Dansk utfordrer innen robotplukk fra AutoStore",
+   "link": "https://www.mtlogistikk.no/arlog-autostore-kunstig-intelligens/dansk-utfordrer-innen-robotplukk-fra-autostore/1380526",
+   "source": "mtlogistikk",
+   "published": null,
+   "seen": "2026-12-24T05:46:27Z",
+   "lang": "no",
+   "excerpt": "",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "8ce00794abee",
+   "title": "Maersk revises peak season surcharges from Indian Subcontinent and Middle East to North America",
+   "link": "https://container-news.com/maersk-revises-peak-season-surcharges-from-indian-subcontinent-and-middle-east-to-north-america/",
+   "source": "containernews",
+   "published": "2026-12-24T05:00:29Z",
+   "seen": "2026-12-24T10:16:27Z",
+   "lang": "en",
+   "excerpt": "Maersk has announced revisions to its Peak Season Surcharges (PSS) for dry container shipments from the Indian Subcontinent and Middle East to the United States and Canada.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "36aa14fb682f",
+   "title": "Two Seafarers Injured in Houthi Strike on Jizan",
+   "link": "https://maritime-executive.com/article/two-seafarers-injured-in-houthi-strike-on-jizan",
+   "source": "marex",
+   "published": "2026-12-24T04:09:12Z",
+   "seen": "2026-12-24T10:16:27Z",
+   "lang": "en",
+   "excerpt": "Two Filipino seafarers were injured in the Houthi attack on the port of Jizan, Saudi Arabia, according to the Philippines' Department of Migrant Worke...",
+   "segments": [
+    "insurance"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "c8f29dbe65ae",
+   "title": "ONE names its first methanol dual-fuel containership",
+   "link": "https://container-news.com/one-names-its-first-methanol-dual-fuel-containership/",
+   "source": "containernews",
+   "published": "2026-12-24T03:00:37Z",
+   "seen": "2026-12-24T10:16:27Z",
+   "lang": "en",
+   "excerpt": "Ocean Network Express (ONE) has held the naming ceremony for ONE GREEN, the first methanol dual-fuel newbuilding in its owned fleet, at Jiangnan Shipyard in Shanghai, China.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "dual-fuel",
+    "liner",
+    "newbuilding",
+    "teu"
+   ],
    "paywall": false
   },
   {
@@ -35,25 +173,6 @@
    "subs": [],
    "policy": false,
    "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "9958a66654b7",
-   "title": "Borg Havn avlaster pressede bilhavner",
-   "link": "https://www.mtlogistikk.no/bilimport-borg-havn-harald-a-moller/borg-havn-avlaster-pressede-bilhavner/1383655",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-12-24T00:11:17Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road",
-    "freight"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
    "terms": [],
    "paywall": false
   },
@@ -97,24 +216,6 @@
    "terms": [
     "cabotage"
    ],
-   "paywall": false
-  },
-  {
-   "id": "1609f1f49711",
-   "title": "Avdekker dekkfeil med kunstig intelligens for å unngå milliontap",
-   "link": "https://www.mtlogistikk.no/dekkskannere-kunstig-intelligens-statens-vegvesen/avdekker-dekkfeil-med-kunstig-intelligens-for-a-unnga-milliontap/1385209",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-12-23T23:26:17Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [],
    "paywall": false
   },
   {
@@ -18284,106 +18385,6 @@
    "terms": [
     "seismic"
    ],
-   "paywall": false
-  },
-  {
-   "id": "91e5ab5eb2cc",
-   "title": "To GPS-signaler i døgnet gjør susen",
-   "link": "https://www.mtlogistikk.no/apx-systems-sporing/to-gps-signaler-i-dognet-gjor-susen/1380262",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-12-15T09:59:32Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road",
-    "insurance"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "fd8062dfd125",
-   "title": "Qatar Appears to Resume Nearly All Operable LNG Production Units",
-   "link": "https://gcaptain.com/qatar-appears-to-resume-nearly-all-operable-lng-production-units/",
-   "source": "gcaptain",
-   "published": "2026-12-15T09:45:43Z",
-   "seen": "2026-12-15T11:59:32Z",
-   "lang": "en",
-   "excerpt": "Qatar appears to have now restarted operations at nearly all of the undamaged production units at its liquefied natural gas export facility, according to a Bloomberg analysis of satellite data, at a time when shipments have also increased.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "gas"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "lng"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "6cdf8f397b36",
-   "title": "Gjør norske huder til global eksportvare",
-   "link": "https://www.mtlogistikk.no/eksportlogistikk-huder-og-skinn-kjolekjede/gjor-norske-huder-til-global-eksportvare/1379397",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-12-15T09:44:32Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "8c63b802c35d",
-   "title": "Fifty shades of ammonia",
-   "link": "https://splash247.com/fifty-shades-of-ammonia/",
-   "source": "splash",
-   "published": "2026-12-15T09:27:45Z",
-   "seen": "2026-12-15T11:59:32Z",
-   "lang": "en",
-   "excerpt": "As ammonia-powered ships enter service, competing emissions regulations and industrial demand for renewable ammonia complicate shipping’s decarbonisation ambitions. Alex Byelyavtsev reports.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "gas"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "bunkers",
-    "dual-fuel"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "090eb86be55b",
-   "title": "Who pays when a ship refuses to enter a war zone?",
-   "link": "https://splash247.com/who-pays-when-a-ship-refuses-to-enter-a-war-zone/",
-   "source": "splash",
-   "published": "2026-12-15T09:18:00Z",
-   "seen": "2026-12-15T11:59:32Z",
-   "lang": "en",
-   "excerpt": "A recent Black Sea arbitration award provides timely guidance for owners and charterers navigating the contractual complexities of the Gulf conflict. Captain A K Srivastava, a maritime arbitrator, explains.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
    "paywall": false
   }
  ]
