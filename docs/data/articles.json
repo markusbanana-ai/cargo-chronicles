@@ -1,32 +1,14 @@
 {
- "updated": "2026-12-24T10:16:27Z",
+ "updated": "2026-12-24T18:42:44Z",
  "sample": false,
  "articles": [
   {
-   "id": "1eac75f21af7",
-   "title": "Avdekker dekkfeil med kunstig intelligens for å unngå milliontap",
-   "link": "https://www.mtlogistikk.no/dekkskannere-kunstig-intelligens-statens-vegvesen/avdekker-dekkfeil-med-kunstig-intelligens-for-a-unnga-milliontap/1385161",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-12-24T09:31:27Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "97caba518510",
+   "id": "38305c3e4cee",
    "title": "Samskips første hydrogenskip er på vannet",
-   "link": "https://www.mtlogistikk.no/hydrogendrevne-containerskip-norwegian-hydrogen-samskip/samskips-forste-hydrogenskip-er-pa-vannet/1385945",
+   "link": "https://www.mtlogistikk.no/hydrogendrevne-containerskip-norwegian-hydrogen-samskip/samskips-forste-hydrogenskip-er-pa-vannet/1385848",
    "source": "mtlogistikk",
    "published": null,
-   "seen": "2026-12-24T08:46:27Z",
+   "seen": "2026-12-24T18:27:44Z",
    "lang": "no",
    "excerpt": "",
    "segments": [
@@ -39,12 +21,51 @@
    "paywall": false
   },
   {
-   "id": "698146f5e6ae",
+   "id": "2a80ff891c6c",
+   "title": "Removal of Diesel Cargo From Capsized Tanker Med Emre Completed",
+   "link": "https://maritime-executive.com/article/removal-of-diesel-cargo-from-capsized-tanker-med-emre-completed",
+   "source": "marex",
+   "published": "2026-12-24T18:25:44Z",
+   "seen": "2026-12-24T18:42:44Z",
+   "lang": "en",
+   "excerpt": "Spanish authorities confirmed on December 24 that the effort to stabilize the overturned tanker Med Emre and remove the cargo of diesel fuel has been...",
+   "segments": [
+    "road",
+    "freight"
+   ],
+   "subs": [
+    "tankers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "390f20bdb77f",
+   "title": "Seafarers Missing and Injured as Iranian Attacks Continue Unabated",
+   "link": "https://maritime-executive.com/article/seafarers-missing-and-injured-as-iranian-attacks-continue-unabated",
+   "source": "marex",
+   "published": "2026-12-24T17:31:49Z",
+   "seen": "2026-12-24T18:42:44Z",
+   "lang": "en",
+   "excerpt": "The latest confirmed reports coming from the Middle East indicate that several seafarers were injured or missing as the attacks continue broadly acros...",
+   "segments": [
+    "insurance"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "9958a66654b7",
    "title": "Borg Havn avlaster pressede bilhavner",
-   "link": "https://www.mtlogistikk.no/bilimport-borg-havn-harald-a-moller/borg-havn-avlaster-pressede-bilhavner/1384483",
+   "link": "https://www.mtlogistikk.no/bilimport-borg-havn-harald-a-moller/borg-havn-avlaster-pressede-bilhavner/1383655",
    "source": "mtlogistikk",
    "published": null,
-   "seen": "2026-12-24T08:01:27Z",
+   "seen": "2026-12-24T17:27:44Z",
    "lang": "no",
    "excerpt": "",
    "segments": [
@@ -54,6 +75,169 @@
    "subs": [],
    "policy": false,
    "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "a439356ab97f",
+   "title": "Port Houston posts record November container volumes",
+   "link": "https://container-news.com/port-houston-posts-record-november-container-volumes/",
+   "source": "containernews",
+   "published": "2026-12-24T17:00:56Z",
+   "seen": "2026-12-24T18:42:44Z",
+   "lang": "en",
+   "excerpt": "Strong energy exports and record November container volumes at Port Houston’s public terminals continue to show the Houston Ship Channel’s critical role in supporting American industry, jobs and economic growth.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "1609f1f49711",
+   "title": "Avdekker dekkfeil med kunstig intelligens for å unngå milliontap",
+   "link": "https://www.mtlogistikk.no/dekkskannere-kunstig-intelligens-statens-vegvesen/avdekker-dekkfeil-med-kunstig-intelligens-for-a-unnga-milliontap/1385209",
+   "source": "mtlogistikk",
+   "published": null,
+   "seen": "2026-12-24T16:42:44Z",
+   "lang": "no",
+   "excerpt": "",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "08cfdff9dc2d",
+   "title": "IMO clarifies life-saving appliance requirements for existing ships",
+   "link": "https://container-news.com/imo-clarifies-life-saving-appliance-requirements-for-existing-ships/",
+   "source": "containernews",
+   "published": "2026-12-24T15:00:54Z",
+   "seen": "2026-12-24T18:42:44Z",
+   "lang": "en",
+   "excerpt": "The International Maritime Organization (IMO) has approved new guidance clarifying the application of amendments to the International Life-Saving Appliance (LSA) Code for existing ships.",
+   "segments": [
+    "freight",
+    "insurance"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": true,
+   "level": "international",
+   "terms": [
+    "imo",
+    "bimco"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "be761b05e6fd",
+   "title": "Two Tankers Attacked Off Oman, UKMTO Says",
+   "link": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/",
+   "source": "gcaptain",
+   "published": "2026-12-24T13:14:33Z",
+   "seen": "2026-12-24T18:42:44Z",
+   "lang": "en",
+   "excerpt": "Two tankers were attacked off Oman, with one strike resulting in multiple casualties, the United Kingdom Maritime Trade Operations (UKMTO) agency said on Thursday, as shipping attacks intensify in the Gulf during a stalemate in the Iran …",
+   "segments": [
+    "freight",
+    "insurance"
+   ],
+   "subs": [
+    "tankers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "a44beafee120",
+   "title": "US Plans $45 Billion LNG Sales to Europe Over 13 Years, Report Says",
+   "link": "https://gcaptain.com/us-plans-45-billion-lng-sales-to-europe-over-13-years-report-says/",
+   "source": "gcaptain",
+   "published": "2026-12-24T13:12:07Z",
+   "seen": "2026-12-24T18:42:44Z",
+   "lang": "en",
+   "excerpt": "The US expects to sell $45 billion worth of liquefied natural gas to Europe over the next 13 years as an upcoming ban on Russian supplies creates opportunities for American exporters, the Financial Times reported.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "gas"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "lng"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "5642573c82b7",
+   "title": "Maersk’s Qilin service: The challenge of maintaining premium connectivity",
+   "link": "https://container-news.com/maersks-qilin-service-the-challenge-of-maintaining-premium-connectivity/",
+   "source": "containernews",
+   "published": "2026-12-24T13:00:23Z",
+   "seen": "2026-12-24T18:42:44Z",
+   "lang": "en",
+   "excerpt": "Less than five months after its scheduled launch, Maersk’s Qilin service between China and Australia is facing another temporary network adjustment.",
+   "segments": [
+    "freight",
+    "insurance"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "bad26f992bdb",
+   "title": "Anti-trafficking push by CVSA on passengers open for FMCSA comments",
+   "link": "https://www.freightwaves.com/news/anti-trafficking-push-by-cvsa-on-passengers-open-for-fmcsa-comments",
+   "source": "freightwaves",
+   "published": "2026-12-24T12:00:00Z",
+   "seen": "2026-12-24T18:42:44Z",
+   "lang": "en",
+   "excerpt": "An initiative by the Commercial Vehicle Safety Alliance to require proof of authorization to ride as a passenger in a commercial motor vehicle has led the Federal Motor Carrier Safety Administration to open the issue for comments.",
+   "segments": [
+    "road",
+    "insurance"
+   ],
+   "subs": [],
+   "policy": true,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "f3a0f41a4ef4",
+   "title": "Port Everglades and Royal Caribbean Group extend their partnership through 2030",
+   "link": "https://container-news.com/port-everglades-and-royal-caribbean-group-extend-their-partnership-through-2030/",
+   "source": "containernews",
+   "published": "2026-12-24T11:00:20Z",
+   "seen": "2026-12-24T18:42:44Z",
+   "lang": "en",
+   "excerpt": "Port Everglades in Broward County and Royal Caribbean Group have extended their long-standing partnership by four years, prolonging the company’s Passenger Cruise Terminal and Berth User Agreement until 30 September 2030.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
    "terms": [],
    "paywall": false
   },
@@ -129,6 +313,25 @@
    ],
    "subs": [],
    "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "6c9bdf726818",
+   "title": "Russian Gov't Pursues $270M Claim Against Scandal-Hit Shipyard",
+   "link": "https://maritime-executive.com/article/russian-gov-t-pursues-270m-claim-against-scandal-hit-shipyard",
+   "source": "marex",
+   "published": "2026-12-24T03:10:00Z",
+   "seen": "2026-12-24T18:42:44Z",
+   "lang": "en",
+   "excerpt": "Russia's defense ministry has filed suit against a Vladivostok-based shipyard in an arbitration court in Moscow, hoping to recover a sum of about $270...",
+   "segments": [
+    "freight",
+    "insurance"
+   ],
+   "subs": [],
+   "policy": true,
    "level": "international",
    "terms": [],
    "paywall": false
@@ -18173,217 +18376,6 @@
    "level": "international",
    "terms": [
     "lt-utc"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "4154f94aad25",
-   "title": "China sees crude stockbuild in November—is it sustainable?",
-   "link": "https://www.hellenicshippingnews.com/china-sees-crude-stockbuild-in-november-is-it-sustainable/",
-   "source": "hsn",
-   "published": "2026-12-15T11:00:27Z",
-   "seen": "2026-12-15T11:59:32Z",
-   "lang": "en",
-   "excerpt": "China recorded a sizable buildup in onshore crude inventories starting in November, totalling 19 mb as of December 13. The build was driven primarily by private storage facilities, while state-run sites have yet to post a visible stock …",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "tankers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "cdc1f1ea9dbb",
-   "title": "Saudi crude oil production drops in November, OPEC report says",
-   "link": "https://www.hellenicshippingnews.com/saudi-crude-oil-production-drops-in-november-opec-report-says/",
-   "source": "hsn",
-   "published": "2026-12-15T11:00:23Z",
-   "seen": "2026-12-15T11:59:32Z",
-   "lang": "en",
-   "excerpt": "Saudi Arabia’s crude oil output in November dipped compared to the prior month, as the major exporter grappled with disruptions to supply flows out of the Middle East.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "tankers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "dcd379fdc7b5",
-   "title": "DeepOcean secures charter for diving support vessel in Asia-Pacific",
-   "link": "https://splash247.com/deepocean-secures-charter-for-diving-support-vessel-in-asia-pacific/",
-   "source": "splash",
-   "published": "2026-12-15T11:00:00Z",
-   "seen": "2026-12-15T11:59:32Z",
-   "lang": "en",
-   "excerpt": "Norwegian subsea services player DeepOcean has secured a multi-year charter for the diving support and construction vessel DSV Challenger, strengthening its Asia-Pacific offshore fleet.",
-   "segments": [
-    "freight",
-    "offshore"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "6bebf3219e02",
-   "title": "Centrofin steps up tanker expansion with LR1 sextet",
-   "link": "https://splash247.com/centrofin-steps-up-tanker-expansion-with-lr1-sextet/",
-   "source": "splash",
-   "published": "2026-12-15T10:32:29Z",
-   "seen": "2026-12-15T11:59:32Z",
-   "lang": "en",
-   "excerpt": "Dimitris Procopiou’s Centrofin Management has returned to China’s Titan Wind Energy for six more tanker newbuilds, taking its reported commitments at the merchant shipbuilding newcomer to 12 vessels worth up to $830m.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "tankers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "product-tanker",
-    "newbuilding",
-    "shipbroker"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "9dc100c328d5",
-   "title": "Eidesvik lands triple vessel deal with Aker BP",
-   "link": "https://splash247.com/eidesvik-bolsters-offshore-wind-backlog/",
-   "source": "splash",
-   "published": "2026-12-15T10:30:00Z",
-   "seen": "2026-12-15T11:59:32Z",
-   "lang": "en",
-   "excerpt": "Norwegian offshore vessel owner Eidesvik Offshore has strengthened its contract backlog with a trio of deals with compatriot oil and gas player Aker BP, covering two platform supply vessels (PSVs) and a vessel currently operating in the …",
-   "segments": [
-    "offshore"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [
-    "backlog",
-    "psv",
-    "offshore-wind"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "dc2b138359ce",
-   "title": "Vil gjøre robotplukk lønnsomt også for lagre med ett skift",
-   "link": "https://www.mtlogistikk.no/arlog-autostore-kunstig-intelligens/vil-gjore-robotplukk-lonnsomt-ogsa-for-lagre-med-ett-skift/1380603",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-12-15T10:29:32Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "d12d0588ead8",
-   "title": "Comninos’ Target Marine eyes up to 10 newbuilds in China",
-   "link": "https://splash247.com/comninos-target-marine-eyes-up-to-10-newbuilds-in-china/",
-   "source": "splash",
-   "published": "2026-12-15T10:22:35Z",
-   "seen": "2026-12-15T11:59:32Z",
-   "lang": "en",
-   "excerpt": "Greek shipowner Anthony Comninos is making a fresh move into the newbuilding market, with his Target Marine linked to a programme spanning up to 10 bulkers and containerships in China.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "containers",
-    "drybulk"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "newbuilding",
-    "dry-bulk",
-    "liner",
-    "panamax"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "2426f6b11016",
-   "title": "Tollmurer og krig til tross – ny rekord",
-   "link": "https://www.mtlogistikk.no/internasjonal-handel-sjofrakt/tollmurer-og-krig-til-tross-ny-rekord/1380185",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-12-15T10:14:32Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "a17521d68708",
-   "title": "Greece’s Y/Knot expands dry bulk interests with handysize pair",
-   "link": "https://splash247.com/greeces-y-knot-expands-dry-bulk-interests-with-handysize-pair/",
-   "source": "splash",
-   "published": "2026-12-15T10:12:40Z",
-   "seen": "2026-12-15T11:59:32Z",
-   "lang": "en",
-   "excerpt": "Athens-listed Y/Knot Invest is expanding its dry bulk portfolio through two related-party acquisitions worth a combined $11.8m, with payment deferred until next year unless the ships are sold earlier.",
-   "segments": [
-    "freight",
-    "finance"
-   ],
-   "subs": [
-    "drybulk"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "dry-bulk",
-    "handysize"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "b1dd0d4e73ba",
-   "title": "Shearwater sends seismic vessel back to Pelotas Basin",
-   "link": "https://splash247.com/shearwater-sends-seismic-vessel-back-to-pelotas-basin/",
-   "source": "splash",
-   "published": "2026-12-15T10:00:00Z",
-   "seen": "2026-12-15T11:59:32Z",
-   "lang": "en",
-   "excerpt": "Norwegian offshore seismic player Shearwater GeoServices has launched the fourth season of its multi-client 3D seismic acquisition programme in the Pelotas Basin offshore Brazil.",
-   "segments": [
-    "offshore"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [
-    "seismic"
    ],
    "paywall": false
   }
