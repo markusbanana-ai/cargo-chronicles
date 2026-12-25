@@ -1,13 +1,87 @@
 {
- "updated": "2026-12-25T10:26:07Z",
+ "updated": "2026-12-25T18:41:45Z",
  "sample": false,
  "articles": [
+  {
+   "id": "40e3c6646f26",
+   "title": "Klaipėda extends tender deadline in the new southern area",
+   "link": "https://container-news.com/klaipeda-extends-tender-deadline-in-the-new-southern-area/",
+   "source": "containernews",
+   "published": "2026-12-25T18:00:24Z",
+   "seen": "2026-12-25T18:41:45Z",
+   "lang": "en",
+   "excerpt": "The deadline for submitting applications and initial proposals in the tender to select tenants for the future southern area of the Port of Klaipėda has been extended by four weeks, to 12 February 2027.",
+   "segments": [
+    "road",
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "1eac75f21af7",
+   "title": "Avdekker dekkfeil med kunstig intelligens for å unngå milliontap",
+   "link": "https://www.mtlogistikk.no/dekkskannere-kunstig-intelligens-statens-vegvesen/avdekker-dekkfeil-med-kunstig-intelligens-for-a-unnga-milliontap/1385161",
+   "source": "mtlogistikk",
+   "published": null,
+   "seen": "2026-12-25T17:56:45Z",
+   "lang": "no",
+   "excerpt": "",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "97caba518510",
+   "title": "Samskips første hydrogenskip er på vannet",
+   "link": "https://www.mtlogistikk.no/hydrogendrevne-containerskip-norwegian-hydrogen-samskip/samskips-forste-hydrogenskip-er-pa-vannet/1385945",
+   "source": "mtlogistikk",
+   "published": null,
+   "seen": "2026-12-25T17:11:45Z",
+   "lang": "no",
+   "excerpt": "",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "698146f5e6ae",
+   "title": "Borg Havn avlaster pressede bilhavner",
+   "link": "https://www.mtlogistikk.no/bilimport-borg-havn-harald-a-moller/borg-havn-avlaster-pressede-bilhavner/1384483",
+   "source": "mtlogistikk",
+   "published": null,
+   "seen": "2026-12-25T16:26:45Z",
+   "lang": "no",
+   "excerpt": "",
+   "segments": [
+    "road",
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "national",
+   "terms": [],
+   "paywall": false
+  },
   {
    "id": "7b1f131383a9",
    "title": "Happy Holidays From The Maritime Executive",
    "link": "https://maritime-executive.com/article/happy-holidays-from-the-maritime-executive-3",
    "source": "marex",
-   "published": "2026-12-25T10:26:07Z",
+   "published": "2026-12-25T13:12:29Z",
    "seen": "2026-12-25T10:26:07Z",
    "lang": "en",
    "excerpt": "Season's greetings from The Maritime Executive! Thank you for visiting our website, subscribing to our newsletter and reading our magazine. Whether yo...",
@@ -18,25 +92,48 @@
    "policy": false,
    "level": "international",
    "terms": [],
-   "paywall": false,
-   "upcoming": true
+   "paywall": false
   },
   {
-   "id": "38305c3e4cee",
-   "title": "Samskips første hydrogenskip er på vannet",
-   "link": "https://www.mtlogistikk.no/hydrogendrevne-containerskip-norwegian-hydrogen-samskip/samskips-forste-hydrogenskip-er-pa-vannet/1385848",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-12-25T10:11:07Z",
-   "lang": "no",
-   "excerpt": "",
+   "id": "61ad939b55aa",
+   "title": "MSC and CMA CGM: The rise of Morocco’s next container hub",
+   "link": "https://container-news.com/msc-and-cma-cgm-the-rise-of-moroccos-next-container-hub/",
+   "source": "containernews",
+   "published": "2026-12-25T13:00:41Z",
+   "seen": "2026-12-25T18:41:45Z",
+   "lang": "en",
+   "excerpt": "Morocco’s Nador West Med is beginning to move from infrastructure development towards integration into global container shipping networks.",
    "segments": [
-    "road"
+    "freight"
    ],
-   "subs": [],
+   "subs": [
+    "containers"
+   ],
    "policy": false,
-   "level": "national",
+   "level": "international",
    "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "42f64ea3e339",
+   "title": "MSC warns of unauthorized cargo release risks in Ghana",
+   "link": "https://container-news.com/msc-warns-of-unauthorized-cargo-release-risks-in-ghana/",
+   "source": "containernews",
+   "published": "2026-12-25T11:20:30Z",
+   "seen": "2026-12-25T18:41:45Z",
+   "lang": "en",
+   "excerpt": "MSC has issued a warning to exporters shipping cargo to Ghana following the introduction of interim measures by the country’s Ministry of Finance aimed at easing port congestion.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": true,
+   "level": "international",
+   "terms": [
+    "congestion"
+   ],
    "paywall": false
   },
   {
@@ -56,43 +153,6 @@
    ],
    "policy": false,
    "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "9958a66654b7",
-   "title": "Borg Havn avlaster pressede bilhavner",
-   "link": "https://www.mtlogistikk.no/bilimport-borg-havn-harald-a-moller/borg-havn-avlaster-pressede-bilhavner/1383655",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-12-25T09:11:07Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road",
-    "freight"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "1609f1f49711",
-   "title": "Avdekker dekkfeil med kunstig intelligens for å unngå milliontap",
-   "link": "https://www.mtlogistikk.no/dekkskannere-kunstig-intelligens-statens-vegvesen/avdekker-dekkfeil-med-kunstig-intelligens-for-a-unnga-milliontap/1385209",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-12-25T08:26:07Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
    "terms": [],
    "paywall": false
   },
@@ -18308,69 +18368,6 @@
    "terms": [
     "congestion"
    ],
-   "paywall": false
-  },
-  {
-   "id": "59e8002c19ab",
-   "title": "Bulk Carrier Boarded Off Yemen as Crew Shelters in Citadel",
-   "link": "https://gcaptain.com/bulk-carrier-boarded-off-yemen-as-crew-shelters-in-citadel/",
-   "source": "gcaptain",
-   "published": "2026-12-15T15:59:54Z",
-   "seen": "2026-12-16T05:55:20Z",
-   "lang": "en",
-   "excerpt": "Four unauthorized people have boarded a bulk carrier off Yemen, forcing its master and crew to shelter in the vessel’s citadel, according to a Tuesday update from United Kingdom Maritime...",
-   "segments": [
-    "freight",
-    "insurance"
-   ],
-   "subs": [
-    "drybulk"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "dry-bulk"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "f663a9eee0db",
-   "title": "Large parcel carriers hit Cyber Week record for on-time delivery",
-   "link": "https://www.freightwaves.com/news/large-parcel-carriers-hit-cyber-week-record-for-on-time-delivery",
-   "source": "freightwaves",
-   "published": "2026-12-15T15:46:53Z",
-   "seen": "2026-12-16T05:55:20Z",
-   "lang": "en",
-   "excerpt": "Last-mile delivery operators performed at high levels during Cyber Week despite handling more volume than last year.",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "last-mile"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "cdf456ae745a",
-   "title": "Hazardous Container Removed From Maersk Ship After Chemical Release at Port of Los Angeles",
-   "link": "https://gcaptain.com/hazardous-container-removed-from-maersk-ship-after-chemical-release-at-port-of-los-angeles/",
-   "source": "gcaptain",
-   "published": "2026-12-15T15:44:26Z",
-   "seen": "2026-12-16T05:55:20Z",
-   "lang": "en",
-   "excerpt": "Responders removed a container involved in a methyl bromide release from the Maersk Yosemite at the Port of Los Angeles Monday, moving it to a secure location for further mitigation, the U.S....",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "containers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [],
    "paywall": false
   }
  ]
