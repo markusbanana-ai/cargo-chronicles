@@ -1,70 +1,68 @@
 {
- "updated": "2026-12-25T01:18:05Z",
+ "updated": "2026-12-25T10:26:07Z",
  "sources": {
   "lastebil": {
    "state": "ok",
    "items": 20,
    "kept": 20,
-   "checked": "2026-12-25T01:18:05Z"
+   "checked": "2026-12-25T10:26:07Z"
   },
   "mtlogistikk": {
    "state": "ok",
    "items": 40,
    "kept": 40,
-   "checked": "2026-12-25T01:18:05Z"
+   "checked": "2026-12-25T10:26:07Z"
   },
   "regjeringen": {
    "state": "ok",
    "items": 99,
    "kept": 1,
-   "checked": "2026-12-25T01:18:05Z"
+   "checked": "2026-12-25T10:26:07Z"
   },
   "freightwaves": {
    "state": "ok",
    "items": 56,
    "kept": 56,
-   "checked": "2026-12-25T01:18:05Z"
+   "checked": "2026-12-25T10:26:07Z"
   },
   "splash": {
-   "state": "ok",
-   "items": 10,
-   "kept": 10,
-   "checked": "2026-12-25T01:18:05Z"
+   "state": "error",
+   "error": "mismatched tag: line 93, column 2",
+   "checked": "2026-12-25T10:26:07Z"
   },
   "hsn": {
    "state": "ok",
    "items": 20,
    "kept": 18,
-   "checked": "2026-12-25T01:18:05Z"
+   "checked": "2026-12-25T10:26:07Z"
   },
   "gcaptain": {
    "state": "ok",
    "items": 12,
    "kept": 11,
-   "checked": "2026-12-25T01:18:05Z"
+   "checked": "2026-12-25T10:26:07Z"
   },
   "marex": {
    "state": "ok",
-   "items": 101,
-   "kept": 55,
-   "checked": "2026-12-25T01:18:05Z"
+   "items": 110,
+   "kept": 59,
+   "checked": "2026-12-25T10:26:07Z"
   },
   "containernews": {
    "state": "ok",
    "items": 10,
-   "kept": 7,
-   "checked": "2026-12-25T01:18:05Z"
+   "kept": 8,
+   "checked": "2026-12-25T10:26:07Z"
   },
   "offshoreenergy": {
    "state": "error",
    "error": "HTTP Error 429: Too Many Requests",
-   "checked": "2026-12-25T01:18:05Z"
+   "checked": "2026-12-25T10:26:07Z"
   },
   "imn": {
-   "state": "ok",
-   "items": 10,
-   "kept": 10,
-   "checked": "2026-12-25T01:18:05Z"
+   "state": "error",
+   "error": "mismatched tag: line 93, column 2",
+   "checked": "2026-12-25T10:26:07Z"
   },
   "transinfo": {
    "state": "paused"

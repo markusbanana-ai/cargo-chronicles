@@ -1,7 +1,198 @@
 {
- "updated": "2026-12-25T01:18:05Z",
+ "updated": "2026-12-25T10:26:07Z",
  "sample": false,
  "articles": [
+  {
+   "id": "7b1f131383a9",
+   "title": "Happy Holidays From The Maritime Executive",
+   "link": "https://maritime-executive.com/article/happy-holidays-from-the-maritime-executive-3",
+   "source": "marex",
+   "published": "2026-12-25T10:26:07Z",
+   "seen": "2026-12-25T10:26:07Z",
+   "lang": "en",
+   "excerpt": "Season's greetings from The Maritime Executive! Thank you for visiting our website, subscribing to our newsletter and reading our magazine. Whether yo...",
+   "segments": [
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false,
+   "upcoming": true
+  },
+  {
+   "id": "38305c3e4cee",
+   "title": "Samskips første hydrogenskip er på vannet",
+   "link": "https://www.mtlogistikk.no/hydrogendrevne-containerskip-norwegian-hydrogen-samskip/samskips-forste-hydrogenskip-er-pa-vannet/1385848",
+   "source": "mtlogistikk",
+   "published": null,
+   "seen": "2026-12-25T10:11:07Z",
+   "lang": "no",
+   "excerpt": "",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "c010f6abe151",
+   "title": "Maersk revises Rhine low water surcharges amid renewed barge transport concerns",
+   "link": "https://container-news.com/maersk-revises-rhine-low-water-surcharges-amid-renewed-barge-transport-concerns/",
+   "source": "containernews",
+   "published": "2026-12-25T09:15:28Z",
+   "seen": "2026-12-25T10:26:07Z",
+   "lang": "en",
+   "excerpt": "Maersk has revised its Low Water Surcharges (LWS) for container transportation along the Rhine River as unexpectedly low water levels continue to affect inland logistics operations.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "9958a66654b7",
+   "title": "Borg Havn avlaster pressede bilhavner",
+   "link": "https://www.mtlogistikk.no/bilimport-borg-havn-harald-a-moller/borg-havn-avlaster-pressede-bilhavner/1383655",
+   "source": "mtlogistikk",
+   "published": null,
+   "seen": "2026-12-25T09:11:07Z",
+   "lang": "no",
+   "excerpt": "",
+   "segments": [
+    "road",
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "1609f1f49711",
+   "title": "Avdekker dekkfeil med kunstig intelligens for å unngå milliontap",
+   "link": "https://www.mtlogistikk.no/dekkskannere-kunstig-intelligens-statens-vegvesen/avdekker-dekkfeil-med-kunstig-intelligens-for-a-unnga-milliontap/1385209",
+   "source": "mtlogistikk",
+   "published": null,
+   "seen": "2026-12-25T08:26:07Z",
+   "lang": "no",
+   "excerpt": "",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "69ed3e6a299d",
+   "title": "Taiwanese container carriers: Same market, different financial trajectories",
+   "link": "https://container-news.com/taiwanese-container-carriers-same-market-different-financial-trajectories/",
+   "source": "containernews",
+   "published": "2026-12-25T07:00:01Z",
+   "seen": "2026-12-25T10:26:07Z",
+   "lang": "en",
+   "excerpt": "Evergreen Marine, Yang Ming and Wan Hai Lines experienced markedly different stock market performances in 2026, despite operating within the same industry and trading on the Taiwan Stock Exchange (TWSE).",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "297b2d18832e",
+   "title": "Swire Shipping raises terminal handling charges at Port Klang",
+   "link": "https://container-news.com/swire-shipping-raises-terminal-handling-charges-at-port-klang/",
+   "source": "containernews",
+   "published": "2026-12-25T04:00:26Z",
+   "seen": "2026-12-25T10:26:07Z",
+   "lang": "en",
+   "excerpt": "Swire Shipping has announced an increase in its Terminal Handling Charges (THC) for import and export shipments to and from Port Klang, Malaysia, effective 5 January 2027.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "thc"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "cd183ddff96c",
+   "title": "Paul Ramirez Joins SEA.AI to Lead U.S. Maritime Security and Defense Growth",
+   "link": "https://maritime-executive.com/article/paul-ramirez-joins-sea-ai-to-lead-u-s-maritime-security-and-defense-growth",
+   "source": "marex",
+   "published": "2026-12-25T03:50:00Z",
+   "seen": "2026-12-25T10:26:07Z",
+   "lang": "en",
+   "excerpt": "The former Shield AI and Boeing Insitu technical and sales leader spent two decades getting sensors and autonomy onto naval decks and unmanned platfor...",
+   "segments": [
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "b5f89e8bb728",
+   "title": "Virginia Maritime Association Awarded $100,000 GO Virginia Grant",
+   "link": "https://maritime-executive.com/article/virginia-maritime-association-awarded-100-000-go-virginia-grant",
+   "source": "marex",
+   "published": "2026-12-25T03:49:00Z",
+   "seen": "2026-12-25T10:26:07Z",
+   "lang": "en",
+   "excerpt": "The Virginia Maritime Association (VMA) has received a $100,000 Growth and Opportunity (GO) Virginia grant to expand the VMA Maritime Talent Pipeline...",
+   "segments": [
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "1e8ee708248b",
+   "title": "Deadline Extended for Tender for Southern Area of the Port of Klaipeda",
+   "link": "https://maritime-executive.com/article/deadline-extended-for-tender-for-southern-area-of-the-port-of-klaipeda",
+   "source": "marex",
+   "published": "2026-12-25T03:47:00Z",
+   "seen": "2026-12-25T10:26:07Z",
+   "lang": "en",
+   "excerpt": "In response to requests from potential investors, the deadline for submitting applications and initial proposals for the tender to select tenants for...",
+   "segments": [
+    "road",
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
   {
    "id": "110e05dc1c7f",
    "title": "Trustline Cargo Alliance launches digital freight marketplace",
@@ -22,61 +213,6 @@
     "shipper-consignee",
     "sanctions"
    ],
-   "paywall": false
-  },
-  {
-   "id": "1eac75f21af7",
-   "title": "Avdekker dekkfeil med kunstig intelligens for å unngå milliontap",
-   "link": "https://www.mtlogistikk.no/dekkskannere-kunstig-intelligens-statens-vegvesen/avdekker-dekkfeil-med-kunstig-intelligens-for-a-unnga-milliontap/1385161",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-12-25T00:33:05Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "97caba518510",
-   "title": "Samskips første hydrogenskip er på vannet",
-   "link": "https://www.mtlogistikk.no/hydrogendrevne-containerskip-norwegian-hydrogen-samskip/samskips-forste-hydrogenskip-er-pa-vannet/1385945",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-12-24T23:48:05Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "698146f5e6ae",
-   "title": "Borg Havn avlaster pressede bilhavner",
-   "link": "https://www.mtlogistikk.no/bilimport-borg-havn-harald-a-moller/borg-havn-avlaster-pressede-bilhavner/1384483",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-12-24T23:03:05Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road",
-    "freight"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [],
    "paywall": false
   },
   {
@@ -18235,148 +18371,6 @@
    "policy": false,
    "level": "international",
    "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "5e60628a1d83",
-   "title": "Hapag-Lloyd improves $4.2B Zim bid with German government guarantee",
-   "link": "https://www.freightwaves.com/news/hapag-lloyd-improves-4-2b-zim-bid-with-german-government-guarantee",
-   "source": "freightwaves",
-   "published": "2026-12-15T14:37:39Z",
-   "seen": "2026-12-16T05:55:20Z",
-   "lang": "en",
-   "excerpt": "A Zim takeover by Hapag-Lloyd offers a bigger Israeli fleet, more equity and German state guarantees.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "containers"
-   ],
-   "policy": true,
-   "level": "international",
-   "terms": [
-    "mna"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "d8e1c9e54c89",
-   "title": "OTR Solutions’ new majority owner is TJC, which also owns Echo Global",
-   "link": "https://www.freightwaves.com/news/otr-solutions-new-majority-owner-is-tjc-which-also-owns-echo-global",
-   "source": "freightwaves",
-   "published": "2026-12-15T14:15:00Z",
-   "seen": "2026-12-16T05:55:20Z",
-   "lang": "en",
-   "excerpt": "OTR Solutions, one of the trucking industry’s largest factoring companies as well as providing other financial services, is getting a significant new owner that already has deep involvement in logistics.",
-   "segments": [
-    "road",
-    "finance"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "ad4fb55df4cf",
-   "title": "Arbeidstilsynet snur: – Viktig seier for transportbedriftene",
-   "link": "https://lastebil.no/aktuelt/nyheter/2026/arbeidstilsynet-snur-viktig-seier-for-transportbedriftene",
-   "source": "lastebil",
-   "published": "2026-12-15T12:05:21Z",
-   "seen": "2026-12-16T05:55:20Z",
-   "lang": "no",
-   "excerpt": "Flere transportbedrifter har fått opphevet pålegg om å betale diett i tillegg til sjåførenes ordinære lønn. Etter klager fra Advokatfirmaet Vectio har Tariffnemnda slått fast at Arbeidstilsynet har tolket regelverket feil.",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": true,
-   "level": "national",
-   "terms": [
-    "posting"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "fd9d7958efaa",
-   "title": "Samferdselsnytt fra EU-delegasjonen i Brussel",
-   "link": "https://www.regjeringen.no/no/tema/transport-og-kommunikasjon/eu-eos-og-internasjonalt-samarbeid-om-transport-og-kommunikasjon/samferdselsnytt-fra-brussel/id466239/",
-   "source": "regjeringen",
-   "published": "2026-12-15T11:11:00Z",
-   "seen": "2026-12-15T11:59:32Z",
-   "lang": "no",
-   "excerpt": "Nyhetsbrev fra spesialutsendingen for samferdsel med oversikt over utvalgte saker og møter fra uken som var og uken som kommer, inkludert Europakommisjonens høringer og konsultasjoner.",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": true,
-   "level": "national",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "b9ebcefb5eff",
-   "title": "Middle East Conflict Weekly Update: >100 VLCCs Shuttling Middle Eastern Crude",
-   "link": "https://www.hellenicshippingnews.com/middle-east-conflict-weekly-update-100-vlccs-shuttling-middle-eastern-crude/",
-   "source": "hsn",
-   "published": "2026-12-15T11:00:59Z",
-   "seen": "2026-12-15T11:59:32Z",
-   "lang": "en",
-   "excerpt": "Clarksons Research, the data and analytics arm of the Clarksons Group, continue to track and monitor shipping activity and markets impacted by the Middle East conflict.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "tankers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "vlcc"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "4f71745ff65a",
-   "title": "Cyberattacks on Maritime Infrastructure and the Potential for Cascading Effects",
-   "link": "https://www.hellenicshippingnews.com/cyberattacks-on-maritime-infrastructure-and-the-potential-for-cascading-effects/",
-   "source": "hsn",
-   "published": "2026-12-15T11:00:57Z",
-   "seen": "2026-12-15T11:59:32Z",
-   "lang": "en",
-   "excerpt": "Amid the growing broader concern of cybersecurity threats is a notable rise in maritime cyberattacks. The Financial Times recently reported that hackers are mounting thousands of attempted attacks a day on US ports and cargo ships.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "9ecc673c92a9",
-   "title": "LNG shipping stocks: A simultaneous decline",
-   "link": "https://www.hellenicshippingnews.com/lng-shipping-stocks-a-simultaneous-decline/",
-   "source": "hsn",
-   "published": "2026-12-15T11:00:55Z",
-   "seen": "2026-12-15T11:59:32Z",
-   "lang": "en",
-   "excerpt": "The UP World LNG Shipping Index fell 3.27 points (1.51%) to close at 213.99, following equity markets lower after a broadly neutral week turned sharply down over the final two sessions — the S&P 500 lost 3.16% on a Fed rate hike.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "gas"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "lng-carrier",
-    "sale-purchase"
-   ],
    "paywall": false
   }
  ]
