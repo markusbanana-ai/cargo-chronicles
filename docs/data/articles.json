@@ -1,14 +1,36 @@
 {
- "updated": "2026-12-24T18:42:44Z",
+ "updated": "2026-12-25T01:18:05Z",
  "sample": false,
  "articles": [
   {
-   "id": "38305c3e4cee",
-   "title": "Samskips første hydrogenskip er på vannet",
-   "link": "https://www.mtlogistikk.no/hydrogendrevne-containerskip-norwegian-hydrogen-samskip/samskips-forste-hydrogenskip-er-pa-vannet/1385848",
+   "id": "110e05dc1c7f",
+   "title": "Trustline Cargo Alliance launches digital freight marketplace",
+   "link": "https://container-news.com/trustline-cargo-alliance-launches-digital-freight-marketplace/",
+   "source": "containernews",
+   "published": "2026-12-25T01:00:16Z",
+   "seen": "2026-12-25T01:18:05Z",
+   "lang": "en",
+   "excerpt": "Trustline Cargo Alliance has launched Cargo Connect, a free online platform connecting freight forwarders, shippers and trading companies.",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "forwarder",
+    "shipper-consignee",
+    "sanctions"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "1eac75f21af7",
+   "title": "Avdekker dekkfeil med kunstig intelligens for å unngå milliontap",
+   "link": "https://www.mtlogistikk.no/dekkskannere-kunstig-intelligens-statens-vegvesen/avdekker-dekkfeil-med-kunstig-intelligens-for-a-unnga-milliontap/1385161",
    "source": "mtlogistikk",
    "published": null,
-   "seen": "2026-12-24T18:27:44Z",
+   "seen": "2026-12-25T00:33:05Z",
    "lang": "no",
    "excerpt": "",
    "segments": [
@@ -17,6 +39,103 @@
    "subs": [],
    "policy": false,
    "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "97caba518510",
+   "title": "Samskips første hydrogenskip er på vannet",
+   "link": "https://www.mtlogistikk.no/hydrogendrevne-containerskip-norwegian-hydrogen-samskip/samskips-forste-hydrogenskip-er-pa-vannet/1385945",
+   "source": "mtlogistikk",
+   "published": null,
+   "seen": "2026-12-24T23:48:05Z",
+   "lang": "no",
+   "excerpt": "",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "698146f5e6ae",
+   "title": "Borg Havn avlaster pressede bilhavner",
+   "link": "https://www.mtlogistikk.no/bilimport-borg-havn-harald-a-moller/borg-havn-avlaster-pressede-bilhavner/1384483",
+   "source": "mtlogistikk",
+   "published": null,
+   "seen": "2026-12-24T23:03:05Z",
+   "lang": "no",
+   "excerpt": "",
+   "segments": [
+    "road",
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "8a4644aa702e",
+   "title": "India Releases Captain and Chief Engineer of MSC Elsa 3",
+   "link": "https://maritime-executive.com/article/india-releases-captain-and-chief-engineer-of-msc-elsa-3",
+   "source": "marex",
+   "published": "2026-12-24T21:51:50Z",
+   "seen": "2026-12-25T01:18:05Z",
+   "lang": "en",
+   "excerpt": "An Indian court ruled on Wednesday, December 23, to release the captain and chief engineer of the container ship MSC Elsa 3 and permit them to return...",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "liner"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "2800b34d4380",
+   "title": "Hapag-Lloyd and FIMI Express “Frustration” Over Review of Zim Bid",
+   "link": "https://maritime-executive.com/article/hapag-lloyd-and-fimi-express-frustration-over-review-of-zim-bid",
+   "source": "marex",
+   "published": "2026-12-24T20:45:51Z",
+   "seen": "2026-12-25T01:18:05Z",
+   "lang": "en",
+   "excerpt": "Hapag-Lloyd and the Israeli investment fund FIMI have reportedly struck back at Israel’s Administration of Shipping and Ports over what they assert wa...",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "a98344cac541",
+   "title": "Ukraine Starts Auction for Seized Cargo Ship Damaged by Drone",
+   "link": "https://maritime-executive.com/article/ukraine-starts-auction-for-seized-cargo-ship-damaged-by-drone",
+   "source": "marex",
+   "published": "2026-12-24T19:44:06Z",
+   "seen": "2026-12-25T01:18:05Z",
+   "lang": "en",
+   "excerpt": "Ukraine has listed a seized cargo ship for an auction next week, but the sale comes with a catch. The vessel is described as being in “technically uns...",
+   "segments": [
+    "insurance"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
    "terms": [],
    "paywall": false
   },
@@ -60,25 +179,6 @@
    "paywall": false
   },
   {
-   "id": "9958a66654b7",
-   "title": "Borg Havn avlaster pressede bilhavner",
-   "link": "https://www.mtlogistikk.no/bilimport-borg-havn-harald-a-moller/borg-havn-avlaster-pressede-bilhavner/1383655",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-12-24T17:27:44Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road",
-    "freight"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [],
-   "paywall": false
-  },
-  {
    "id": "a439356ab97f",
    "title": "Port Houston posts record November container volumes",
    "link": "https://container-news.com/port-houston-posts-record-november-container-volumes/",
@@ -99,20 +199,102 @@
    "paywall": false
   },
   {
-   "id": "1609f1f49711",
-   "title": "Avdekker dekkfeil med kunstig intelligens for å unngå milliontap",
-   "link": "https://www.mtlogistikk.no/dekkskannere-kunstig-intelligens-statens-vegvesen/avdekker-dekkfeil-med-kunstig-intelligens-for-a-unnga-milliontap/1385209",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-12-24T16:42:44Z",
-   "lang": "no",
-   "excerpt": "",
+   "id": "b8769bc8301d",
+   "title": "Yinson adds fourth Brazilian FPSO project with $3.6bn win",
+   "link": "https://splash247.com/yinson-adds-fourth-brazilian-fpso-project-with-3-6bn-win/",
+   "source": "splash",
+   "published": "2026-12-24T15:44:18Z",
+   "seen": "2026-12-25T01:18:05Z",
+   "lang": "en",
+   "excerpt": "Malaysia’s Yinson Production has won a pair of contracts worth about $3.6bn to build and operate a floating production, storage and offloading unit for Brazilian state oil giant Petrobras.",
    "segments": [
-    "road"
+    "offshore"
    ],
    "subs": [],
    "policy": false,
-   "level": "national",
+   "level": "international",
+   "terms": [
+    "fpso"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "eee75f9095ee",
+   "title": "Eldorado Drilling strikes deal for SFL semisub",
+   "link": "https://splash247.com/eldorado-drilling-strikes-deal-for-sfl-semisub/",
+   "source": "splash",
+   "published": "2026-12-24T15:40:11Z",
+   "seen": "2026-12-25T01:18:05Z",
+   "lang": "en",
+   "excerpt": "John Fredriksen-backed SFL Corporation has agreed to sell its 2008-built semisubmersible Hercules to Eldorado Drilling. The New York-listed owner said Eldorado-controlled companies would take over the subsidiaries behind the rig.",
+   "segments": [
+    "insurance",
+    "offshore"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "rig"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "5722429440d0",
+   "title": "Saipem and Subsea 7 backers extend merger pact into 2027",
+   "link": "https://splash247.com/saipem-and-subsea-7-backers-extend-merger-pact-into-2027/",
+   "source": "splash",
+   "published": "2026-12-24T15:34:37Z",
+   "seen": "2026-12-25T01:18:05Z",
+   "lang": "en",
+   "excerpt": "The three main shareholders backing the merger of offshore contractors Saipem and Subsea 7 have extended their agreement by three months as the two companies work towards closing the deal early next year.",
+   "segments": [
+    "finance",
+    "offshore"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "mna"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "b31578504988",
+   "title": "Shearwater finds buyer for two idle seismic vessels",
+   "link": "https://splash247.com/shearwater-finds-buyer-for-two-idle-seismic-vessels/",
+   "source": "splash",
+   "published": "2026-12-24T15:30:36Z",
+   "seen": "2026-12-25T01:18:05Z",
+   "lang": "en",
+   "excerpt": "Norwegian seismic player Shearwater GeoServices has struck a deal to sell two cold-stacked vessels for conversion out of the seismic market.",
+   "segments": [
+    "offshore"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "local",
+   "terms": [
+    "seismic"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "8407a1538b4f",
+   "title": "Finder hands SLB OneSubsea full Timor-Leste contract",
+   "link": "https://splash247.com/finder-hands-slb-onesubsea-full-timor-leste-contract/",
+   "source": "splash",
+   "published": "2026-12-24T15:25:33Z",
+   "seen": "2026-12-25T01:18:05Z",
+   "lang": "en",
+   "excerpt": "Australia’s Finder Energy has signed up SLB OneSubsea to supply the subsea production and boosting systems for its Kuda Tasi and Jahal oilfields off Timor-Leste.",
+   "segments": [
+    "offshore"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
    "terms": [],
    "paywall": false
   },
@@ -18194,188 +18376,6 @@
    "terms": [
     "lng-carrier",
     "sale-purchase"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "e6cfe7d4ec45",
-   "title": "Danish Shipping: Major victory for responsible ship recycling",
-   "link": "https://www.hellenicshippingnews.com/danish-shipping-major-victory-for-responsible-ship-recycling/",
-   "source": "hsn",
-   "published": "2026-12-15T11:00:53Z",
-   "seen": "2026-12-15T11:59:32Z",
-   "lang": "en",
-   "excerpt": "The EU has just approved two Indian shipyards for the recycling of EU-flagged ships. Globally, 16,000 ships will need to be recycled over the coming years.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [],
-   "policy": true,
-   "level": "international",
-   "terms": [
-    "recycling"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "6c08ce1c2895",
-   "title": "Neptune Robotics and DNV Sign MOU on Robotic Hull Cleaning and Inspection Standards under MPA Innovation Programme",
-   "link": "https://www.hellenicshippingnews.com/neptune-robotics-and-dnv-sign-mou-on-robotic-hull-cleaning-and-inspection-standards-under-mpa-innovation-programme/",
-   "source": "hsn",
-   "published": "2026-12-15T11:00:49Z",
-   "seen": "2026-12-15T11:59:32Z",
-   "lang": "en",
-   "excerpt": "Neptune Robotics (Neptune), a pioneer in AI-powered robotic hull cleaning services, and DNV, today announced a new collaboration to assess Neptune’s robotic hull inspection and cleaning methodology, evidence and data quality against …",
-   "segments": [
-    "insurance"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [
-    "class-society"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "d70e93fd8448",
-   "title": "KR Advances Onboard Carbon Capture Certification with Performance Verification at Sea",
-   "link": "https://www.hellenicshippingnews.com/kr-advances-onboard-carbon-capture-certification-with-performance-verification-at-sea/",
-   "source": "hsn",
-   "published": "2026-12-15T11:00:47Z",
-   "seen": "2026-12-15T11:59:32Z",
-   "lang": "en",
-   "excerpt": "KR (Korean Register) Monday began the performance verification of an onboard carbon capture system (OCCS), marking an important step toward the certification and commercial adoption of the technology.",
-   "segments": [
-    "offshore"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "ccs"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "b3b10adfa4c3",
-   "title": "Veson Platform Updates: What’s New Across CoCaptain, IMOS, Insights, Q88 & VesselsValue",
-   "link": "https://www.hellenicshippingnews.com/veson-platform-updates-whats-new-across-cocaptain-imos-insights-q88-vesselsvalue/",
-   "source": "hsn",
-   "published": "2026-12-15T11:00:45Z",
-   "seen": "2026-12-15T11:59:32Z",
-   "lang": "en",
-   "excerpt": "Veson Nautical recently launched CoCaptain Agentic Workflows for chartering, operations, and claims, Vessel and Bunker Insights are now available in CoCaptain, and expanded capabilities are now available across IMOS, Q88, and VesselsValue.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "bunkers"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "d52f84a74248",
-   "title": "Brazil explores ethanol bunker supply to Europe",
-   "link": "https://www.hellenicshippingnews.com/brazil-explores-ethanol-bunker-supply-to-europe/",
-   "source": "hsn",
-   "published": "2026-12-15T11:00:41Z",
-   "seen": "2026-12-15T11:59:32Z",
-   "lang": "en",
-   "excerpt": "The Port of Santos says it is the world’s first port to bunker ships with ethanol regularly on commercial terms. The Santos Port Authority is pitching the port’s ethanol bunker supply to shipowners in Norway.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [],
-   "policy": true,
-   "level": "national",
-   "terms": [
-    "bunkers",
-    "dual-fuel",
-    "liner"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "37833a35dfd2",
-   "title": "Iron Ore Hits 5-Year Low on Weak China Data",
-   "link": "https://www.hellenicshippingnews.com/iron-ore-hits-5-year-low-on-weak-china-data/",
-   "source": "hsn",
-   "published": "2026-12-15T11:00:39Z",
-   "seen": "2026-12-15T11:59:32Z",
-   "lang": "en",
-   "excerpt": "Iron ore futures declined toward CNY 620 per ton on Tuesday, reaching their lowest levels since 2021 as weaker-than-expected economic indicators from China weighed on demand prospects in the world’s largest metals consumer.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "drybulk"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "6d46450cfdaa",
-   "title": "Indonesian supply, Asian demand set to shape thermal coal market",
-   "link": "https://www.hellenicshippingnews.com/indonesian-supply-asian-demand-set-to-shape-thermal-coal-market/",
-   "source": "hsn",
-   "published": "2026-12-15T11:00:37Z",
-   "seen": "2026-12-15T11:59:32Z",
-   "lang": "en",
-   "excerpt": "Indonesian supply and increasingly price-sensitive demand from China and India are expected to influence Asia’s seaborne thermal coal prices in 2027, with the region’s two largest consumers relying more on domestic coal.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "drybulk"
-   ],
-   "policy": true,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "48828673e0de",
-   "title": "Europe’s copper recycling boom faces scrap bottleneck",
-   "link": "https://www.hellenicshippingnews.com/europes-copper-recycling-boom-faces-scrap-bottleneck/",
-   "source": "hsn",
-   "published": "2026-12-15T11:00:33Z",
-   "seen": "2026-12-15T11:59:32Z",
-   "lang": "en",
-   "excerpt": "European copper producers are expanding recycling capacity to offset high energy costs and meet growing demand from the energy transition, but industry executives warn that scrap shortages and copper imports could undermine their …",
-   "segments": [
-    "freight"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "89d2921790cd",
-   "title": "Oil holds near 4-month lows as supply glut fears outweigh Middle East risks",
-   "link": "https://www.hellenicshippingnews.com/oil-holds-near-4-month-lows-as-supply-glut-fears-outweigh-middle-east-risks/",
-   "source": "hsn",
-   "published": "2026-12-15T11:00:29Z",
-   "seen": "2026-12-15T11:59:32Z",
-   "lang": "en",
-   "excerpt": "Oil prices hovered near four-month lows on Tuesday, as investors weighed persistent concerns over a global supply glut against continued attacks on tankers and energy infrastructure in the Middle East.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "tankers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "lt-utc"
    ],
    "paywall": false
   }
