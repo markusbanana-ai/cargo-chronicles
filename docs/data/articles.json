@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-26T01:08:48Z",
+ "updated": "2026-12-26T09:52:58Z",
  "sample": false,
  "articles": [
   {
-   "id": "38305c3e4cee",
-   "title": "Samskips første hydrogenskip er på vannet",
-   "link": "https://www.mtlogistikk.no/hydrogendrevne-containerskip-norwegian-hydrogen-samskip/samskips-forste-hydrogenskip-er-pa-vannet/1385848",
+   "id": "1eac75f21af7",
+   "title": "Avdekker dekkfeil med kunstig intelligens for å unngå milliontap",
+   "link": "https://www.mtlogistikk.no/dekkskannere-kunstig-intelligens-statens-vegvesen/avdekker-dekkfeil-med-kunstig-intelligens-for-a-unnga-milliontap/1385161",
    "source": "mtlogistikk",
    "published": null,
-   "seen": "2026-12-26T00:53:48Z",
+   "seen": "2026-12-26T09:07:58Z",
    "lang": "no",
    "excerpt": "",
    "segments": [
@@ -21,12 +21,48 @@
    "paywall": false
   },
   {
-   "id": "9958a66654b7",
-   "title": "Borg Havn avlaster pressede bilhavner",
-   "link": "https://www.mtlogistikk.no/bilimport-borg-havn-harald-a-moller/borg-havn-avlaster-pressede-bilhavner/1383655",
+   "id": "97caba518510",
+   "title": "Samskips første hydrogenskip er på vannet",
+   "link": "https://www.mtlogistikk.no/hydrogendrevne-containerskip-norwegian-hydrogen-samskip/samskips-forste-hydrogenskip-er-pa-vannet/1385945",
    "source": "mtlogistikk",
    "published": null,
-   "seen": "2026-12-25T23:53:48Z",
+   "seen": "2026-12-26T08:22:58Z",
+   "lang": "no",
+   "excerpt": "",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "5dae876799e3",
+   "title": "Port Authority of NY/NJ replaces deteriorated berth at Port Newark",
+   "link": "https://container-news.com/port-authority-of-ny-nj-replaces-deteriorated-berth-at-port-newark/",
+   "source": "containernews",
+   "published": "2026-12-26T08:00:02Z",
+   "seen": "2026-12-26T09:52:58Z",
+   "lang": "en",
+   "excerpt": "The Port Authority of New York and New Jersey has awarded a US$126 million design-build contract to Walsh Construction Company II LLC to demolish about 1,000 linear feet of Berth 10/12, an out-of-service wharf at Port Newark, and replace …",
+   "segments": [
+    "freight"
+   ],
+   "subs": [],
+   "policy": true,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "698146f5e6ae",
+   "title": "Borg Havn avlaster pressede bilhavner",
+   "link": "https://www.mtlogistikk.no/bilimport-borg-havn-harald-a-moller/borg-havn-avlaster-pressede-bilhavner/1384483",
+   "source": "mtlogistikk",
+   "published": null,
+   "seen": "2026-12-26T07:37:58Z",
    "lang": "no",
    "excerpt": "",
    "segments": [
@@ -40,21 +76,100 @@
    "paywall": false
   },
   {
-   "id": "1609f1f49711",
-   "title": "Avdekker dekkfeil med kunstig intelligens for å unngå milliontap",
-   "link": "https://www.mtlogistikk.no/dekkskannere-kunstig-intelligens-statens-vegvesen/avdekker-dekkfeil-med-kunstig-intelligens-for-a-unnga-milliontap/1385209",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-12-25T23:08:48Z",
-   "lang": "no",
-   "excerpt": "",
+   "id": "ea2e1f1eab12",
+   "title": "Port of Tauranga appoints new member to its board",
+   "link": "https://container-news.com/port-of-tauranga-appoints-new-member-to-its-board/",
+   "source": "containernews",
+   "published": "2026-12-26T05:30:08Z",
+   "seen": "2026-12-26T09:52:58Z",
+   "lang": "en",
+   "excerpt": "Port of Tauranga has announced the appointment of Moerangi Vercoe to its Board through the Institute of Directors’ Future Directors programme. She will join on 1 February 2027 for a term of 12 months.",
    "segments": [
-    "road"
+    "freight"
    ],
    "subs": [],
    "policy": false,
-   "level": "national",
+   "level": "international",
    "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "3880eedeb374",
+   "title": "Beyond the Sea: -14% Fuel Use for a Chemical Tanker With a 1/4-Scale Kite",
+   "link": "https://maritime-executive.com/article/beyond-the-sea-14-fuel-use-for-a-chemical-tanker-with-a-1-4-scale-kite",
+   "source": "marex",
+   "published": "2026-12-26T03:20:00Z",
+   "seen": "2026-12-26T09:52:58Z",
+   "lang": "en",
+   "excerpt": "The M/T Huemul chemical tanker (161.12 meters), operated by Ultranav off the west coast of South America, conducted another series of sea trials with...",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "tankers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "766e361793fb",
+   "title": "Crowley Supports Future Maritime Professionals With 2026 Scholarship Awards",
+   "link": "https://maritime-executive.com/article/crowley-supports-future-maritime-professionals-with-2026-scholarship-awards",
+   "source": "marex",
+   "published": "2026-12-26T03:19:00Z",
+   "seen": "2026-12-26T09:52:58Z",
+   "lang": "en",
+   "excerpt": "Crowley has named 17 students from seven U.S. maritime academies as recipients of its 2026 Thomas B. Crowley Sr. Memorial Scholarship, continuing the...",
+   "segments": [
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "988086bdf2b3",
+   "title": "Panos G. Moraitis Acquires Greek Yacht Brokerage Aris Drivas Yachting",
+   "link": "https://maritime-executive.com/article/panos-g-moraitis-acquires-greek-yacht-brokerage-aris-drivas-yachting",
+   "source": "marex",
+   "published": "2026-12-26T03:19:00Z",
+   "seen": "2026-12-26T09:52:58Z",
+   "lang": "en",
+   "excerpt": "Aris Drivas Yachting, one of the oldest yacht brokerages in the world, has a new owner 54 years after it was founded. Maritime entrepreneur Panos G. M...",
+   "segments": [
+    "finance"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "10f15c7a3d6b",
+   "title": "Hapag-Lloyd revises documentation cut-off times for Singapore exports",
+   "link": "https://container-news.com/hapag-lloyd-revises-documentation-cut-off-times-for-singapore-exports/",
+   "source": "containernews",
+   "published": "2026-12-26T03:00:06Z",
+   "seen": "2026-12-26T09:52:58Z",
+   "lang": "en",
+   "excerpt": "Hapag-Lloyd has announced revised documentation cut-off times for export shipments from Singapore, effective 1 January 2027. The adjustment aims to ensure sufficient time for the preparation and submission of cargo manifests in compliance …",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "cut-off",
+    "transshipment"
+   ],
    "paywall": false
   },
   {
@@ -18235,138 +18350,6 @@
    "level": "international",
    "terms": [
     "liner"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "2f821d59603a",
-   "title": "Qatari LNG Tanker Damaged as Fresh Attacks Hit Hormuz Shipping",
-   "link": "https://gcaptain.com/qatari-lng-tanker-damaged-as-fresh-attacks-hit-hormuz-shipping/",
-   "source": "gcaptain",
-   "published": "2026-12-15T17:03:09Z",
-   "seen": "2026-12-16T05:55:20Z",
-   "lang": "en",
-   "excerpt": "A Qatari liquefied natural gas carrier has been damaged in the Strait of Hormuz as UK maritime authorities reported attacks involving an LNG tanker, another tanker and a bulk carrier...",
-   "segments": [
-    "freight",
-    "insurance"
-   ],
-   "subs": [
-    "gas",
-    "tankers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "lng",
-    "chokepoint",
-    "dry-bulk"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "69d9035106fc",
-   "title": "TecPlata carried out a special energy equipment operation",
-   "link": "https://container-news.com/tecplata-carried-out-a-special-energy-equipment-operation/",
-   "source": "containernews",
-   "published": "2026-12-15T17:00:13Z",
-   "seen": "2026-12-16T05:55:20Z",
-   "lang": "en",
-   "excerpt": "TecPlata, the Buenos Aires terminal of ICTSI, recently carried out a special project cargo operation for energy equipment destined for LITSA, a company in Argentina’s extra-high-voltage electricity transmission sector.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "containers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "project-cargo"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "f539ed07c95f",
-   "title": "SONAR PPI Outlook Rises to 79 on Tightening Truckload Capacity",
-   "link": "https://www.freightwaves.com/news/sonar-ppi-outlook-rises-to-79-on-tightening-truckload-capacity",
-   "source": "freightwaves",
-   "published": "2026-12-15T16:40:55Z",
-   "seen": "2026-12-16T05:55:20Z",
-   "lang": "en",
-   "excerpt": "Spot rates held at $3.78 a mile, within $0.02 of the all-time daily high of $3.80 set on July 5, while the rejection rate climbed to 14.18%—its highest since late September—and the spot-to-contract spread held firmly positive at $0.17 a …",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "ftl",
-    "spot-market"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "a1444b39ab34",
-   "title": "Satellite Tracking Exposes Hundreds of Tankers Hiding Their True Locations",
-   "link": "https://gcaptain.com/satellite-images-expose-hundreds-of-tankers-hiding-their-true-locations/",
-   "source": "gcaptain",
-   "published": "2026-12-15T16:16:33Z",
-   "seen": "2026-12-16T05:55:20Z",
-   "lang": "en",
-   "excerpt": "Hundreds of tankers have broadcast false positions to conceal their movements, according to a new SkyTruth investigation that also identified a sanctioned crude carrier apparently assuming the identity of a...",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "tankers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "sanctions"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "5b7b06515ed5",
-   "title": "Burq adds Dexa drones to its delivery AI, starting in Dayton",
-   "link": "https://www.freightwaves.com/news/burq-dexa-drone-delivery-dayton",
-   "source": "freightwaves",
-   "published": "2026-12-15T16:04:43Z",
-   "seen": "2026-12-16T05:55:20Z",
-   "lang": "en",
-   "excerpt": "Burq's intelligence chooses how orders move across hundreds of delivery providers and retailers' own fleets. With Dexa, drone delivery becomes part of that equation, reflecting the company's broader vision for AI in the physical world",
-   "segments": [
-    "road",
-    "insurance"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "b4c68ee4ab2b",
-   "title": "Maersk and Hapag-Lloyd redesign Gemini network for 2027",
-   "link": "https://container-news.com/maersk-and-hapag-lloyd-redesign-gemini-network-for-2027/",
-   "source": "containernews",
-   "published": "2026-12-15T16:00:01Z",
-   "seen": "2026-12-16T05:55:20Z",
-   "lang": "en",
-   "excerpt": "Maersk and Hapag-Lloyd have announced an updated East-West service network under the Gemini Cooperation for 2027, introducing shorter port rotations, additional schedule buffers and revised connections between mainline and regional shuttle …",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "containers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "congestion"
    ],
    "paywall": false
   }
