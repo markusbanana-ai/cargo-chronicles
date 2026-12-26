@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-26T17:39:22Z",
+ "updated": "2026-12-26T21:46:40Z",
  "sample": false,
  "articles": [
   {
-   "id": "38305c3e4cee",
-   "title": "Samskips første hydrogenskip er på vannet",
-   "link": "https://www.mtlogistikk.no/hydrogendrevne-containerskip-norwegian-hydrogen-samskip/samskips-forste-hydrogenskip-er-pa-vannet/1385848",
+   "id": "1eac75f21af7",
+   "title": "Avdekker dekkfeil med kunstig intelligens for å unngå milliontap",
+   "link": "https://www.mtlogistikk.no/dekkskannere-kunstig-intelligens-statens-vegvesen/avdekker-dekkfeil-med-kunstig-intelligens-for-a-unnga-milliontap/1385161",
    "source": "mtlogistikk",
    "published": null,
-   "seen": "2026-12-26T17:24:22Z",
+   "seen": "2026-12-26T21:01:40Z",
    "lang": "no",
    "excerpt": "",
    "segments": [
@@ -21,12 +21,51 @@
    "paywall": false
   },
   {
-   "id": "9958a66654b7",
-   "title": "Borg Havn avlaster pressede bilhavner",
-   "link": "https://www.mtlogistikk.no/bilimport-borg-havn-harald-a-moller/borg-havn-avlaster-pressede-bilhavner/1383655",
+   "id": "5b0571e70d03",
+   "title": "cargo-partner joins CTL network to expand European road freight connectivity",
+   "link": "https://container-news.com/cargo-partner-joins-ctl-network-to-expand-european-road-freight-connectivity/",
+   "source": "containernews",
+   "published": "2026-12-26T21:00:52Z",
+   "seen": "2026-12-26T21:46:40Z",
+   "lang": "en",
+   "excerpt": "cargo-partner, a group company of Nippon Express Holdings, has partnered with Cargo Trans Logistik AG (CTL) to strengthen road freight connections between Western and Southeast Europe.",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "total-loss",
+    "ltl"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "97caba518510",
+   "title": "Samskips første hydrogenskip er på vannet",
+   "link": "https://www.mtlogistikk.no/hydrogendrevne-containerskip-norwegian-hydrogen-samskip/samskips-forste-hydrogenskip-er-pa-vannet/1385945",
    "source": "mtlogistikk",
    "published": null,
-   "seen": "2026-12-26T16:24:22Z",
+   "seen": "2026-12-26T20:16:40Z",
+   "lang": "no",
+   "excerpt": "",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "698146f5e6ae",
+   "title": "Borg Havn avlaster pressede bilhavner",
+   "link": "https://www.mtlogistikk.no/bilimport-borg-havn-harald-a-moller/borg-havn-avlaster-pressede-bilhavner/1384483",
+   "source": "mtlogistikk",
+   "published": null,
+   "seen": "2026-12-26T19:31:40Z",
    "lang": "no",
    "excerpt": "",
    "segments": [
@@ -37,6 +76,64 @@
    "policy": false,
    "level": "national",
    "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "baeca5959e61",
+   "title": "Parcel carrier UniUni ceases Canada operations, completing collapse",
+   "link": "https://www.freightwaves.com/news/parcel-carrier-uniuni-ceases-canada-operations-completing-collapse",
+   "source": "freightwaves",
+   "published": "2026-12-26T18:37:53Z",
+   "seen": "2026-12-26T21:46:40Z",
+   "lang": "en",
+   "excerpt": "UniUni has closed its doors and stopped delivering packages in Canada, completing the company’s swift failure after exiting the U.S. market before Christmas.",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "db5dbd3542bf",
+   "title": "Boluda Towage enters Black Sea market with acquisition of Ukrainian operator LBSH",
+   "link": "https://container-news.com/boluda-towage-enters-black-sea-market-with-acquisition-of-ukrainian-operator-lbsh/",
+   "source": "containernews",
+   "published": "2026-12-26T18:30:49Z",
+   "seen": "2026-12-26T21:46:40Z",
+   "lang": "en",
+   "excerpt": "Boluda Towage, the towage division of Spain’s Boluda Corporación Marítima, has acquired Ukrainian harbour towage operator LBSH, marking its entry into the Black Sea market.",
+   "segments": [
+    "finance"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "7bcdebd9cb83",
+   "title": "Korea Coast Guard Responds After Tankers Collide Off Southern Coast",
+   "link": "https://maritime-executive.com/article/korea-coast-guard-responds-after-tankers-collide-on-southern-coast",
+   "source": "marex",
+   "published": "2026-12-26T18:01:20Z",
+   "seen": "2026-12-26T21:46:40Z",
+   "lang": "en",
+   "excerpt": "Two small Korean-flagged product tankers maneuvering along South Korea’s southern coast collided early on Friday, December 25. The Korea Coast Guard w...",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "tankers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "product-tanker"
+   ],
    "paywall": false
   },
   {
@@ -72,24 +169,6 @@
    "subs": [],
    "policy": false,
    "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "1609f1f49711",
-   "title": "Avdekker dekkfeil med kunstig intelligens for å unngå milliontap",
-   "link": "https://www.mtlogistikk.no/dekkskannere-kunstig-intelligens-statens-vegvesen/avdekker-dekkfeil-med-kunstig-intelligens-for-a-unnga-milliontap/1385209",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-12-26T15:39:22Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
    "terms": [],
    "paywall": false
   },
@@ -18266,89 +18345,6 @@
    "policy": false,
    "level": "international",
    "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "a7b6aea81919",
-   "title": "GXO and Bigblue expand European logistics partnership into Italy",
-   "link": "https://container-news.com/gxo-and-bigblue-expand-european-logistics-partnership-into-italy/",
-   "source": "containernews",
-   "published": "2026-12-15T18:00:16Z",
-   "seen": "2026-12-16T05:55:20Z",
-   "lang": "en",
-   "excerpt": "GXO Logistics and Bigblue have expanded their European logistics partnership into Italy, following the launch of operations at GXO’s logistics centre in Stradella, south of Milan.",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "d84c231d8170",
-   "title": "Qatar's LNG Exports Closely Linked to its Iran War Mediation Effort",
-   "link": "https://maritime-executive.com/article/qatari-lng-exports-whats-the-deal",
-   "source": "marex",
-   "published": "2026-12-15T17:57:00Z",
-   "seen": "2026-12-16T05:55:20Z",
-   "lang": "en",
-   "excerpt": "When ships transiting the Strait of Hormuz are at risk of being fired at by Iran’s IRGC, it is natural that details of when and what ships are on the...",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "gas"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "lng",
-    "chokepoint"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "8e2b2e9bce2c",
-   "title": "Global container ship schedule reliability falls to 22%, lowest since June 2022",
-   "link": "https://www.freightwaves.com/news/global-container-ship-schedule-reliability-falls-to-22-lowest-since-june-2022",
-   "source": "freightwaves",
-   "published": "2026-12-15T17:45:08Z",
-   "seen": "2026-12-16T05:55:20Z",
-   "lang": "en",
-   "excerpt": "Xeneta scorecard shows November on-time arrivals at 22%; the trans-Atlantic lost 15 points in a month.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "containers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "liner"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "58974e59565e",
-   "title": "EU States Back Indian Shipbreaking Yards After Months of Opposition",
-   "link": "https://gcaptain.com/eu-states-back-indian-shipbreaking-yards-after-months-of-opposition/",
-   "source": "gcaptain",
-   "published": "2026-12-15T17:11:34Z",
-   "seen": "2026-12-16T05:55:20Z",
-   "lang": "en",
-   "excerpt": "European Union member states have backed adding two Indian ship recycling operators to the bloc’s approved list, moving ahead despite European Parliament objections and months of opposition from environmental groups,...",
-   "segments": [
-    "freight"
-   ],
-   "subs": [],
-   "policy": true,
-   "level": "international",
-   "terms": [
-    "recycling"
-   ],
    "paywall": false
   }
  ]
