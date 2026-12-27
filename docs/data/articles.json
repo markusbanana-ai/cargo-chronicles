@@ -1,14 +1,32 @@
 {
- "updated": "2026-12-27T05:40:25Z",
+ "updated": "2026-12-27T13:10:37Z",
  "sample": false,
  "articles": [
   {
-   "id": "38305c3e4cee",
-   "title": "Samskips første hydrogenskip er på vannet",
-   "link": "https://www.mtlogistikk.no/hydrogendrevne-containerskip-norwegian-hydrogen-samskip/samskips-forste-hydrogenskip-er-pa-vannet/1385848",
+   "id": "7be4b04d37ba",
+   "title": "VARD secures order for two fibre-optic cable-laying vessels from NCT Offshore",
+   "link": "https://container-news.com/vard-secures-order-for-two-fibre-optic-cable-laying-vessels-from-nct-offshore/",
+   "source": "containernews",
+   "published": "2026-12-27T12:35:23Z",
+   "seen": "2026-12-27T13:10:37Z",
+   "lang": "en",
+   "excerpt": "VARD, the Norwegian subsidiary of Fincantieri Group, has signed a contract with Danish offshore vessel owner and operator NCT Offshore for the design and construction of two fibre-optic cable-laying vessels.",
+   "segments": [
+    "offshore"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "1eac75f21af7",
+   "title": "Avdekker dekkfeil med kunstig intelligens for å unngå milliontap",
+   "link": "https://www.mtlogistikk.no/dekkskannere-kunstig-intelligens-statens-vegvesen/avdekker-dekkfeil-med-kunstig-intelligens-for-a-unnga-milliontap/1385161",
    "source": "mtlogistikk",
    "published": null,
-   "seen": "2026-12-27T05:25:25Z",
+   "seen": "2026-12-27T12:25:37Z",
    "lang": "no",
    "excerpt": "",
    "segments": [
@@ -21,12 +39,48 @@
    "paywall": false
   },
   {
-   "id": "9958a66654b7",
-   "title": "Borg Havn avlaster pressede bilhavner",
-   "link": "https://www.mtlogistikk.no/bilimport-borg-havn-harald-a-moller/borg-havn-avlaster-pressede-bilhavner/1383655",
+   "id": "52f0f3a051e7",
+   "title": "Borderlands Mexico: US risks alienating key trade partners",
+   "link": "https://www.freightwaves.com/news/borderlands-mexico-us-risks-alienating-key-trade-partners",
+   "source": "freightwaves",
+   "published": "2026-12-27T12:00:00Z",
+   "seen": "2026-12-27T13:10:37Z",
+   "lang": "en",
+   "excerpt": "Former U.S. Ambassador Ken Salazar warned that Washington's trade policies are potentially weakening North America's competitive position in the global supply chain.",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "97caba518510",
+   "title": "Samskips første hydrogenskip er på vannet",
+   "link": "https://www.mtlogistikk.no/hydrogendrevne-containerskip-norwegian-hydrogen-samskip/samskips-forste-hydrogenskip-er-pa-vannet/1385945",
    "source": "mtlogistikk",
    "published": null,
-   "seen": "2026-12-27T04:25:25Z",
+   "seen": "2026-12-27T11:40:37Z",
+   "lang": "no",
+   "excerpt": "",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "698146f5e6ae",
+   "title": "Borg Havn avlaster pressede bilhavner",
+   "link": "https://www.mtlogistikk.no/bilimport-borg-havn-harald-a-moller/borg-havn-avlaster-pressede-bilhavner/1384483",
+   "source": "mtlogistikk",
+   "published": null,
+   "seen": "2026-12-27T10:55:37Z",
    "lang": "no",
    "excerpt": "",
    "segments": [
@@ -40,21 +94,45 @@
    "paywall": false
   },
   {
-   "id": "1609f1f49711",
-   "title": "Avdekker dekkfeil med kunstig intelligens for å unngå milliontap",
-   "link": "https://www.mtlogistikk.no/dekkskannere-kunstig-intelligens-statens-vegvesen/avdekker-dekkfeil-med-kunstig-intelligens-for-a-unnga-milliontap/1385209",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-12-27T03:40:25Z",
-   "lang": "no",
-   "excerpt": "",
+   "id": "50a251790b9d",
+   "title": "Port of Long Beach to modernise its infrastructure by 2027",
+   "link": "https://container-news.com/port-of-long-beach-to-modernise-its-infrastructure-by-2027/",
+   "source": "containernews",
+   "published": "2026-12-27T09:12:22Z",
+   "seen": "2026-12-27T13:10:37Z",
+   "lang": "en",
+   "excerpt": "The Port of Long Beach plans to invest US$3.3 billion over the next ten years to modernise its infrastructure, the largest capital improvement program of any US seaport.",
    "segments": [
-    "road"
+    "freight"
    ],
-   "subs": [],
+   "subs": [
+    "containers"
+   ],
    "policy": false,
-   "level": "national",
+   "level": "international",
    "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "aaad92b50660",
+   "title": "MSC backs Hambantota’s container expansion",
+   "link": "https://container-news.com/msc-backs-hambantotas-container-expansion/",
+   "source": "containernews",
+   "published": "2026-12-27T06:10:20Z",
+   "seen": "2026-12-27T13:10:37Z",
+   "lang": "en",
+   "excerpt": "MSC has expressed confidence in the next phase of container growth at Hambantota International Port. The port has just celebrated handling one million TEUs and is preparing to expand its container yard in 2027.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "teu"
+   ],
    "paywall": false
   },
   {
@@ -18269,83 +18347,6 @@
     "dwt",
     "shipbroker"
    ],
-   "paywall": false
-  },
-  {
-   "id": "df9d0008ec64",
-   "title": "Hafnia and Cargill bunker venture reshuffles leadership",
-   "link": "https://splash247.com/hafnia-and-cargill-bunker-venture-reshuffles-leadership/",
-   "source": "splash",
-   "published": "2026-12-15T18:45:00Z",
-   "seen": "2026-12-16T05:55:20Z",
-   "lang": "en",
-   "excerpt": "Seascale Energy, the marine fuel procurement joint venture between commodities trading giant Cargill and product tanker heavyweight Hafnia, has reshuffled its senior management following the retirement of founding co-chief executive …",
-   "segments": [
-    "freight"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [
-    "bunkers",
-    "product-tanker"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "75bfc79eee06",
-   "title": "ABB Awarded More Contracts for Expansion of Northern Lights CCS Project",
-   "link": "https://maritime-executive.com/article/abb-awarded-more-contracts-for-expansion-of-northern-lights-ccs-project",
-   "source": "marex",
-   "published": "2026-12-15T18:18:00Z",
-   "seen": "2026-12-16T05:55:20Z",
-   "lang": "en",
-   "excerpt": "ABB has been awarded additional contracts by energy services company Aker Solutions for the expansion of the Northern Lights carbon capture and storag...",
-   "segments": [
-    "offshore"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "ccs"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "054d53a4357d",
-   "title": "World’s Largest Electric Escort Tug Arrives at the Port of Gothenburg",
-   "link": "https://maritime-executive.com/article/worlds-largest-electric-escort-tug-arrives-at-the-port-of-gothenburg",
-   "source": "marex",
-   "published": "2026-12-15T18:18:00Z",
-   "seen": "2026-12-16T05:55:20Z",
-   "lang": "en",
-   "excerpt": "Svitzer Balder, the world’s largest battery-driven escort tug, arrived at the Port of Gothenburg on Monday. With versatile escort capabilities, new te...",
-   "segments": [
-    "freight"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "d25efbfdfc56",
-   "title": "Kongsberg Maritime and NORMA Cyber Enter Cyber Resilience Partnership",
-   "link": "https://maritime-executive.com/article/kongsberg-maritime-and-norma-cyber-enter-cyber-resilience-partnership",
-   "source": "marex",
-   "published": "2026-12-15T18:17:00Z",
-   "seen": "2026-12-16T05:55:20Z",
-   "lang": "en",
-   "excerpt": "The partnership brings together Kongsberg Maritime’s expertise in critical vessel systems and NORMA Cyber’s expertise in maritime cyber security.Vesse...",
-   "segments": [
-    "freight"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [],
    "paywall": false
   }
  ]
