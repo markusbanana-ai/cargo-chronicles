@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-26T21:46:40Z",
+ "updated": "2026-12-27T05:40:25Z",
  "sample": false,
  "articles": [
   {
-   "id": "1eac75f21af7",
-   "title": "Avdekker dekkfeil med kunstig intelligens for å unngå milliontap",
-   "link": "https://www.mtlogistikk.no/dekkskannere-kunstig-intelligens-statens-vegvesen/avdekker-dekkfeil-med-kunstig-intelligens-for-a-unnga-milliontap/1385161",
+   "id": "38305c3e4cee",
+   "title": "Samskips første hydrogenskip er på vannet",
+   "link": "https://www.mtlogistikk.no/hydrogendrevne-containerskip-norwegian-hydrogen-samskip/samskips-forste-hydrogenskip-er-pa-vannet/1385848",
    "source": "mtlogistikk",
    "published": null,
-   "seen": "2026-12-26T21:01:40Z",
+   "seen": "2026-12-27T05:25:25Z",
    "lang": "no",
    "excerpt": "",
    "segments": [
@@ -17,6 +17,142 @@
    "subs": [],
    "policy": false,
    "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "9958a66654b7",
+   "title": "Borg Havn avlaster pressede bilhavner",
+   "link": "https://www.mtlogistikk.no/bilimport-borg-havn-harald-a-moller/borg-havn-avlaster-pressede-bilhavner/1383655",
+   "source": "mtlogistikk",
+   "published": null,
+   "seen": "2026-12-27T04:25:25Z",
+   "lang": "no",
+   "excerpt": "",
+   "segments": [
+    "road",
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "1609f1f49711",
+   "title": "Avdekker dekkfeil med kunstig intelligens for å unngå milliontap",
+   "link": "https://www.mtlogistikk.no/dekkskannere-kunstig-intelligens-statens-vegvesen/avdekker-dekkfeil-med-kunstig-intelligens-for-a-unnga-milliontap/1385209",
+   "source": "mtlogistikk",
+   "published": null,
+   "seen": "2026-12-27T03:40:25Z",
+   "lang": "no",
+   "excerpt": "",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "a34c83a8cda7",
+   "title": "Western Australia confirms funding for the Kwinana bulk terminal redevelopment",
+   "link": "https://container-news.com/western-australia-confirms-funding-for-the-kwinana-bulk-terminal-redevelopment/",
+   "source": "containernews",
+   "published": "2026-12-27T03:30:19Z",
+   "seen": "2026-12-27T05:40:25Z",
+   "lang": "en",
+   "excerpt": "State Government funding has been confirmed for the redevelopment of the Kwinana Bulk Terminal. It includes US$96.4 million for the marine component, which Westport will take through detailed design and early procurement of long-lead items …",
+   "segments": [
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "f0820a2a6aab",
+   "title": "Dominican Republic Says It Seized Diesel Fuel Headed For Cuba",
+   "link": "https://gcaptain.com/dominican-republic-says-it-seized-diesel-fuel-headed-for-cuba/",
+   "source": "gcaptain",
+   "published": "2026-12-27T01:25:47Z",
+   "seen": "2026-12-27T05:40:25Z",
+   "lang": "en",
+   "excerpt": "By Manuela Tobias Dec 26, 2026 (Bloomberg) –The Dominican Republic said it seized a shipment of diesel fuel heading to Cuba Saturday as the US ramps up pressure on Havana. Read...",
+   "segments": [
+    "road",
+    "insurance"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "59b7b6a8ec21",
+   "title": "Hapag-Lloyd updates “No Manifest, No Load” requirements in Malaysia",
+   "link": "https://container-news.com/hapag-lloyd-updates-no-manifest-no-load-requirements-in-malaysia/",
+   "source": "containernews",
+   "published": "2026-12-27T00:45:17Z",
+   "seen": "2026-12-27T05:40:25Z",
+   "lang": "en",
+   "excerpt": "Hapag-Lloyd has issued an updated advisory regarding the “No Manifest, No Load” requirement for export and transshipment cargo in Malaysia, in accordance with regulations established by the Royal Malaysian Customs Department (JKDM).",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": true,
+   "level": "international",
+   "terms": [
+    "transshipment"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "f4a2e0caa996",
+   "title": "Russian LNG Rushes To Make It To EU Before Looming Import Ban",
+   "link": "https://gcaptain.com/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban/",
+   "source": "gcaptain",
+   "published": "2026-12-26T22:27:35Z",
+   "seen": "2026-12-27T05:40:25Z",
+   "lang": "en",
+   "excerpt": "By Elena Mazneva Dec 26, 2026 (Bloomberg) –Tankers carrying Russian liquefied natural gas are rushing to make it to the European Union by New Year’s Eve, as the region’s ban on...",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "gas"
+   ],
+   "policy": true,
+   "level": "international",
+   "terms": [
+    "lng"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "190b1ef8d698",
+   "title": "US Warship Spotted Off Cuba As Fears Of Military Strike Mount",
+   "link": "https://gcaptain.com/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount/",
+   "source": "gcaptain",
+   "published": "2026-12-26T21:44:30Z",
+   "seen": "2026-12-27T05:40:25Z",
+   "lang": "en",
+   "excerpt": "By Alejandro Gael Montiel and Leila Miller BUENOS AIRES, Dec 25 (Reuters) – The US navy warship Hershel “Woody” Williams was spotted over the Christmas holiday off the coast of Cuba by passengers on a...",
+   "segments": [
+    "insurance"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
    "terms": [],
    "paywall": false
   },
@@ -39,43 +175,6 @@
     "total-loss",
     "ltl"
    ],
-   "paywall": false
-  },
-  {
-   "id": "97caba518510",
-   "title": "Samskips første hydrogenskip er på vannet",
-   "link": "https://www.mtlogistikk.no/hydrogendrevne-containerskip-norwegian-hydrogen-samskip/samskips-forste-hydrogenskip-er-pa-vannet/1385945",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-12-26T20:16:40Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "698146f5e6ae",
-   "title": "Borg Havn avlaster pressede bilhavner",
-   "link": "https://www.mtlogistikk.no/bilimport-borg-havn-harald-a-moller/borg-havn-avlaster-pressede-bilhavner/1384483",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-12-26T19:31:40Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road",
-    "freight"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [],
    "paywall": false
   },
   {
@@ -18246,104 +18345,6 @@
    "subs": [],
    "policy": false,
    "level": "national",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "0f3aa2f91017",
-   "title": "Cavotec Signs EUR 3–5 Million Shore Power Order for European Container Port",
-   "link": "https://maritime-executive.com/article/cavotec-signs-eur-3-5-million-shore-power-order-for-european-container-port",
-   "source": "marex",
-   "published": "2026-12-15T18:16:00Z",
-   "seen": "2026-12-16T05:55:20Z",
-   "lang": "en",
-   "excerpt": "Cavotec has signed an order valued at EUR 3–5 million for the supply of shore power systems to a container terminal at a major European port.The order...",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "containers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "4c22fcb68713",
-   "title": "BIO-UV Group Secures New MSC World Class Orders as Cruise Demand Grows",
-   "link": "https://maritime-executive.com/article/bio-uv-group-secures-new-msc-world-class-orders-as-cruise-demand-grows",
-   "source": "marex",
-   "published": "2026-12-15T18:16:00Z",
-   "seen": "2026-12-16T05:55:20Z",
-   "lang": "en",
-   "excerpt": "BIO-UV Group has secured contracts to supply its BIO-SEA ballast water treatment systems to four additional World Class vessels, extending its involve...",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "containers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "25d6f85798b8",
-   "title": "Cozen O'Connor Launches Marine Insurance Defense Practice",
-   "link": "https://maritime-executive.com/article/cozen-oconnor-launches-marine-insurance-defense-practice",
-   "source": "marex",
-   "published": "2026-12-15T18:15:00Z",
-   "seen": "2026-12-16T05:55:20Z",
-   "lang": "en",
-   "excerpt": "Cozen O’Connor today announced its launching of a Marine Insurance Defense Practice as part of its Global Insurance Department. The new practice will...",
-   "segments": [
-    "insurance"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "db72b0fcd727",
-   "title": "Hazardous Container Removed from Maersk Vessel in Port of LA",
-   "link": "https://maritime-executive.com/article/hazardous-container-removed-from-maersk-vessel-in-port-of-la",
-   "source": "marex",
-   "published": "2026-12-15T18:09:11Z",
-   "seen": "2026-12-16T05:55:20Z",
-   "lang": "en",
-   "excerpt": "The U.S. Coast Guard and Los Angeles emergency responders were called to the Port of Los Angeles on Monday afternoon, December 14, after a release of...",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "containers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "541de568adc2",
-   "title": "Judge Rejects Mercuria’s Tanker Rate Challenge Despite Flaws in Baltic Benchmark",
-   "link": "https://gcaptain.com/judge-rejects-mercurias-tanker-rate-challenge-despite-flaws-in-baltic-benchmark/",
-   "source": "gcaptain",
-   "published": "2026-12-15T18:04:17Z",
-   "seen": "2026-12-16T05:55:20Z",
-   "lang": "en",
-   "excerpt": "Oil trader Mercuria Energy Group lost a pivotal legal battle over the world’s main tanker rate in the wake of the Iran war, even as a London judge rebuked senior executives at the benchmark’s publisher over their handling of a rate they …",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "tankers"
-   ],
-   "policy": false,
-   "level": "international",
    "terms": [],
    "paywall": false
   }
