@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:24:28Z",
+ "updated": "2026-12-29T07:01:21Z",
  "series": {
   "usdnok": {
    "label": "USD/NOK",
@@ -7,10 +7,6 @@
    "source": "Norges Bank",
    "source_url": "https://www.norges-bank.no/en/topics/Statistics/exchange_rates/",
    "points": [
-    [
-     "2025-10-24",
-     10.0056
-    ],
     [
      "2025-10-27",
      9.9931
@@ -1196,10 +1192,6 @@
    "source_url": "https://www.norges-bank.no/en/topics/Statistics/exchange_rates/",
    "points": [
     [
-     "2025-10-24",
-     11.6185
-    ],
-    [
      "2025-10-27",
      11.632
     ],
@@ -2383,10 +2375,6 @@
    "source": "U.S. EIA via FRED",
    "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
    "points": [
-    [
-     "2025-10-24",
-     65.8
-    ],
     [
      "2025-10-27",
      65.52
