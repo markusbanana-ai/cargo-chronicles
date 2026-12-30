@@ -1,7 +1,198 @@
 {
- "updated": "2026-12-29T23:33:35Z",
+ "updated": "2026-12-30T06:17:19Z",
  "sample": false,
  "articles": [
+  {
+   "id": "813bcf374ba9",
+   "title": "DACHSER moves to acquire French food logistics specialist Chabas",
+   "link": "https://container-news.com/dachser-moves-to-acquire-french-food-logistics-specialist-chabas/",
+   "source": "containernews",
+   "published": "2026-12-30T06:00:49Z",
+   "seen": "2026-12-30T06:17:19Z",
+   "lang": "en",
+   "excerpt": "DACHSER has announced plans to acquire all shares in Société Chabas SAS, a French logistics group specialising in temperature-controlled food transportation.",
+   "segments": [
+    "finance"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "d84ee2209ddc",
+   "title": "Explainer: How ports and geopolitics collide",
+   "link": "https://container-news.com/explainer-how-ports-and-geopolitics-collide/",
+   "source": "containernews",
+   "published": "2026-12-30T03:32:48Z",
+   "seen": "2026-12-30T06:17:19Z",
+   "lang": "en",
+   "excerpt": "In 2026 the port investments that best fit the geopolitical map went to owners neither Washington nor Beijing would veto. In the last weeks of 2026, the Panama Canal Authority published a shortlist that says more about port geopolitics …",
+   "segments": [
+    "freight",
+    "finance"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "chokepoint"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "0def2a62e23b",
+   "title": "Over dobbelt så mange uavhentede pakker som for tre år siden",
+   "link": "https://www.mtlogistikk.no/hentesteder-netthandel-pakkevolumer/over-dobbelt-sa-mange-uavhentede-pakker-som-for-tre-ar-siden/1386804",
+   "source": "mtlogistikk",
+   "published": null,
+   "seen": "2026-12-30T03:32:19Z",
+   "lang": "no",
+   "excerpt": "",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "be393129d379",
+   "title": "Photos: Floating Crane Lifts Giant Tunnel Boring Machine From Baltic Seabed",
+   "link": "https://maritime-executive.com/article/floating-crane-lifts-97-tonne-tunnel-boring-machine-from-baltic-seabed",
+   "source": "marex",
+   "published": "2026-12-30T03:19:00Z",
+   "seen": "2026-12-30T06:17:19Z",
+   "lang": "en",
+   "excerpt": "A floating crane has lifted a 97-tonne tunnel boring machine off the bottom of the Gulf of Gdansk, completing a key step in the construction of Poland...",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "97caba518510",
+   "title": "Samskips første hydrogenskip er på vannet",
+   "link": "https://www.mtlogistikk.no/hydrogendrevne-containerskip-norwegian-hydrogen-samskip/samskips-forste-hydrogenskip-er-pa-vannet/1385945",
+   "source": "mtlogistikk",
+   "published": null,
+   "seen": "2026-12-30T02:47:19Z",
+   "lang": "no",
+   "excerpt": "",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "1adcabce3ad5",
+   "title": "Croatian Fast Ferry's First Mate Faces Charges After Deadly Collision",
+   "link": "https://maritime-executive.com/article/croatian-fast-ferry-s-first-mate-faces-charges-after-deadly-collision",
+   "source": "marex",
+   "published": "2026-12-30T01:55:00Z",
+   "seen": "2026-12-30T06:17:19Z",
+   "lang": "en",
+   "excerpt": "The first officer of a Croatian ferry faces serious charges in connection with a collision that killed four people on a sailboat earlier this year. On...",
+   "segments": [
+    "insurance"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "e0e7326782e9",
+   "title": "Mexico’s LNG Project Moves Forward Awarding Seatrium Construction Contract",
+   "link": "https://maritime-executive.com/article/mexico-s-lng-project-moves-forward-awarding-seatrium-construction-contract",
+   "source": "marex",
+   "published": "2026-12-30T01:41:52Z",
+   "seen": "2026-12-30T06:17:19Z",
+   "lang": "en",
+   "excerpt": "The large LNG project slated for Mexico’s Pacific Coast marked a key milestone as it awarded an engineering, procurement, construction, installation,...",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "gas"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "lng"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "088c3f49703e",
+   "title": "Mexican Navy Seizes Cocaine Found Floating in the Pacific on Christmas Day",
+   "link": "https://maritime-executive.com/article/mexican-navy-seizes-cocaine-found-floating-in-the-pacific-on-christmas-day",
+   "source": "marex",
+   "published": "2026-12-30T01:09:54Z",
+   "seen": "2026-12-30T06:17:19Z",
+   "lang": "en",
+   "excerpt": "The Mexican Navy believes it disrupted a cocaine smuggling operation, recovering approximately 1.2 tons of packaged cocaine found floating in the Paci...",
+   "segments": [
+    "insurance"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "c2c5bc02223e",
+   "title": "Trump Administration Increasingly Invokes Shipping Security to Justify Cuba Strikes, but Where Was the Threat?",
+   "link": "https://gcaptain.com/trump-administration-increasingly-invokes-shipping-security-to-justify-cuba-strikes-but-where-was-the-threat/",
+   "source": "gcaptain",
+   "published": "2026-12-29T23:55:41Z",
+   "seen": "2026-12-30T06:17:19Z",
+   "lang": "en",
+   "excerpt": "The Trump administration is increasingly invoking the security of commercial shipping and U.S. energy exports to justify Monday’s military strikes against Cuba, raising questions about what threat the island actually...",
+   "segments": [
+    "freight",
+    "insurance"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "e645355dacec",
+   "title": "China Merchants Deploys Methanol-Fueled Car Carrier with Wind Sails",
+   "link": "https://maritime-executive.com/article/china-merchants-deploys-methanol-fueled-car-carrier-with-wind-sails",
+   "source": "marex",
+   "published": "2026-12-29T23:33:01Z",
+   "seen": "2026-12-30T06:17:19Z",
+   "lang": "en",
+   "excerpt": "China Merchants Energy Shipping’s newest vessel is on its maiden voyage crossing the Indian Ocean bound for Brazil. The new car carrier, CM Shang Hai,...",
+   "segments": [
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "dual-fuel",
+    "car-carrier"
+   ],
+   "paywall": false
+  },
   {
    "id": "341f5b9b12cd",
    "title": "Depotlading trenger ikke være forbeholdt de største",
@@ -40,42 +231,6 @@
    "terms": [
     "rest-area"
    ],
-   "paywall": false
-  },
-  {
-   "id": "1fda1d04982b",
-   "title": "Over dobbelt så mange uavhentede pakker som for tre år siden",
-   "link": "https://www.mtlogistikk.no/hentesteder-netthandel-pakkevolumer/over-dobbelt-sa-mange-uavhentede-pakker-som-for-tre-ar-siden/1386817",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-12-29T22:48:35Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "38305c3e4cee",
-   "title": "Samskips første hydrogenskip er på vannet",
-   "link": "https://www.mtlogistikk.no/hydrogendrevne-containerskip-norwegian-hydrogen-samskip/samskips-forste-hydrogenskip-er-pa-vannet/1385848",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-12-29T22:18:35Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [],
    "paywall": false
   },
   {
@@ -18183,167 +18338,6 @@
    "level": "international",
    "terms": [
     "lt-utc"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "d1a6f5b482f8",
-   "title": "European shares jump to snap 5-day slide as countdown begins to ECB, BoE hikes",
-   "link": "https://www.hellenicshippingnews.com/european-shares-jump-to-snap-5-day-slide-as-countdown-begins-to-ecb-boe-hikes/",
-   "source": "hsn",
-   "published": "2026-12-17T11:00:19Z",
-   "seen": "2026-12-17T12:57:59Z",
-   "lang": "en",
-   "excerpt": "European equities jumped 0.8% on Thursday, rebounding from three-week lows as investors counted down to expected quarter-point interest rate hikes from both the European Central Bank and the Bank of England, with an overnight Wall Street …",
-   "segments": [
-    "finance"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "89688b66bc03",
-   "title": "Konecranes appoints Mikko Lepistö as new President of Port Solutions",
-   "link": "https://container-news.com/konecranes-appoints-mikko-lepisto-as-new-president-of-port-solutions/",
-   "source": "containernews",
-   "published": "2026-12-17T11:00:02Z",
-   "seen": "2026-12-17T12:57:59Z",
-   "lang": "en",
-   "excerpt": "Konecranes has announced the appointment of Mikko Lepistö as President of its Business Area Port Solutions, effective from 1 January 2027.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "9b29b911ee4c",
-   "title": "Shell taps Halliburton for Malaysian deepwater expansion",
-   "link": "https://splash247.com/shell-taps-halliburton-for-malaysian-deepwater-expansion/",
-   "source": "splash",
-   "published": "2026-12-17T11:00:00Z",
-   "seen": "2026-12-17T12:57:59Z",
-   "lang": "en",
-   "excerpt": "US oilfield services giant Halliburton has landed a multi-year contract from Shell for the third phase of the Malikai deepwater development offshore Malaysia.",
-   "segments": [
-    "offshore"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "993d8379487c",
-   "title": "Fra null til en milliard på fem år",
-   "link": "https://www.mtlogistikk.no/k2-project-forwarding-as-leif-arne-strommen/fra-null-til-en-milliard-pa-fem-ar/1380156",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-12-17T10:57:59Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road",
-    "finance"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "7a2b5da0bace",
-   "title": "Beredskap holder igjen ZIM-salget",
-   "link": "https://www.mtlogistikk.no/hapag-lloyd-mergers-and-acquisitions-sjofrakt/beredskap-holder-igjen-zim-salget/1381679",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-12-17T10:42:59Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [
-    "supply-chain"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "f21e518ae273",
-   "title": "Nordic American Tankers pockets more than $100m for 16-year-old suezmax",
-   "link": "https://splash247.com/nordic-american-tankers-pockets-more-than-100m-for-16-year-old-suezmax/",
-   "source": "splash",
-   "published": "2026-12-17T10:40:00Z",
-   "seen": "2026-12-17T12:57:59Z",
-   "lang": "en",
-   "excerpt": "Herbjørn Hansson-led Nordic American Tankers (NAT) has netted more than $100m from the sale of a 16-year-old suezmax, providing another striking illustration of the strength of the secondhand tanker market.",
-   "segments": [
-    "freight",
-    "finance"
-   ],
-   "subs": [
-    "tankers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "suezmax",
-    "sale-purchase"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "aa43cc1a11e4",
-   "title": "40 år med hastverk – hvert minutt teller",
-   "link": "https://www.mtlogistikk.no/jetpak-jubileum/40-ar-med-hastverk-hvert-minutt-teller/1380205",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-12-17T10:27:59Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "048bebb8f854",
-   "title": "Alberta Shipmanagement adds ultramax to Japanese orderbook",
-   "link": "https://splash247.com/alberta-shipmanagement-adds-ultramax-to-japanese-orderbook/",
-   "source": "splash",
-   "published": "2026-12-17T10:16:00Z",
-   "seen": "2026-12-17T12:57:59Z",
-   "lang": "en",
-   "excerpt": "Nicholas Inglessis-led Alberta Shipmanagement has added dry bulk tonnage to its newbuilding programme with an ultramax order in Japan.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "drybulk"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "supramax",
-    "orderbook",
-    "dry-bulk",
-    "newbuilding",
-    "dwt"
    ],
    "paywall": false
   }
