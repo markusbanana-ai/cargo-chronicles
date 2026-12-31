@@ -1,7 +1,109 @@
 {
- "updated": "2026-12-30T23:36:27Z",
+ "updated": "2026-12-31T06:14:20Z",
  "sample": false,
  "articles": [
+  {
+   "id": "0784ab962473",
+   "title": "YILPORT advances electrification and automation across Nordic terminals",
+   "link": "https://container-news.com/yilport-advances-electrification-and-automation-across-nordic-terminals/",
+   "source": "containernews",
+   "published": "2026-12-31T05:34:02Z",
+   "seen": "2026-12-31T06:14:20Z",
+   "lang": "en",
+   "excerpt": "YILPORT has reported operational improvements across its Nordic container terminals in Oslo and Gävle during 2026, highlighting investments in electric cargo handling equipment, automation and growing container volumes.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "1fda1d04982b",
+   "title": "Over dobbelt så mange uavhentede pakker som for tre år siden",
+   "link": "https://www.mtlogistikk.no/hentesteder-netthandel-pakkevolumer/over-dobbelt-sa-mange-uavhentede-pakker-som-for-tre-ar-siden/1386817",
+   "source": "mtlogistikk",
+   "published": null,
+   "seen": "2026-12-31T05:29:20Z",
+   "lang": "no",
+   "excerpt": "",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "68c6c4a451b9",
+   "title": "Maersk announces post-Lunar New Year blank sailings on Asia shuttle services",
+   "link": "https://container-news.com/maersk-announces-post-lunar-new-year-blank-sailings-on-asia-shuttle-services/",
+   "source": "containernews",
+   "published": "2026-12-31T01:54:59Z",
+   "seen": "2026-12-31T06:14:20Z",
+   "lang": "en",
+   "excerpt": "Maersk has announced two blank sailings across its Asia shuttle services in February 2027, in response to an anticipated seasonal decline in demand following the Lunar New Year.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "blank-sailing"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "c136541aa82e",
+   "title": "Taiwan Recovers Chinese Surveillance Drone on an Island in Taiwan Strait",
+   "link": "https://maritime-executive.com/article/taiwan-recovers-chinese-surveillance-drone-on-an-island-in-taiwan-strait",
+   "source": "marex",
+   "published": "2026-12-31T01:10:33Z",
+   "seen": "2026-12-31T06:14:20Z",
+   "lang": "en",
+   "excerpt": "Taiwanese authorities have recovered a suspected military drone sub from the beach at Penghu, an island municipality in the middle of the Taiwan Strai...",
+   "segments": [
+    "insurance"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "afdeaa1dc261",
+   "title": "FSRU Deal Set to Supply Colombia’s Puerto Bahia LNG Regasification Project",
+   "link": "https://maritime-executive.com/article/fsru-deal-set-to-supply-colombia-s-puerto-bahia-lng-regasification-project",
+   "source": "marex",
+   "published": "2026-12-31T00:15:54Z",
+   "seen": "2026-12-31T06:14:20Z",
+   "lang": "en",
+   "excerpt": "A charter to supply an FSRU has been completed to enable Colombia’s Puerto Bahia to begin operations in February 2027. It will expand LNG operation in...",
+   "segments": [
+    "freight",
+    "offshore"
+   ],
+   "subs": [
+    "gas"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "fsru",
+    "lng"
+   ],
+   "paywall": false
+  },
   {
    "id": "672da3b44d6a",
    "title": "Sale of Zim to Hapag-Lloyd and Israeli Investors Begins to Draw Support",
@@ -396,8 +498,26 @@
    "paywall": false
   },
   {
+   "id": "d8b7016ab9d6",
+   "title": "Polarbröd dobler kapasiteten på fryselageret",
+   "link": "https://www.mtlogistikk.no/fryselager-lagerautomatisering-mobile-pallereoler/polarbroed-dobler-kapasiteten-pa-fryselageret/1375123",
+   "source": "mtlogistikk",
+   "published": null,
+   "seen": "2026-12-30T20:59:20Z",
+   "lang": "no",
+   "excerpt": "",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
    "id": "3bcb2fefe3e6",
-   "title": "Chinese Car Carrier Hit and Damaged Off Fujairah",
+   "title": "Video: Chinese Car Carrier Hit and Damaged Off Fujairah",
    "link": "https://maritime-executive.com/article/chinese-car-carrier-hit-and-damaged-off-fujairah",
    "source": "marex",
    "published": "2026-12-30T20:32:00Z",
@@ -456,24 +576,6 @@
    "terms": [
     "dwt"
    ],
-   "paywall": false
-  },
-  {
-   "id": "0def2a62e23b",
-   "title": "Over dobbelt så mange uavhentede pakker som for tre år siden",
-   "link": "https://www.mtlogistikk.no/hentesteder-netthandel-pakkevolumer/over-dobbelt-sa-mange-uavhentede-pakker-som-for-tre-ar-siden/1386804",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-12-30T20:06:27Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [],
    "paywall": false
   },
   {
@@ -18266,114 +18368,6 @@
    "policy": false,
    "level": "international",
    "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "8ed54c1d83b2",
-   "title": "BW LPG moves to buy chartered-in VLGC",
-   "link": "https://splash247.com/bw-lpg-moves-to-buy-chartered-in-vlgc/",
-   "source": "splash",
-   "published": "2026-12-17T20:20:00Z",
-   "seen": "2026-12-18T00:31:21Z",
-   "lang": "en",
-   "excerpt": "Singapore-based gas shipping giant BW LPG is taking ownership of a chartered-in VLGC in a $74m deal with South Korea’s KSS Line. The Seoul-listed shipowner said that BW LPG Product Services had exercised an early purchase option on an …",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "gas"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "lpg"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "ede77ebad467",
-   "title": "No deal at G20: US-Mexico freight braces for more trade uncertainty",
-   "link": "https://www.freightwaves.com/news/no-deal-at-g20-us-mexico-freight-braces-for-more-trade-uncertainty",
-   "source": "freightwaves",
-   "published": "2026-12-17T20:19:19Z",
-   "seen": "2026-12-18T00:31:21Z",
-   "lang": "en",
-   "excerpt": "Manufacturers continue expanding in Mexico, but tariff uncertainty and unresolved trade issues could discourage new companies from entering the market, trade experts say.",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "cd6de8963154",
-   "title": "WEC Lines adds WEC de Kooning to its fleet",
-   "link": "https://container-news.com/wec-lines-adds-wec-de-kooning-to-its-fleet/",
-   "source": "containernews",
-   "published": "2026-12-17T20:00:45Z",
-   "seen": "2026-12-18T00:31:21Z",
-   "lang": "en",
-   "excerpt": "WEC Lines has welcomed WEC de Kooning as the latest addition to its container vessel fleet, further supporting its European short-sea shipping operations.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "containers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "liner"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "15ee94990645",
-   "title": "Seacon orders $42m chemical tanker pair in China",
-   "link": "https://splash247.com/seacon-orders-42m-chemical-tanker-pair-in-china/",
-   "source": "splash",
-   "published": "2026-12-17T20:00:00Z",
-   "seen": "2026-12-18T00:31:21Z",
-   "lang": "en",
-   "excerpt": "Hong Kong-listed Seacon Shipping is adding more chemical tanker tonnage to its fleet with a RMB279m ($41.6m) newbuilding deal in China.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "tankers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "newbuilding",
-    "dwt"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "47d1e564379f",
-   "title": "Former Eagle Bulk chairman lands top boardroom role at Pangaea",
-   "link": "https://splash247.com/former-eagle-bulk-chairman-lands-top-boardroom-role-at-pangaea/",
-   "source": "splash",
-   "published": "2026-12-17T19:30:00Z",
-   "seen": "2026-12-17T19:44:06Z",
-   "lang": "en",
-   "excerpt": "Nasdaq-listed dry bulk shipping and logistics group Pangaea Logistics Solutions has picked shipping finance veteran and former Eagle Bulk Shipping chairman Paul Leand to head its board.",
-   "segments": [
-    "freight",
-    "finance"
-   ],
-   "subs": [
-    "drybulk"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "dry-bulk"
-   ],
    "paywall": false
   }
  ]
