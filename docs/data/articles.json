@@ -1,7 +1,110 @@
 {
- "updated": "2027-01-01T06:48:41Z",
+ "updated": "2027-01-01T17:21:21Z",
  "sample": false,
  "articles": [
+  {
+   "id": "27ecaa1c9ebf",
+   "title": "Iran Ends 2026 With Spate of Claims of Attacks on Tankers",
+   "link": "https://maritime-executive.com/article/iran-ends-2026-with-spate-of-claims-of-attacks-on-tankers",
+   "source": "marex",
+   "published": "2027-01-01T17:14:04Z",
+   "seen": "2027-01-01T17:21:21Z",
+   "lang": "en",
+   "excerpt": "Iranian officials ended 2026 and began 2027 with fresh claims of attacks, as December became the worst month since the start of the war. The pace of a...",
+   "segments": [
+    "freight",
+    "insurance"
+   ],
+   "subs": [
+    "tankers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "6316da69d139",
+   "title": "Samudera orders two new containerships from Naikai Zosen",
+   "link": "https://container-news.com/samudera-orders-two-new-containerships-from-naikai-zosen/",
+   "source": "containernews",
+   "published": "2027-01-01T15:00:06Z",
+   "seen": "2027-01-01T17:21:21Z",
+   "lang": "en",
+   "excerpt": "Samudera Shipping Line has entered into two shipbuilding contracts with Japanese shipbuilder Naikai Zosen Corporation for the construction and acquisition of two new 2,900 TEU containerships.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "liner",
+    "teu"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "c78752d6741c",
+   "title": "Maersk revises Container Protect Essential rates in South America",
+   "link": "https://container-news.com/maersk-revises-container-protect-essential-rates-in-south-america/",
+   "source": "containernews",
+   "published": "2027-01-01T12:41:02Z",
+   "seen": "2027-01-01T17:21:21Z",
+   "lang": "en",
+   "excerpt": "Maersk has announced an adjustment to its Container Protect Essential (CP1) rates for shipments destined for Brazil, Argentina, Uruguay and Paraguay, effective 1 February 2027.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "0694d12b3330",
+   "title": "Etablerer ny ekspressrute til Norge for svenske og danske nettbutikker",
+   "link": "https://www.mtlogistikk.no/instabee-group-netthandel-pakkebokser/etablerer-ny-ekspressrute-til-norge-for-svenske-og-danske-nettbutikker/1382074",
+   "source": "mtlogistikk",
+   "published": null,
+   "seen": "2027-01-01T11:06:21Z",
+   "lang": "no",
+   "excerpt": "",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "3317a05993b1",
+   "title": "The Middle East freight premium: A new reality for container shipping in 2027?",
+   "link": "https://container-news.com/the-middle-east-freight-premium-a-new-reality-for-container-shipping-in-2027/",
+   "source": "containernews",
+   "published": "2027-01-01T09:36:22Z",
+   "seen": "2027-01-01T17:21:21Z",
+   "lang": "en",
+   "excerpt": "Container shipping enters 2027 facing an increasingly fragmented freight market, where the cost of transportation is shaped not only by global supply and demand but also by the specific operational and geopolitical conditions of individual …",
+   "segments": [
+    "freight",
+    "insurance"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
   {
    "id": "16a1b56a7383",
    "title": "RINA Welcomes Permira and CDP Equity as New Strategic Partners",
@@ -18235,108 +18338,6 @@
    "level": "international",
    "terms": [],
    "paywall": true
-  },
-  {
-   "id": "7de85587968b",
-   "title": "Chinese Operator withdraws from Gwadar Port in Pakistan due to insurgency",
-   "link": "https://insurancemarinenews.com/insurance-marine-news/chinese-operator-withdraws-from-gwadar-port-in-pakistan-due-to-insurgency/",
-   "source": "imn",
-   "published": "2026-12-18T06:23:59Z",
-   "seen": "2026-12-18T17:42:12Z",
-   "lang": "en",
-   "excerpt": "",
-   "segments": [
-    "freight",
-    "insurance"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": true
-  },
-  {
-   "id": "52c444f3e20a",
-   "title": "US, Middle-East oil states, talk about unlocking sanctioned tankers",
-   "link": "https://insurancemarinenews.com/insurance-marine-news/us-middle-east-oil-states-talk-about-unlocking-sanctioned-tankers/",
-   "source": "imn",
-   "published": "2026-12-18T06:22:49Z",
-   "seen": "2026-12-18T17:42:12Z",
-   "lang": "en",
-   "excerpt": "",
-   "segments": [
-    "freight",
-    "insurance"
-   ],
-   "subs": [
-    "tankers"
-   ],
-   "policy": true,
-   "level": "international",
-   "terms": [
-    "sanctions"
-   ],
-   "paywall": true
-  },
-  {
-   "id": "a6ccd7d30575",
-   "title": "Niovi case highlights sanctions problems for insurers",
-   "link": "https://insurancemarinenews.com/insurance-marine-news/niovi-case-highlights-sanctions-problems-for-insurers/",
-   "source": "imn",
-   "published": "2026-12-18T06:21:47Z",
-   "seen": "2026-12-18T17:42:12Z",
-   "lang": "en",
-   "excerpt": "",
-   "segments": [
-    "insurance"
-   ],
-   "subs": [],
-   "policy": true,
-   "level": "international",
-   "terms": [
-    "sanctions"
-   ],
-   "paywall": true
-  },
-  {
-   "id": "4660d2388ee4",
-   "title": "Marine round-up : 18th December 2026",
-   "link": "https://insurancemarinenews.com/insurance-marine-news/marine-round-up-18th-december-2026/",
-   "source": "imn",
-   "published": "2026-12-18T06:17:14Z",
-   "seen": "2026-12-18T17:42:12Z",
-   "lang": "en",
-   "excerpt": "",
-   "segments": [
-    "insurance"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": true
-  },
-  {
-   "id": "a5774ae5987d",
-   "title": "CMA CGM announces peak season surcharge from China to East Africa",
-   "link": "https://container-news.com/cma-cgm-announces-peak-season-surcharge-from-china-to-east-africa/",
-   "source": "containernews",
-   "published": "2026-12-18T06:03:50Z",
-   "seen": "2026-12-18T09:31:09Z",
-   "lang": "en",
-   "excerpt": "CMA CGM has announced a Peak Season Surcharge (PSS) for shipments from China to Tanzania, Kenya and Mozambique, effective from 1 January 2027.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "containers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "teu"
-   ],
-   "paywall": false
   }
  ]
 }
