@@ -1,7 +1,84 @@
 {
- "updated": "2027-01-01T17:21:21Z",
+ "updated": "2027-01-01T23:33:45Z",
  "sample": false,
  "articles": [
+  {
+   "id": "d1fcfe28023b",
+   "title": "Maersk announces blank sailing on Asia–Oceania Qilin service",
+   "link": "https://container-news.com/maersk-announces-blank-sailing-on-asia-oceania-qilin-service/",
+   "source": "containernews",
+   "published": "2027-01-01T21:00:15Z",
+   "seen": "2027-01-01T23:33:45Z",
+   "lang": "en",
+   "excerpt": "Maersk has announced a blank sailing on its Qilin service connecting Asia and Oceania, citing operational adjustments within its ocean network.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "blank-sailing",
+    "liner"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "41fa92b964f1",
+   "title": "The Most Popular Editorials That Appeared on The Maritime Executive in 2026",
+   "link": "https://maritime-executive.com/article/top-10-editorials-of-2026",
+   "source": "marex",
+   "published": "2027-01-01T18:59:02Z",
+   "seen": "2027-01-01T23:33:45Z",
+   "lang": "en",
+   "excerpt": "Guest posts and opinion pieces are an important part of the content we share with readers at The Maritime Executive. We are grateful to our guest auth...",
+   "segments": [
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "16e9451687ba",
+   "title": "Migrant Sea Crossings Fell in 2026, But Reports of Deaths and Missing Rose",
+   "link": "https://maritime-executive.com/article/migrant-sea-crossings-fell-in-2026-but-reports-of-deaths-and-missing-rose",
+   "source": "marex",
+   "published": "2027-01-01T18:51:13Z",
+   "seen": "2027-01-01T23:33:45Z",
+   "lang": "en",
+   "excerpt": "The United Nations’ refugee agency, UNHCR, is warning that the number of people reported as having died or gone missing during migrant sea crossings r...",
+   "segments": [
+    "insurance"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "27dd81ef1d96",
+   "title": "Tropical Shipping maintains sailing schedule amid Cuba developments",
+   "link": "https://container-news.com/tropical-shipping-maintains-sailing-schedule-amid-cuba-developments/",
+   "source": "containernews",
+   "published": "2027-01-01T18:00:09Z",
+   "seen": "2027-01-01T23:33:45Z",
+   "lang": "en",
+   "excerpt": "Tropical Shipping has confirmed that it continues to closely monitor developments in Cuba, with no changes to its sailing schedule to and from the Port of Palm Beach.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
   {
    "id": "27ecaa1c9ebf",
    "title": "Iran Ends 2026 With Spate of Claims of Attacks on Tankers",
@@ -18255,78 +18332,6 @@
    "link": "https://insurancemarinenews.com/insurance-marine-news/kr-hyundai-marine-and-beazley-sign-mou-on-marine-cyber-insurance/",
    "source": "imn",
    "published": "2026-12-18T06:31:34Z",
-   "seen": "2026-12-18T17:42:12Z",
-   "lang": "en",
-   "excerpt": "",
-   "segments": [
-    "insurance"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": true
-  },
-  {
-   "id": "d4511ceb489b",
-   "title": "Iran announces new ‘phase of management’ in war on ships",
-   "link": "https://insurancemarinenews.com/insurance-marine-news/iran-announces-new-phase-of-management-in-war-on-ships/",
-   "source": "imn",
-   "published": "2026-12-18T06:29:12Z",
-   "seen": "2026-12-18T17:42:12Z",
-   "lang": "en",
-   "excerpt": "",
-   "segments": [
-    "insurance"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": true
-  },
-  {
-   "id": "b5bf44c0b593",
-   "title": "Attacks far and wide in Middle East, one of them a sinking with fatalities",
-   "link": "https://insurancemarinenews.com/insurance-marine-news/attacks-far-and-wide-in-middle-east-one-of-them-a-sinking-with-fatalities/",
-   "source": "imn",
-   "published": "2026-12-18T06:28:04Z",
-   "seen": "2026-12-18T17:42:12Z",
-   "lang": "en",
-   "excerpt": "",
-   "segments": [
-    "insurance"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": true
-  },
-  {
-   "id": "9dd1e3e77db0",
-   "title": "December 17th sees two more attacks reported by lunchtime",
-   "link": "https://insurancemarinenews.com/insurance-marine-news/december-17th-sees-two-more-attacks-reported-by-lunchtime/",
-   "source": "imn",
-   "published": "2026-12-18T06:26:58Z",
-   "seen": "2026-12-18T17:42:12Z",
-   "lang": "en",
-   "excerpt": "",
-   "segments": [
-    "insurance"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": true
-  },
-  {
-   "id": "2ec5efc509b9",
-   "title": "Engine room fire forces NYK’s Japanese cruise ship to cancel cruises",
-   "link": "https://insurancemarinenews.com/insurance-marine-news/engine-room-fire-forces-nyks-japanese-cruise-ship-to-cancel-cruises/",
-   "source": "imn",
-   "published": "2026-12-18T06:24:59Z",
    "seen": "2026-12-18T17:42:12Z",
    "lang": "en",
    "excerpt": "",
