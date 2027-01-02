@@ -1,7 +1,127 @@
 {
- "updated": "2027-01-02T06:04:27Z",
+ "updated": "2027-01-02T13:38:16Z",
  "sample": false,
  "articles": [
+  {
+   "id": "06f659ddf2b7",
+   "title": "US and Israel strike Iran as Gulf shipping disruptions intensify",
+   "link": "https://container-news.com/us-and-israel-strike-iran-as-gulf-shipping-disruptions-intensify/",
+   "source": "containernews",
+   "published": "2027-01-02T13:01:17Z",
+   "seen": "2027-01-02T13:38:16Z",
+   "lang": "en",
+   "excerpt": "The global shipping industry is facing renewed disruption after the United States and Israel launched fresh military strikes against Iran, triggering Iranian retaliation across the Middle East and raising significant concerns over the …",
+   "segments": [
+    "freight",
+    "insurance"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "chokepoint"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "79ad6e1cace6",
+   "title": "Maersk revises peak season surcharge on Far East Asia–North Europe trade",
+   "link": "https://container-news.com/maersk-revises-peak-season-surcharge-on-far-east-asia-north-europe-trade/",
+   "source": "containernews",
+   "published": "2027-01-02T13:00:52Z",
+   "seen": "2027-01-02T13:38:16Z",
+   "lang": "en",
+   "excerpt": "Maersk Logistics & Services International A/S has announced a revision of its Peak Season Surcharge (PSS) for less-than-container-load (LCL) shipments from Far East Asia to North Europe (E1W).",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "eta"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "4373adbc7586",
+   "title": "Tildelingsbrev, årsrapporter og instrukser – Samferdselsdepartementet",
+   "link": "https://www.regjeringen.no/no/dokument/dep/sd/tildelingsbrev-arsrapporter-og-instrukser-samferdselsdepartementet/id749211/",
+   "source": "regjeringen",
+   "published": "2027-01-02T12:48:39Z",
+   "seen": "2027-01-02T13:38:16Z",
+   "lang": "no",
+   "excerpt": "Oversikt over tildelingsbrev og instrukser fra Samferdselsdepartementet til underliggende virksomheter, samt virksomhetenes årsrapporter.",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "fd9d7958efaa",
+   "title": "Samferdselsnytt fra EU-delegasjonen i Brussel",
+   "link": "https://www.regjeringen.no/no/tema/transport-og-kommunikasjon/eu-eos-og-internasjonalt-samarbeid-om-transport-og-kommunikasjon/samferdselsnytt-fra-brussel/id466239/",
+   "source": "regjeringen",
+   "published": "2027-01-02T12:41:36Z",
+   "seen": "2027-01-02T13:38:16Z",
+   "lang": "no",
+   "excerpt": "Nyhetsbrev fra spesialutsendingen for samferdsel med oversikt over utvalgte saker og møter fra uken som var og uken som kommer, inkludert Europakommisjonens høringer og konsultasjoner.",
+   "segments": [
+    "road"
+   ],
+   "subs": [],
+   "policy": true,
+   "level": "national",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "881c477a3455",
+   "title": "SOHAR and Gwadar ports establish strategic partnership",
+   "link": "https://container-news.com/sohar-and-gwadar-ports-establish-strategic-partnership/",
+   "source": "containernews",
+   "published": "2027-01-02T10:00:50Z",
+   "seen": "2027-01-02T13:38:16Z",
+   "lang": "en",
+   "excerpt": "SOHAR Port and Freezone has signed a renewable five-year memorandum of understanding (MoU) with Pakistan’s Gwadar Port Authority to establish a sister-port relationship and strengthen maritime connectivity between the Gulf and South Asia.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [],
+   "policy": true,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "b24bf9ffd0bb",
+   "title": "WEC Lines expands fleet with WEC de Kooning",
+   "link": "https://container-news.com/wec-lines-expands-fleet-with-wec-de-kooning/",
+   "source": "containernews",
+   "published": "2027-01-02T07:00:24Z",
+   "seen": "2027-01-02T13:38:16Z",
+   "lang": "en",
+   "excerpt": "WEC Lines has announced the addition of the 1,084 TEU containership WEC de Kooning to its fleet. Formerly known as Nordic Italia, the vessel has been renamed after Dutch-American artist Willem de Kooning, continuing the carrier’s tradition …",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "teu",
+    "liner"
+   ],
+   "paywall": false
+  },
   {
    "id": "cedb88cdf1ee",
    "title": "Maersk revises storage and D&D policy at Puerto Quetzal",
@@ -18226,126 +18346,6 @@
    "policy": false,
    "level": "international",
    "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "5589e71eb2e9",
-   "title": "Kom for å investere – ble CEO i ny norsk automasjonssatsing",
-   "link": "https://www.mtlogistikk.no/casper-robotics-lagerautomatisering-oscar-lindberg/kom-for-a-investere-ble-ceo-i-ny-norsk-automasjonssatsing/1382838",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-12-18T08:01:09Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "93877f1f87ce",
-   "title": "Eight tankers hit as Iran escalates Hormuz campaign",
-   "link": "https://splash247.com/eight-tankers-hit-as-iran-escalates-hormuz-campaign/",
-   "source": "splash",
-   "published": "2026-12-18T08:00:56Z",
-   "seen": "2026-12-18T17:42:12Z",
-   "lang": "en",
-   "excerpt": "Merchant shipping is enduring its darkest period since the outbreak of the war with Iran in February, with maritime security sources reporting strikes on at least eight oil tankers across the Middle East in the space of 24 hours.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "tankers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "chokepoint"
-   ],
-   "paywall": false
-  },
-  {
-   "id": "0b560066fc93",
-   "title": "YILPORT takes legal action against Taranto Port Authority over dredging delays",
-   "link": "https://container-news.com/yilport-takes-legal-action-against-taranto-port-authority-over-dredging-delays/",
-   "source": "containernews",
-   "published": "2026-12-18T08:00:22Z",
-   "seen": "2026-12-18T09:31:09Z",
-   "lang": "en",
-   "excerpt": "YILPORT Holding has announced that its subsidiary, San Cataldo Container Terminal S.p.A. (SCCT), has initiated legal proceedings against the Port System Authority of the Ionian Sea (AdSP) over outstanding dredging works at the Port of …",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "containers"
-   ],
-   "policy": true,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "a101604cee7e",
-   "title": "Uke 51: Asia-ratene har steget 40 prosent i desember",
-   "link": "https://www.mtlogistikk.no/drewry-sjofrakt-spotpris/uke-51-asia-ratene-har-steget-40-prosent-i-desember/1373762",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-12-18T07:46:09Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "b43dd344b3bc",
-   "title": "Fra linjerederi til spedisjonstopp",
-   "link": "https://www.mtlogistikk.no/kine-cummings-leman-sjofrakt/fra-linjerederi-til-spedisjonstopp/1284281",
-   "source": "mtlogistikk",
-   "published": null,
-   "seen": "2026-12-18T07:31:09Z",
-   "lang": "no",
-   "excerpt": "",
-   "segments": [
-    "road"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "national",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "11f4047131ca",
-   "title": "Wan Hai adds six feeders to swelling orderbook",
-   "link": "https://splash247.com/wan-hai-adds-six-feeders-to-swelling-orderbook/",
-   "source": "splash",
-   "published": "2026-12-18T07:30:00Z",
-   "seen": "2026-12-18T17:42:12Z",
-   "lang": "en",
-   "excerpt": "Taiwanese liner Wan Hai Lines has returned to China’s Huangpu Wenchong Shipbuilding for six feeder containerships in a deal worth up to $285m.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "containers"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "transshipment",
-    "orderbook",
-    "liner"
-   ],
    "paywall": false
   }
  ]
