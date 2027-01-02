@@ -1,7 +1,49 @@
 {
- "updated": "2027-01-01T23:33:45Z",
+ "updated": "2027-01-02T06:04:27Z",
  "sample": false,
  "articles": [
+  {
+   "id": "cedb88cdf1ee",
+   "title": "Maersk revises storage and D&D policy at Puerto Quetzal",
+   "link": "https://container-news.com/maersk-revises-storage-and-dd-policy-at-puerto-quetzal/",
+   "source": "containernews",
+   "published": "2027-01-02T03:30:22Z",
+   "seen": "2027-01-02T06:04:27Z",
+   "lang": "en",
+   "excerpt": "Maersk has announced revisions to its import and export storage policies at Puerto Quetzal, Guatemala, effective for shipments under new deals with an origin Price Calculation Date (PCD) on or after 1 February 2027.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "containers"
+   ],
+   "policy": true,
+   "level": "international",
+   "terms": [
+    "dnd"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "3ca135f7a9b1",
+   "title": "Port Freeport handles heavy-lift shipment for Texas power project",
+   "link": "https://container-news.com/port-freeport-handles-heavy-lift-shipment-for-texas-power-project/",
+   "source": "containernews",
+   "published": "2027-01-02T00:54:19Z",
+   "seen": "2027-01-02T06:04:27Z",
+   "lang": "en",
+   "excerpt": "Port Freeport has handled a major heavy-lift shipment comprising six natural gas-fired power generation engines and associated equipment for a new power plant near Rock Island, Texas.",
+   "segments": [
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "project-cargo"
+   ],
+   "paywall": false
+  },
   {
    "id": "d1fcfe28023b",
    "title": "Maersk announces blank sailing on Asia–Oceania Qilin service",
@@ -101,6 +143,67 @@
    "paywall": false
   },
   {
+   "id": "f94376606af6",
+   "title": "TT-Line Fully Replaces Fossil LNG with Bio-LNG on Two Vessels",
+   "link": "https://maritime-executive.com/article/tt-line-fully-replaces-fossil-lng-with-bio-lng-on-two-vessels",
+   "source": "marex",
+   "published": "2027-01-01T16:23:01Z",
+   "seen": "2026-12-31T14:32:57Z",
+   "lang": "en",
+   "excerpt": "In 2026, TT-Line reached an important milestone in its transition to alternative marine fuels. Throughout the fourth quarter, TT-Line was able to full...",
+   "segments": [
+    "freight"
+   ],
+   "subs": [
+    "gas"
+   ],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "lng",
+    "bunkers"
+   ],
+   "paywall": false
+  },
+  {
+   "id": "24ddf420e3f0",
+   "title": "Port of Troon Set to Welcome More Cruise Ships in 2027",
+   "link": "https://maritime-executive.com/article/port-of-troon-set-to-welcome-more-cruise-ships-in-2027",
+   "source": "marex",
+   "published": "2027-01-01T16:21:56Z",
+   "seen": "2026-12-31T21:22:34Z",
+   "lang": "en",
+   "excerpt": "Associated British Ports (ABP), the UK's largest port operator, is preparing to welcome an increased number of cruise ships to the Port of Troon in 20...",
+   "segments": [
+    "freight"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [],
+   "paywall": false
+  },
+  {
+   "id": "16a1b56a7383",
+   "title": "RINA Welcomes Permira and CDP Equity as New Strategic Partners",
+   "link": "https://maritime-executive.com/article/rina-welcomes-permira-and-cdp-equity-as-new-strategic-partners",
+   "source": "marex",
+   "published": "2027-01-01T16:21:10Z",
+   "seen": "2027-01-01T06:48:41Z",
+   "lang": "en",
+   "excerpt": "RINA, a global inspection, certification and consulting engineering multinational group, has announced that funds advised by global investment firm Pe...",
+   "segments": [
+    "finance"
+   ],
+   "subs": [],
+   "policy": false,
+   "level": "international",
+   "terms": [
+    "class-society"
+   ],
+   "paywall": false
+  },
+  {
    "id": "6316da69d139",
    "title": "Samudera orders two new containerships from Naikai Zosen",
    "link": "https://container-news.com/samudera-orders-two-new-containerships-from-naikai-zosen/",
@@ -180,26 +283,6 @@
    "policy": false,
    "level": "international",
    "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "16a1b56a7383",
-   "title": "RINA Welcomes Permira and CDP Equity as New Strategic Partners",
-   "link": "https://maritime-executive.com/article/rina-welcomes-permira-and-cdp-equity-as-new-strategic-partners",
-   "source": "marex",
-   "published": "2027-01-01T03:26:00Z",
-   "seen": "2027-01-01T06:48:41Z",
-   "lang": "en",
-   "excerpt": "RINA, a global inspection, certification and consulting engineering multinational group, has announced that funds advised by global investment firm Pe...",
-   "segments": [
-    "finance"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "class-society"
-   ],
    "paywall": false
   },
   {
@@ -356,24 +439,6 @@
    "excerpt": "Ukraine’s National Agency for Asset Recovery and Management (ARMA) has released a tender for an independent appraisal of one of the vessels the countr...",
    "segments": [
     "insurance"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "24ddf420e3f0",
-   "title": "Port of Troon Set to Welcome More Cruise Ships in 2027",
-   "link": "https://maritime-executive.com/article/port-of-troon-set-to-welcome-more-cruise-ships-in-2027",
-   "source": "marex",
-   "published": "2026-12-31T19:49:00Z",
-   "seen": "2026-12-31T21:22:34Z",
-   "lang": "en",
-   "excerpt": "Associated British Ports (ABP), the UK's largest port operator, is preparing to welcome an increased number of cruise ships to the Port of Troon in 20...",
-   "segments": [
-    "freight"
    ],
    "subs": [],
    "policy": false,
@@ -2379,29 +2444,6 @@
    "policy": false,
    "level": "international",
    "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "f94376606af6",
-   "title": "TT-Line Fully Replaces Fossil LNG with Bio-LNG on Two Vessels",
-   "link": "https://maritime-executive.com/article/tt-line-fully-replaces-fossil-lng-with-bio-lng-on-two-vessels",
-   "source": "marex",
-   "published": "2026-12-30T08:29:00Z",
-   "seen": "2026-12-31T14:32:57Z",
-   "lang": "en",
-   "excerpt": "In 2026, TT-Line reached an important milestone in its transition to alternative marine fuels. Throughout the fourth quarter, TT-Line was able to full...",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "gas"
-   ],
-   "policy": false,
-   "level": "international",
-   "terms": [
-    "lng",
-    "bunkers"
-   ],
    "paywall": false
   },
   {
@@ -18305,44 +18347,6 @@
     "liner"
    ],
    "paywall": false
-  },
-  {
-   "id": "34a529279524",
-   "title": "EU-India trade deal: Which cargo flows could reshape container shipping demand?",
-   "link": "https://container-news.com/eu-india-trade-deal-which-cargo-flows-could-reshape-container-shipping-demand/",
-   "source": "containernews",
-   "published": "2026-12-18T07:00:02Z",
-   "seen": "2026-12-18T09:31:09Z",
-   "lang": "en",
-   "excerpt": "The signing of the European Union–India Free Trade Agreement (FTA) on 16 December 2026 opens a new chapter in bilateral trade relations.",
-   "segments": [
-    "freight"
-   ],
-   "subs": [
-    "containers"
-   ],
-   "policy": true,
-   "level": "international",
-   "terms": [],
-   "paywall": false
-  },
-  {
-   "id": "cc83ffeca5df",
-   "title": "KR, Hyundai Marine and Beazley sign MOU on marine cyber insurance",
-   "link": "https://insurancemarinenews.com/insurance-marine-news/kr-hyundai-marine-and-beazley-sign-mou-on-marine-cyber-insurance/",
-   "source": "imn",
-   "published": "2026-12-18T06:31:34Z",
-   "seen": "2026-12-18T17:42:12Z",
-   "lang": "en",
-   "excerpt": "",
-   "segments": [
-    "insurance"
-   ],
-   "subs": [],
-   "policy": false,
-   "level": "international",
-   "terms": [],
-   "paywall": true
   }
  ]
 }
